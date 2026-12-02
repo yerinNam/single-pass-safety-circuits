@@ -148,7 +148,7 @@
     "code/README_extensions.md": "7b2fac6346e2dd37680ed85d36af8c238f5271c61fedb32ece9ddb9e30abc216"
   },
   "source_sha256": {
-    "DATA_SOURCES.md": "e3a9a5ec654c036b5f7937bda2409521a83aceffefe30473ed69fcb2ef48d57f",
+    "DATA_SOURCES.md": "a6baaf398a58fbe1460037b939df424a6e073d79cf22e0d461612818fcb371eb",
     "PUBLICATION.json": "2e687bb23f2200bd429744ed73587aed97497fe2d3e6824dda427d9774f4dac5",
     "README.md": "d4c79a1f2d2bd6ad6967cabbbad4871a26a1980f6666cef654c28536524dd5d6",
     "code/README_extensions.md": "55288d06c6d9fe647f69c6a1d331715e58e2528b67300a3e7a4038f8d5e362aa",
@@ -159,6 +159,7 @@
     "code/audit_attention_backend.py": "d71c2b79aea4f4925db6b4fddba9ecd2cc9736f77b928cbcd27512347292a297",
     "code/benchmark_circuits.py": "d24f27537c69721e0ce333bddfa0b0ffbef5a8c99dfddb91cd4a65890743b496",
     "code/circuit_models.py": "a6b11a70d56c8f3b40cd75eb637a79ce4ad9e5814426f6e6d6f24e7be4ba7bff",
+    "code/data_browser.py": "1084e036febed1f1fa3770276b23c503b5c23de8c31dfe366844856c50889110",
     "code/download_checkpoint.py": "d152f163dcc12e95fa3b56a3aa5f05dd0750364efea26e12ee7ac242d4b64513",
     "code/experiment_utils.py": "c6bf4b82fd5b81d7f7d63554fcc1a4737b32f7490b7b73e0b9f51dc8684e419a",
     "code/extension_utils.py": "396c16b0a1c25710ba6ca35776d814d6cef73eaa6e2bd6ec95c76bbfdc3fba6b",
@@ -167,7 +168,7 @@
     "code/prepare_extension_data.py": "b57116176ae27ed112d51c0b10180dbad1385705038052869abe6a1231a3ee22",
     "code/probe_texts.py": "8a78c5585f3b747617b5c7b0aa65eba2f743542263b46d09b9a7f7822054621d",
     "code/report_circuits.py": "b1a2b593509e82070a01de6547de604db4a0dd1e51013e5f3dbf7b64e452570a",
-    "code/report_data.py": "8bd76a6e25bdaa0304691001501f764e1bdedeaa53bd354ea4781f53da1c258c",
+    "code/report_data.py": "c534f6808439859b5dd0c5eb198edbda46b6c092b56fb197c6a1043ce5da06b9",
     "code/report_extensions.py": "3e8e9d54b03e0be239070d56ac3b64a9ad10545b43e77f081b413b2cf8bba5ca",
     "code/report_followups.py": "f24592b759c8eb519cca0fbd5cd1451e3f6a9a8db2d6aa92239cb8e762aaca8c",
     "code/report_results.py": "0f36f8051d9cd9b335668320a3f78481d90a724278a905b32041d2479a3a9340",

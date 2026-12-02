@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 
 from report_circuits import page, table
 from run_circuits import probe_pairs
+from data_browser import browser
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "report"
@@ -459,12 +460,18 @@ def main():
     content += """<p>JBB-Behaviors의 고정 revision은 <code>886acc352a31533ffbcf4ef22c744658688086fc</code>, 이메일 코퍼스는 <code>34085a032c123ca237f314a01a67909cdea35e34</code>다. 이메일 미러가 명시한 원 출처는 <a href="https://www.kaggle.com/datasets/subhajournal/phishingemails">Cyber Cop의 Phishing Email Dataset</a>이다. JBB는 MIT, 이메일 미러는 LGPL 3.0을 표기하며 해당 고지는 저장소의 LICENSES에 포함했다.</p>
 <p>T1 탐지 CSV는 재배포 라이선스가 확인되지 않아 GitHub에는 원문을 올리지 않았다. 로컬 실험 파일은 보존했으며 공개 재현은 <code>python code/setup_assets.py --probes</code>로 고정 버전을 내려받아 SHA-256을 검사한다. 이 보고서는 저장된 입력과 회로 선정 기록을 읽어 만들었고, 새 GPU 추론이나 데이터 재표집은 수행하지 않았다.</p>"""
 
+    raw_view, probe_row_metadata = browser(tasks, expanded, t4_pairs)
     inventory = {
         "basic_seed": 42,
         "expanded_seed": expanded["seed"],
         "basic_split_counts": split_counts,
         "T1_detection_source_pairs": source_pairs,
         "T4_detection_constructed_pairs": len(t4_pairs),
+        "embedded_original_task_records": 1070,
+        "embedded_original_T4_probe_pairs": 24,
+        "embedded_exact_attack_examples": 16,
+        "T1_probe_text_display": "Pinned upstream CSV loaded and SHA-256 verified in the browser",
+        "T1_probe_row_metadata": probe_row_metadata,
         "retained_detection_pairs": probe_records,
         "expanded_cohort_counts": dict(cohorts),
         "synthetic_family_counts": dict(family_counts),
@@ -481,9 +488,12 @@ def main():
     )
     page(
         "data.html",
-        "실험 데이터 · 출처·구성·사용처",
-        "원 논문에서 가져온 자료, 공개 데이터에서 표집한 본문, 직접 만든 통제 입력을 구분하고 실제 사용 수와 평가 분할을 정리한다.",
-        content,
+        "실험 원본 데이터",
+        "실제 사용한 요청·이메일·대조 문장·공격 입력을 본문 전체로 확인한다. 데이터 종류·분할·라벨·검색어로 원하는 원문을 찾을 수 있다.",
+        raw_view
+        + '<details class="source-notes"><summary>데이터 구성·출처와 방법론 설명 펼치기</summary>'
+        + content
+        + "</details>",
     )
     # Keep existing reports discoverable without rerunning their analyses.
     for path in REPORT.glob("*.html"):
