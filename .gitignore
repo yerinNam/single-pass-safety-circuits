@@ -10,3 +10,11 @@ __pycache__/
 .env
 .env.*
 data/detection_probes_t1.csv
+
+# Local execution records and original-named methodology copy
+/report/raw/coreflux_before.txt
+/report/raw/extensions_compute_status.json
+/report/raw/gpu_restore.json
+/report/raw/gpu_restore_round1.json
+/report/raw/pipeline_status.json
+/언어모델특강2.pdf

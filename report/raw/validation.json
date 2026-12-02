@@ -1,21 +1,7 @@
 {
   "passed": true,
   "profile": "public-research-artifacts",
-  "unbundled_artifacts_not_rechecked": [
-    "data/detection_probes_t1.csv",
-    "report/core/llama_T1/followups/edited_columns.pt",
-    "report/core/llama_T1/followups/paper_default_columns.pt",
-    "report/core/standard_T1/followups/edited_columns.pt",
-    "report/core/standard_T1/followups/paper_default_columns.pt",
-    "report/core/jeff_T1/followups/edited_columns.pt",
-    "report/core/jeff_T1/followups/paper_default_columns.pt",
-    "report/core/llama_T4/followups/edited_columns.pt",
-    "report/core/llama_T4/followups/paper_default_columns.pt",
-    "report/core/standard_T4/followups/edited_columns.pt",
-    "report/core/standard_T4/followups/paper_default_columns.pt",
-    "report/core/jeff_T4/followups/edited_columns.pt",
-    "report/core/jeff_T4/followups/paper_default_columns.pt"
-  ],
+  "unbundled_artifacts_not_rechecked": [],
   "model_task_settings": 6,
   "cases": [
     {
@@ -131,32 +117,32 @@
     {
       "file": "result.html",
       "embedded_pngs": 10,
-      "valid_local_links": 23
+      "valid_local_links": 24
     },
     {
       "file": "index.html",
       "embedded_pngs": 1,
-      "valid_local_links": 17
+      "valid_local_links": 18
     },
     {
       "file": "exp1_knockout.html",
       "embedded_pngs": 16,
-      "valid_local_links": 12
+      "valid_local_links": 13
     },
     {
       "file": "exp2_recovery.html",
       "embedded_pngs": 10,
-      "valid_local_links": 12
+      "valid_local_links": 13
     },
     {
       "file": "exp3_scaling.html",
       "embedded_pngs": 6,
-      "valid_local_links": 18
+      "valid_local_links": 19
     },
     {
       "file": "derivatives.html",
       "embedded_pngs": 29,
-      "valid_local_links": 7
+      "valid_local_links": 8
     }
   ],
   "recorded_checkpoint_checksum_matches": 13,

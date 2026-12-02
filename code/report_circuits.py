@@ -80,6 +80,7 @@ def page(filename, title, intro, content):
         f'<a href="{link}">{name}</a>'
         for link, name in [
             ("result.html", "결과 분석"),
+            ("data.html", "데이터 구성"),
             ("index.html", "전체 결과"),
             ("exp1_knockout.html", "Exp 1 · 0-마스킹"),
             ("exp2_recovery.html", "Exp 2 · 복원"),

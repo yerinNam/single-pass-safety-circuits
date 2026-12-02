@@ -2,7 +2,7 @@
 
 단일 순전파 판정 모델에서 탐지 헤드·선택 뉴런·판정 라우팅 헤드의 역할을 검증하는 실험이다. Llama Guard 3, StandardOne 8B, Jeff 1.1 Medium에서 입력 검열(T1)과 피싱 판별(T4)을 비교한다.
 
-**[종합 결과 분석](report/result.html)** · [기본 실험 결과표](report/index.html) · [추가 실험 재현 안내](code/README_extensions.md) · [연구 설계](methodology.pdf)
+**[종합 결과 분석](report/result.html)** · **[데이터 구성과 출처](report/data.html)** · [기본 실험 결과표](report/index.html) · [추가 실험 재현 안내](code/README_extensions.md) · [연구 설계](methodology.pdf)
 
 HTML 보고서는 그래프를 내부에 포함한다. 저장소를 내려받아 `report/result.html`을 열거나 다음 명령으로 확인할 수 있다.
 
@@ -89,6 +89,7 @@ python code/report_circuits.py
 python code/report_followups.py
 python code/report_results.py
 python code/report_extensions.py
+python code/report_data.py
 ```
 
 Jeff가 바꾸는 전역 attention 백엔드 설정이 다른 모델에 남지 않도록 추가 실험은 아키텍처마다 새 프로세스를 사용한다. 진단과 재실행 내용도 보고서에 포함했다.

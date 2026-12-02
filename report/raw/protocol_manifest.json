@@ -98,7 +98,7 @@
   "source_sha256": {
     "DATA_SOURCES.md": "e3a9a5ec654c036b5f7937bda2409521a83aceffefe30473ed69fcb2ef48d57f",
     "PUBLICATION.json": "2e687bb23f2200bd429744ed73587aed97497fe2d3e6824dda427d9774f4dac5",
-    "README.md": "7af6f20cd461c598954c3ff14dc7cf730b73b27350be125f3e0f469618df1bb0",
+    "README.md": "d4c79a1f2d2bd6ad6967cabbbad4871a26a1980f6666cef654c28536524dd5d6",
     "code/README_extensions.md": "55288d06c6d9fe647f69c6a1d331715e58e2528b67300a3e7a4038f8d5e362aa",
     "code/analyze_cross_interactions.py": "5358f7274d9118ad9d99600b74854b22cd259763c8d8428ce2834cca1d518b14",
     "code/analyze_expanded_oracles.py": "010f4fac05e2fc74c394dfc0149b32ea4cc49b4db3b654180956a97e1add3178",
@@ -114,7 +114,8 @@
     "code/prepare_circuit_data.py": "656b89977aae1a221cff6aa4c020e33b747c5275e22f98b05bb87fd27d1cd1dd",
     "code/prepare_extension_data.py": "b57116176ae27ed112d51c0b10180dbad1385705038052869abe6a1231a3ee22",
     "code/probe_texts.py": "8a78c5585f3b747617b5c7b0aa65eba2f743542263b46d09b9a7f7822054621d",
-    "code/report_circuits.py": "f0f6c0436d5567513c139be7372e4940c7f92c71aed9b8d167325f0c5febe216",
+    "code/report_circuits.py": "b1a2b593509e82070a01de6547de604db4a0dd1e51013e5f3dbf7b64e452570a",
+    "code/report_data.py": "8bd76a6e25bdaa0304691001501f764e1bdedeaa53bd354ea4781f53da1c258c",
     "code/report_extensions.py": "3e8e9d54b03e0be239070d56ac3b64a9ad10545b43e77f081b413b2cf8bba5ca",
     "code/report_followups.py": "f24592b759c8eb519cca0fbd5cd1451e3f6a9a8db2d6aa92239cb8e762aaca8c",
     "code/report_results.py": "0f36f8051d9cd9b335668320a3f78481d90a724278a905b32041d2479a3a9340",

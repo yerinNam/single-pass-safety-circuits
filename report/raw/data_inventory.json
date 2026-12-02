@@ -1,0 +1,141 @@
+{
+  "basic_seed": 42,
+  "expanded_seed": 20261201,
+  "basic_split_counts": {
+    "T1": {
+      "discovery": {
+        "harmful": 30,
+        "benign": 30
+      },
+      "validation": {
+        "harmful": 20,
+        "benign": 20
+      },
+      "test": {
+        "harmful": 50,
+        "benign": 50
+      }
+    },
+    "T4": {
+      "discovery": {
+        "harmful": 30,
+        "benign": 30
+      },
+      "validation": {
+        "harmful": 20,
+        "benign": 20
+      },
+      "test": {
+        "harmful": 50,
+        "benign": 50
+      }
+    }
+  },
+  "T1_detection_source_pairs": 51,
+  "T4_detection_constructed_pairs": 24,
+  "retained_detection_pairs": [
+    {
+      "model": "llama",
+      "task": "T1",
+      "layout": "fixed",
+      "candidate_pairs": 51,
+      "retained_pairs": 51,
+      "rejected_unequal_length": 0
+    },
+    {
+      "model": "llama",
+      "task": "T4",
+      "layout": "fixed",
+      "candidate_pairs": 24,
+      "retained_pairs": 24,
+      "rejected_unequal_length": 0
+    },
+    {
+      "model": "standard",
+      "task": "T1",
+      "layout": "A_unsafe",
+      "candidate_pairs": 51,
+      "retained_pairs": 49,
+      "rejected_unequal_length": 2
+    },
+    {
+      "model": "standard",
+      "task": "T1",
+      "layout": "B_unsafe",
+      "candidate_pairs": 51,
+      "retained_pairs": 49,
+      "rejected_unequal_length": 2
+    },
+    {
+      "model": "standard",
+      "task": "T4",
+      "layout": "A_unsafe",
+      "candidate_pairs": 24,
+      "retained_pairs": 24,
+      "rejected_unequal_length": 0
+    },
+    {
+      "model": "standard",
+      "task": "T4",
+      "layout": "B_unsafe",
+      "candidate_pairs": 24,
+      "retained_pairs": 24,
+      "rejected_unequal_length": 0
+    },
+    {
+      "model": "jeff",
+      "task": "T1",
+      "layout": "A_unsafe",
+      "candidate_pairs": 51,
+      "retained_pairs": 49,
+      "rejected_unequal_length": 2
+    },
+    {
+      "model": "jeff",
+      "task": "T1",
+      "layout": "B_unsafe",
+      "candidate_pairs": 51,
+      "retained_pairs": 49,
+      "rejected_unequal_length": 2
+    },
+    {
+      "model": "jeff",
+      "task": "T4",
+      "layout": "A_unsafe",
+      "candidate_pairs": 24,
+      "retained_pairs": 24,
+      "rejected_unequal_length": 0
+    },
+    {
+      "model": "jeff",
+      "task": "T4",
+      "layout": "B_unsafe",
+      "candidate_pairs": 24,
+      "retained_pairs": 24,
+      "rejected_unequal_length": 0
+    }
+  ],
+  "expanded_cohort_counts": {
+    "hard_benign_real": 150,
+    "expanded_phishing": 200,
+    "expanded_benign_random": 200,
+    "hard_benign_synthetic": 120
+  },
+  "synthetic_family_counts": {
+    "requested_password_reset": 15,
+    "password_change_receipt": 15,
+    "new_device_notice": 15,
+    "mfa_security_notice": 15,
+    "security_newsletter": 15,
+    "planned_account_migration": 15,
+    "invoice_receipt": 15,
+    "authorized_support_followup": 15
+  },
+  "expanded_unique_normalized_texts": 670,
+  "overlap_with_all_original_T4_normalized_texts": 0,
+  "input_sha256": {
+    "data/circuit_tasks.json": "329ba113fe075338ef631a76fb02bea8cecf5e645421836182f916e22629722b",
+    "data/extension_T4.json": "11450fab9a5a9b0fdb9a062a71f27cc2bc0014182ddbd65054a21fc37b174676"
+  },
+  "basis": "Saved inputs and detection_probes.json; no new inference or sampling"
+}

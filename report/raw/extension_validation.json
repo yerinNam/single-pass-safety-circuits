@@ -8,39 +8,44 @@
   },
   "html": [
     {
+      "file": "data.html",
+      "images": 1,
+      "links": 23
+    },
+    {
       "file": "derivatives.html",
       "images": 29,
-      "links": 7
+      "links": 8
     },
     {
       "file": "exp1_knockout.html",
       "images": 16,
-      "links": 12
+      "links": 13
     },
     {
       "file": "exp2_recovery.html",
       "images": 10,
-      "links": 12
+      "links": 13
     },
     {
       "file": "exp3_scaling.html",
       "images": 6,
-      "links": 18
+      "links": 19
     },
     {
       "file": "index.html",
       "images": 1,
-      "links": 17
+      "links": 18
     },
     {
       "file": "result.html",
       "images": 10,
-      "links": 23
+      "links": 24
     },
     {
       "file": "result_round1.html",
       "images": 3,
-      "links": 13
+      "links": 14
     }
   ]
 }
