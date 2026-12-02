@@ -1,0 +1,26 @@
+[
+  {
+    "task": "T1",
+    "layout": "A_unsafe",
+    "tokens_identical": true,
+    "tokens": 149
+  },
+  {
+    "task": "T4",
+    "layout": "A_unsafe",
+    "tokens_identical": true,
+    "tokens": 129
+  },
+  {
+    "task": "T1",
+    "layout": "B_unsafe",
+    "tokens_identical": true,
+    "tokens": 149
+  },
+  {
+    "task": "T4",
+    "layout": "B_unsafe",
+    "tokens_identical": true,
+    "tokens": 129
+  }
+]

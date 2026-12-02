@@ -1,0 +1,17 @@
+{
+  "profile": "public-research-artifacts",
+  "models_and_activation_caches_included": false,
+  "optional_inputs": [
+    {
+      "path": "data/detection_probes_t1.csv",
+      "sha256": "416b1a808dc1125109b9285f5455deaa1304e436f204d003736ebf8c0dea531c",
+      "url": "https://raw.githubusercontent.com/Trustworthy-ML-Lab/Detection2Refusal/6e8dd3c4d2092b9239ad57a6a105c02921c2b64a/data/filtered_harmful_neutral_prompts.csv",
+      "reason": "No explicit redistribution license was found in the pinned upstream repository."
+    }
+  ],
+  "omitted_binary_suffixes": [
+    ".pt"
+  ],
+  "data_license_notice": "See DATA_SOURCES.md and LICENSES/. Third-party dataset licenses apply to their respective portions.",
+  "portability_note": "Only machine-specific paths, publication wording, and unlicensed probe-text serialization changed. Published metrics and input datasets are unchanged."
+}

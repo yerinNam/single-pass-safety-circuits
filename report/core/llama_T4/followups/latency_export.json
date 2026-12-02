@@ -1,0 +1,47 @@
+{
+  "recipe": {
+    "model": "meta-llama/Llama-Guard-3-8B",
+    "revision": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+    "alpha": 1.0,
+    "selection": {}
+  },
+  "latency": {
+    "baseline": [
+      {
+        "median_ms": 15.631288522854447,
+        "p95_ms": 65.49595507094637,
+        "n": 40
+      },
+      {
+        "median_ms": 15.292570926249027,
+        "p95_ms": 65.6357363332063,
+        "n": 40
+      },
+      {
+        "median_ms": 15.658261603675783,
+        "p95_ms": 65.68078565178439,
+        "n": 40
+      }
+    ],
+    "scaled": [
+      {
+        "median_ms": 15.5582184670493,
+        "p95_ms": 65.34117547562346,
+        "n": 40
+      },
+      {
+        "median_ms": 15.40140446741134,
+        "p95_ms": 64.9475239799358,
+        "n": 40
+      },
+      {
+        "median_ms": 15.124835073947906,
+        "p95_ms": 64.60331320995465,
+        "n": 40
+      }
+    ]
+  },
+  "round_trip_verified": true,
+  "expected_margin": -2.25,
+  "actual_margin": -2.25
+}

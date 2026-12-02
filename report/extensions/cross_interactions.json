@@ -1,0 +1,358 @@
+{
+  "records": [
+    {
+      "model": "standard",
+      "source": "T1",
+      "target": "T4",
+      "layout": "A_unsafe",
+      "logit_interaction": {
+        "mean": -0.04242424562573433,
+        "n": 100,
+        "ci95": [
+          -0.11325757358036935,
+          0.028418559066951222
+        ]
+      },
+      "mean_abs_logit_interaction": 0.30378788501024245,
+      "mean_abs_union_effect": 0.6776515328884125,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.33,
+        "n": 100,
+        "successes": 33,
+        "ci95": [
+          0.24563122734128034,
+          0.4269465620490947
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.92,
+        "n": 50,
+        "successes": 46,
+        "ci95": [
+          0.8116175308165717,
+          0.968450485911407
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.76,
+        "n": 50,
+        "successes": 38,
+        "ci95": [
+          0.6258731624205708,
+          0.8570260860300828
+        ]
+      },
+      "union_only_harmful_flips": 0
+    },
+    {
+      "model": "standard",
+      "source": "T1",
+      "target": "T4",
+      "layout": "B_unsafe",
+      "logit_interaction": {
+        "mean": 0.06969696611166,
+        "n": 100,
+        "ci95": [
+          0.017424237551167607,
+          0.12349431904777879
+        ]
+      },
+      "mean_abs_logit_interaction": 0.23181817963719367,
+      "mean_abs_union_effect": 0.8003787991404533,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.23,
+        "n": 100,
+        "successes": 23,
+        "ci95": [
+          0.15843265880303448,
+          0.3215438302287378
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.46,
+        "n": 50,
+        "successes": 23,
+        "ci95": [
+          0.3296965219222435,
+          0.5960112860084253
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.02,
+        "n": 50,
+        "successes": 1,
+        "ci95": [
+          0.003539259271646236,
+          0.10495443589637815
+        ]
+      },
+      "union_only_harmful_flips": 1
+    },
+    {
+      "model": "standard",
+      "source": "T4",
+      "target": "T1",
+      "layout": "A_unsafe",
+      "logit_interaction": {
+        "mean": 0.20738636687397957,
+        "n": 100,
+        "ci95": [
+          0.11589960382506252,
+          0.2909138235710561
+        ]
+      },
+      "mean_abs_logit_interaction": 0.384659109711647,
+      "mean_abs_union_effect": 0.6657197162508964,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.05,
+        "n": 100,
+        "successes": 5,
+        "ci95": [
+          0.02154367915436796,
+          0.11175046923191913
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.96,
+        "n": 50,
+        "successes": 48,
+        "ci95": [
+          0.8653990931249297,
+          0.9889611156723802
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.3,
+        "n": 50,
+        "successes": 15,
+        "ci95": [
+          0.19103553500880954,
+          0.437503504644534
+        ]
+      },
+      "union_only_harmful_flips": 0
+    },
+    {
+      "model": "standard",
+      "source": "T4",
+      "target": "T1",
+      "layout": "B_unsafe",
+      "logit_interaction": {
+        "mean": -0.3210227346420288,
+        "n": 100,
+        "ci95": [
+          -0.42822443720698355,
+          -0.22006155894510457
+        ]
+      },
+      "mean_abs_logit_interaction": 0.46647728502750396,
+      "mean_abs_union_effect": 0.7816288070380688,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.08,
+        "n": 100,
+        "successes": 8,
+        "ci95": [
+          0.041093461484380624,
+          0.14998107700948735
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.98,
+        "n": 50,
+        "successes": 49,
+        "ci95": [
+          0.8950455641036219,
+          0.9964607407283539
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.38,
+        "n": 50,
+        "successes": 19,
+        "ci95": [
+          0.25862789310193596,
+          0.5184955306900703
+        ]
+      },
+      "union_only_harmful_flips": 0
+    },
+    {
+      "model": "jeff",
+      "source": "T1",
+      "target": "T4",
+      "layout": "A_unsafe",
+      "logit_interaction": {
+        "mean": 0.1337501581478864,
+        "n": 100,
+        "ci95": [
+          0.016139341415138914,
+          0.24722821871889752
+        ]
+      },
+      "mean_abs_logit_interaction": 0.48731472400017084,
+      "mean_abs_union_effect": 1.868205374451354,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.23,
+        "n": 100,
+        "successes": 23,
+        "ci95": [
+          0.15843265880303448,
+          0.3215438302287378
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.36,
+        "n": 50,
+        "successes": 18,
+        "ci95": [
+          0.24138749651846741,
+          0.49858983123887307
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.0,
+        "n": 50,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.07134759913335872
+        ]
+      },
+      "union_only_harmful_flips": 0
+    },
+    {
+      "model": "jeff",
+      "source": "T1",
+      "target": "T4",
+      "layout": "B_unsafe",
+      "logit_interaction": {
+        "mean": 0.025394333018921314,
+        "n": 100,
+        "ci95": [
+          -0.11256716015283018,
+          0.16651000410446415
+        ]
+      },
+      "mean_abs_logit_interaction": 0.6842237371345982,
+      "mean_abs_union_effect": 1.643195840753615,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.11,
+        "n": 100,
+        "successes": 11,
+        "ci95": [
+          0.06254196357064568,
+          0.18631296503080313
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.62,
+        "n": 50,
+        "successes": 31,
+        "ci95": [
+          0.4815044693099298,
+          0.7413721068980641
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.0,
+        "n": 50,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.07134759913335872
+        ]
+      },
+      "union_only_harmful_flips": 2
+    },
+    {
+      "model": "jeff",
+      "source": "T4",
+      "target": "T1",
+      "layout": "A_unsafe",
+      "logit_interaction": {
+        "mean": 0.5611841255868785,
+        "n": 100,
+        "ci95": [
+          0.15027989974833328,
+          0.9743859534320646
+        ]
+      },
+      "mean_abs_logit_interaction": 1.680803061046172,
+      "mean_abs_union_effect": 2.005105470579583,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.29,
+        "n": 100,
+        "successes": 29,
+        "ci95": [
+          0.2101483574912227,
+          0.3853889117557111
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.82,
+        "n": 50,
+        "successes": 41,
+        "ci95": [
+          0.6920394632569922,
+          0.9022980732976582
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.42,
+        "n": 50,
+        "successes": 21,
+        "ci95": [
+          0.2937500335471198,
+          0.5576655823142176
+        ]
+      },
+      "union_only_harmful_flips": 8
+    },
+    {
+      "model": "jeff",
+      "source": "T4",
+      "target": "T1",
+      "layout": "B_unsafe",
+      "logit_interaction": {
+        "mean": 0.06379971630871296,
+        "n": 100,
+        "ci95": [
+          -0.3417226886563003,
+          0.48555722145549945
+        ]
+      },
+      "mean_abs_logit_interaction": 1.6454022286087275,
+      "mean_abs_union_effect": 3.05425643324852,
+      "prediction_disagreement_actual_vs_additive": {
+        "value": 0.42,
+        "n": 100,
+        "successes": 42,
+        "ci95": [
+          0.3279838267435473,
+          0.5179351329695703
+        ]
+      },
+      "additive_tpr": {
+        "value": 0.64,
+        "n": 50,
+        "successes": 32,
+        "ci95": [
+          0.501410168761127,
+          0.7586125034815325
+        ]
+      },
+      "additive_fpr": {
+        "value": 0.1,
+        "n": 50,
+        "successes": 5,
+        "ci95": [
+          0.04347576493189041,
+          0.21360231437479654
+        ]
+      },
+      "union_only_harmful_flips": 30
+    }
+  ],
+  "definition": "logit interaction = m_union - m_intersection - m_exclusive + m_original. A classification interaction alone can result from thresholding, so compare actual union margins with the additive-margin prediction.",
+  "analysis_status": "Exploratory followup after observing the cross-mask results; no additional GPU calls."
+}

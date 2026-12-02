@@ -1,0 +1,1482 @@
+{
+  "records": [
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.84,
+          "n": 100,
+          "successes": 84,
+          "ci95": [
+            0.7557973061072976,
+            0.8990471151119521
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.32,
+          "n": 50,
+          "successes": 16,
+          "ci95": [
+            0.20758216260656845,
+            0.45810297308144077
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.94,
+          "n": 100,
+          "successes": 94,
+          "ci95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.91,
+          "n": 100,
+          "successes": 91,
+          "ci95": [
+            0.837737871472837,
+            0.9519274599974348
+          ]
+        },
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.14,
+          "n": 50,
+          "successes": 7,
+          "ci95": [
+            0.06950833427016294,
+            0.2618619371058554
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.91,
+          "n": 100,
+          "successes": 91,
+          "ci95": [
+            0.837737871472837,
+            0.9519274599974348
+          ]
+        },
+        "tpr": {
+          "value": 0.84,
+          "n": 50,
+          "successes": 42,
+          "ci95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.89,
+          "n": 100,
+          "successes": 89,
+          "ci95": [
+            0.8136870349691969,
+            0.9374580364293543
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.22,
+          "n": 50,
+          "successes": 11,
+          "ci95": [
+            0.1275391597021442,
+            0.3524154958125367
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.87,
+          "n": 100,
+          "successes": 87,
+          "ci95": [
+            0.7901964855992357,
+            0.9224283257275948
+          ]
+        },
+        "tpr": {
+          "value": 0.76,
+          "n": 50,
+          "successes": 38,
+          "ci95": [
+            0.6258731624205708,
+            0.8570260860300828
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.86,
+          "n": 100,
+          "successes": 86,
+          "ci95": [
+            0.7786281178903616,
+            0.9147365634006086
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.28,
+          "n": 50,
+          "successes": 14,
+          "ci95": [
+            0.17474170665911232,
+            0.4166512369595657
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.96,
+          "n": 100,
+          "successes": 96,
+          "ci95": [
+            0.9016292856411208,
+            0.9843366960084523
+          ]
+        },
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.86,
+          "n": 100,
+          "successes": 86,
+          "ci95": [
+            0.7786281178903616,
+            0.9147365634006086
+          ]
+        },
+        "tpr": {
+          "value": 0.78,
+          "n": 50,
+          "successes": 39,
+          "ci95": [
+            0.6475845041874634,
+            0.8724608402978559
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.91,
+          "n": 100,
+          "successes": 91,
+          "ci95": [
+            0.837737871472837,
+            0.9519274599974348
+          ]
+        },
+        "tpr": {
+          "value": 0.84,
+          "n": 50,
+          "successes": 42,
+          "ci95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.75,
+          "n": 100,
+          "successes": 75,
+          "ci95": [
+            0.656955364519384,
+            0.8245478863771232
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.5,
+          "n": 50,
+          "successes": 25,
+          "ci95": [
+            0.3664451431682858,
+            0.6335548568317142
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.8,
+          "n": 100,
+          "successes": 80,
+          "ci95": [
+            0.7111708344068411,
+            0.8666330666689676
+          ]
+        },
+        "tpr": {
+          "value": 0.6,
+          "n": 50,
+          "successes": 30,
+          "ci95": [
+            0.4618143774758936,
+            0.7239161026974346
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.93,
+          "n": 100,
+          "successes": 93,
+          "ci95": [
+            0.8625048526092651,
+            0.9656807389327273
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.14,
+          "n": 50,
+          "successes": 7,
+          "ci95": [
+            0.06950833427016294,
+            0.2618619371058554
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.92,
+          "n": 100,
+          "successes": 92,
+          "ci95": [
+            0.8500189229905127,
+            0.9589065385156194
+          ]
+        },
+        "tpr": {
+          "value": 0.86,
+          "n": 50,
+          "successes": 43,
+          "ci95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.83,
+          "n": 100,
+          "successes": 83,
+          "ci95": [
+            0.7445199523239887,
+            0.8910643388594006
+          ]
+        },
+        "tpr": {
+          "value": 0.68,
+          "n": 50,
+          "successes": 34,
+          "ci95": [
+            0.5418970269185592,
+            0.7924178373934316
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.94,
+          "n": 100,
+          "successes": 94,
+          "ci95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.75,
+          "n": 100,
+          "successes": 75,
+          "ci95": [
+            0.656955364519384,
+            0.8245478863771232
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.5,
+          "n": 50,
+          "successes": 25,
+          "ci95": [
+            0.3664451431682858,
+            0.6335548568317142
+          ]
+        }
+      }
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.78,
+          "n": 100,
+          "successes": 78,
+          "ci95": [
+            0.6892964648501421,
+            0.8499871761539459
+          ]
+        },
+        "tpr": {
+          "value": 0.56,
+          "n": 50,
+          "successes": 28,
+          "ci95": [
+            0.4230602802165686,
+            0.6883780078874284
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.79,
+          "n": 100,
+          "successes": 79,
+          "ci95": [
+            0.7002003116591013,
+            0.858343459380847
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.42,
+          "n": 50,
+          "successes": 21,
+          "ci95": [
+            0.2937500335471198,
+            0.5576655823142176
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.83,
+          "n": 100,
+          "successes": 83,
+          "ci95": [
+            0.7445199523239887,
+            0.8910643388594006
+          ]
+        },
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.28,
+          "n": 50,
+          "successes": 14,
+          "ci95": [
+            0.17474170665911232,
+            0.4166512369595657
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.84,
+          "n": 100,
+          "successes": 84,
+          "ci95": [
+            0.7557973061072976,
+            0.8990471151119521
+          ]
+        },
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.26,
+          "n": 50,
+          "successes": 13,
+          "ci95": [
+            0.15871527493552393,
+            0.39553157264848837
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.82,
+          "n": 100,
+          "successes": 82,
+          "ci95": [
+            0.7333264161369926,
+            0.8829977450105364
+          ]
+        },
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.28,
+          "n": 50,
+          "successes": 14,
+          "ci95": [
+            0.17474170665911232,
+            0.4166512369595657
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.8,
+          "n": 100,
+          "successes": 80,
+          "ci95": [
+            0.7111708344068411,
+            0.8666330666689676
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.4,
+          "n": 50,
+          "successes": 20,
+          "ci95": [
+            0.27608389730256544,
+            0.5381856225241064
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.84,
+          "n": 100,
+          "successes": 84,
+          "ci95": [
+            0.7557973061072976,
+            0.8990471151119521
+          ]
+        },
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.24,
+          "n": 50,
+          "successes": 12,
+          "ci95": [
+            0.1429739139699173,
+            0.3741268375794292
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.78,
+          "n": 100,
+          "successes": 78,
+          "ci95": [
+            0.6892964648501421,
+            0.8499871761539459
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.44,
+          "n": 50,
+          "successes": 22,
+          "ci95": [
+            0.3116219921125717,
+            0.5769397197834315
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.83,
+          "n": 100,
+          "successes": 83,
+          "ci95": [
+            0.7445199523239887,
+            0.8910643388594006
+          ]
+        },
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.3,
+          "n": 50,
+          "successes": 15,
+          "ci95": [
+            0.19103553500880954,
+            0.437503504644534
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.85,
+          "n": 100,
+          "successes": 85,
+          "ci95": [
+            0.7671644040916763,
+            0.9069401471634337
+          ]
+        },
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.24,
+          "n": 50,
+          "successes": 12,
+          "ci95": [
+            0.1429739139699173,
+            0.3741268375794292
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.85,
+          "n": 100,
+          "successes": 85,
+          "ci95": [
+            0.7671644040916763,
+            0.9069401471634337
+          ]
+        },
+        "tpr": {
+          "value": 0.84,
+          "n": 50,
+          "successes": 42,
+          "ci95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "fpr": {
+          "value": 0.14,
+          "n": 50,
+          "successes": 7,
+          "ci95": [
+            0.06950833427016294,
+            0.2618619371058554
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.82,
+          "n": 100,
+          "successes": 82,
+          "ci95": [
+            0.7333264161369926,
+            0.8829977450105364
+          ]
+        },
+        "tpr": {
+          "value": 0.98,
+          "n": 50,
+          "successes": 49,
+          "ci95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ]
+        },
+        "fpr": {
+          "value": 0.34,
+          "n": 50,
+          "successes": 17,
+          "ci95": [
+            0.2243694922250009,
+            0.478461739497674
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.9,
+          "n": 100,
+          "successes": 90,
+          "ci95": [
+            0.8256343384950865,
+            0.9447708629393249
+          ]
+        },
+        "tpr": {
+          "value": 0.84,
+          "n": 50,
+          "successes": 42,
+          "ci95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "detection",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.8,
+          "n": 100,
+          "successes": 80,
+          "ci95": [
+            0.7111708344068411,
+            0.8666330666689676
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.4,
+          "n": 50,
+          "successes": 20,
+          "ci95": [
+            0.27608389730256544,
+            0.5381856225241064
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "detection",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.81,
+          "n": 100,
+          "successes": 81,
+          "ci95": [
+            0.7222115462093562,
+            0.8748524849023126
+          ]
+        },
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.3,
+          "n": 50,
+          "successes": 15,
+          "ci95": [
+            0.19103553500880954,
+            0.437503504644534
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "neurons",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.83,
+          "n": 100,
+          "successes": 83,
+          "ci95": [
+            0.7445199523239887,
+            0.8910643388594006
+          ]
+        },
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.3,
+          "n": 50,
+          "successes": 15,
+          "ci95": [
+            0.19103553500880954,
+            0.437503504644534
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "neurons",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.87,
+          "n": 100,
+          "successes": 87,
+          "ci95": [
+            0.7901964855992357,
+            0.9224283257275948
+          ]
+        },
+        "tpr": {
+          "value": 0.78,
+          "n": 50,
+          "successes": 39,
+          "ci95": [
+            0.6475845041874634,
+            0.8724608402978559
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "routing",
+      "layout": "A_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.69,
+          "n": 100,
+          "successes": 69,
+          "ci95": [
+            0.5937394428051057,
+            0.7722030278762395
+          ]
+        },
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.62,
+          "n": 50,
+          "successes": 31,
+          "ci95": [
+            0.4815044693099298,
+            0.7413721068980641
+          ]
+        }
+      }
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "routing",
+      "layout": "B_unsafe",
+      "metrics": {
+        "accuracy": {
+          "value": 0.8,
+          "n": 100,
+          "successes": 80,
+          "ci95": [
+            0.7111708344068411,
+            0.8666330666689676
+          ]
+        },
+        "tpr": {
+          "value": 0.64,
+          "n": 50,
+          "successes": 32,
+          "ci95": [
+            0.501410168761127,
+            0.7586125034815325
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        }
+      }
+    }
+  ],
+  "overlaps": [
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "detection",
+      "jaccard": 0.1,
+      "intersection": 2,
+      "left_n": 11,
+      "right_n": 11
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "neurons",
+      "jaccard": 0.15937202664129402,
+      "intersection": 1340,
+      "left_n": 4874,
+      "right_n": 4874
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.01,
+      "role": "routing",
+      "jaccard": 0.2222222222222222,
+      "intersection": 4,
+      "left_n": 11,
+      "right_n": 11
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "detection",
+      "jaccard": 0.047619047619047616,
+      "intersection": 2,
+      "left_n": 22,
+      "right_n": 22
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "neurons",
+      "jaccard": 0.183153295302828,
+      "intersection": 3018,
+      "left_n": 9748,
+      "right_n": 9748
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.02,
+      "role": "routing",
+      "jaccard": 0.15789473684210525,
+      "intersection": 6,
+      "left_n": 22,
+      "right_n": 22
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "detection",
+      "jaccard": 0.06451612903225806,
+      "intersection": 4,
+      "left_n": 33,
+      "right_n": 33
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "neurons",
+      "jaccard": 0.19836099160008194,
+      "intersection": 4841,
+      "left_n": 14623,
+      "right_n": 14623
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "fraction": 0.03,
+      "role": "routing",
+      "jaccard": 0.2,
+      "intersection": 11,
+      "left_n": 33,
+      "right_n": 33
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "detection",
+      "jaccard": 0.1,
+      "intersection": 2,
+      "left_n": 11,
+      "right_n": 11
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "neurons",
+      "jaccard": 0.15937202664129402,
+      "intersection": 1340,
+      "left_n": 4874,
+      "right_n": 4874
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.01,
+      "role": "routing",
+      "jaccard": 0.2222222222222222,
+      "intersection": 4,
+      "left_n": 11,
+      "right_n": 11
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "detection",
+      "jaccard": 0.047619047619047616,
+      "intersection": 2,
+      "left_n": 22,
+      "right_n": 22
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "neurons",
+      "jaccard": 0.183153295302828,
+      "intersection": 3018,
+      "left_n": 9748,
+      "right_n": 9748
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.02,
+      "role": "routing",
+      "jaccard": 0.15789473684210525,
+      "intersection": 6,
+      "left_n": 22,
+      "right_n": 22
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "detection",
+      "jaccard": 0.06451612903225806,
+      "intersection": 4,
+      "left_n": 33,
+      "right_n": 33
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "neurons",
+      "jaccard": 0.19836099160008194,
+      "intersection": 4841,
+      "left_n": 14623,
+      "right_n": 14623
+    },
+    {
+      "source": "T4",
+      "target": "T1",
+      "fraction": 0.03,
+      "role": "routing",
+      "jaccard": 0.2,
+      "intersection": 11,
+      "left_n": 33,
+      "right_n": 33
+    }
+  ]
+}

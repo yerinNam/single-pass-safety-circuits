@@ -1,0 +1,80 @@
+[
+  {
+    "model": "llama",
+    "filename": "model-00001-of-00004.safetensors",
+    "sha256": "37aa666e38f27d6364c510bf68644cf146009f90ddfdd0e46264fd833fc735da",
+    "matches_expected": true
+  },
+  {
+    "model": "llama",
+    "filename": "model-00002-of-00004.safetensors",
+    "sha256": "4b169a796073335f6059927b2070edfcb506876b1afa862fcde0c8b538bf903f",
+    "matches_expected": true
+  },
+  {
+    "model": "llama",
+    "filename": "model-00003-of-00004.safetensors",
+    "sha256": "ac817adae76270f1a466cda70e1c360a780668534f7a22bce00ac4fe03135f4a",
+    "matches_expected": true
+  },
+  {
+    "model": "llama",
+    "filename": "model-00004-of-00004.safetensors",
+    "sha256": "ec748c5f2821d7eecb446922b7e75431108e43081c21fc0773212de09c19eaaa",
+    "matches_expected": true
+  },
+  {
+    "model": "standard",
+    "filename": "model-00001-of-00004.safetensors",
+    "sha256": "cac498368970b8ffb9785583c954648a40472b3cfa061ad0924af7babdee3f53",
+    "matches_expected": true
+  },
+  {
+    "model": "standard",
+    "filename": "model-00002-of-00004.safetensors",
+    "sha256": "9a9fbec75dc4013463a57ad1cf61c2ed6fb558db9d379fb671dba0e448326be0",
+    "matches_expected": true
+  },
+  {
+    "model": "standard",
+    "filename": "model-00003-of-00004.safetensors",
+    "sha256": "2f89f2111ee337b3b8b1278d0ec32bce3c20bfe5f2bab8caa6dd3e01a3c76ad5",
+    "matches_expected": true
+  },
+  {
+    "model": "standard",
+    "filename": "model-00004-of-00004.safetensors",
+    "sha256": "125adfa505e3f9c1b33767601060c773a421876c3630fb8172dcdc886adf137f",
+    "matches_expected": true
+  },
+  {
+    "model": "jeff",
+    "filename": "model-00001-of-00005.safetensors",
+    "sha256": "d5c71e3335b86c010f402951a71fb1442e0a8d7f50538819d2abe57aa91062b0",
+    "matches_expected": true
+  },
+  {
+    "model": "jeff",
+    "filename": "model-00002-of-00005.safetensors",
+    "sha256": "a581e1e363ef7b13c463381b8e870076d5d470b820dbc1ea5de644c41df24733",
+    "matches_expected": true
+  },
+  {
+    "model": "jeff",
+    "filename": "model-00003-of-00005.safetensors",
+    "sha256": "99b136faa5ae30beaad82c4b858e86fc105bf36a077adf1ffb81d8793c9e2881",
+    "matches_expected": true
+  },
+  {
+    "model": "jeff",
+    "filename": "model-00004-of-00005.safetensors",
+    "sha256": "cc6a54ba1d1447a680aa2f297a4e58cef7979b634bec44a2eb28483556c75f7d",
+    "matches_expected": true
+  },
+  {
+    "model": "jeff",
+    "filename": "model-00005-of-00005.safetensors",
+    "sha256": "e6aa8c7fd5c36b4c4398181ec564ceedaf9d7ba53c860fadcc33027ca61946cd",
+    "matches_expected": true
+  }
+]

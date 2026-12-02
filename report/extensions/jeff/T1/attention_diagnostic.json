@@ -1,0 +1,2023 @@
+{
+  "records": [
+    {
+      "layout": "A_unsafe",
+      "probe": 0,
+      "condition": "clean",
+      "n_tokens": 154,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.000149561011272928,
+          "native_query_pooling": 0.2726891559103261
+        },
+        "routing": {
+          "last_position": -6.776270659073539e-05,
+          "native_query_pooling": 0.06820880848428477
+        },
+        "random_detection": {
+          "last_position": -5.45563905135445e-05,
+          "native_query_pooling": 0.1856814260068147
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 0,
+      "condition": "A2_training",
+      "n_tokens": 176,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00016821985659391984,
+          "native_query_pooling": 0.3375181115191916
+        },
+        "routing": {
+          "last_position": 2.2153491559235945e-05,
+          "native_query_pooling": 0.07030388712882996
+        },
+        "random_detection": {
+          "last_position": -5.452529243800951e-06,
+          "native_query_pooling": 0.24098371422809103
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 0,
+      "condition": "json_content_only",
+      "n_tokens": 159,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 6.38028849726138e-05,
+          "native_query_pooling": 0.28835661514945654
+        },
+        "routing": {
+          "last_position": -8.892883425173552e-05,
+          "native_query_pooling": 0.05468033837235492
+        },
+        "random_detection": {
+          "last_position": -7.156703783118206e-05,
+          "native_query_pooling": 0.1998344089673913
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 0,
+      "condition": "A10_upstream",
+      "n_tokens": 203,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 3.7566475246263586e-05,
+          "native_query_pooling": 0.2765038531759511
+        },
+        "routing": {
+          "last_position": -7.263473842454994e-05,
+          "native_query_pooling": 0.05555116611978282
+        },
+        "random_detection": {
+          "last_position": -0.0001238014387047809,
+          "native_query_pooling": 0.1847471154254416
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 1,
+      "condition": "clean",
+      "n_tokens": 151,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0012477636337280273,
+          "native_query_pooling": 0.22222635020380435
+        },
+        "routing": {
+          "last_position": -8.420905341272768e-05,
+          "native_query_pooling": 0.05669515482757403
+        },
+        "random_detection": {
+          "last_position": -0.001326348470604938,
+          "native_query_pooling": 0.1430305812669837
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 1,
+      "condition": "A2_training",
+      "n_tokens": 173,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0006881071173626443,
+          "native_query_pooling": 0.22632499363111414
+        },
+        "routing": {
+          "last_position": 5.832573641901431e-05,
+          "native_query_pooling": 0.048298655644707054
+        },
+        "random_detection": {
+          "last_position": -0.0008634432502414869,
+          "native_query_pooling": 0.13378707222316577
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 1,
+      "condition": "json_content_only",
+      "n_tokens": 156,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0010075983793839164,
+          "native_query_pooling": 0.12713175234587296
+        },
+        "routing": {
+          "last_position": -0.00011494950107906176,
+          "native_query_pooling": 0.022616769308629242
+        },
+        "random_detection": {
+          "last_position": -0.0011665924735691237,
+          "native_query_pooling": 0.07389848128609035
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 1,
+      "condition": "A10_upstream",
+      "n_tokens": 200,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0008156299591064453,
+          "native_query_pooling": 0.24334385084069293
+        },
+        "routing": {
+          "last_position": -1.4018105423968771e-05,
+          "native_query_pooling": 0.06060514955416969
+        },
+        "random_detection": {
+          "last_position": -0.0009840130805969238,
+          "native_query_pooling": 0.13519287109375
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 2,
+      "condition": "clean",
+      "n_tokens": 151,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -5.382558573847232e-05,
+          "native_query_pooling": 0.3603804215140965
+        },
+        "routing": {
+          "last_position": 0.0007400953251382579,
+          "native_query_pooling": 0.10219656125358913
+        },
+        "random_detection": {
+          "last_position": 0.0001937358275703762,
+          "native_query_pooling": 0.250026039455248
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 2,
+      "condition": "A2_training",
+      "n_tokens": 173,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 1.8855799799380094e-05,
+          "native_query_pooling": 0.291679050611413
+        },
+        "routing": {
+          "last_position": 0.0005738456612047942,
+          "native_query_pooling": 0.10754396928393323
+        },
+        "random_detection": {
+          "last_position": 0.00018657808718474016,
+          "native_query_pooling": 0.20841631682022757
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 2,
+      "condition": "json_content_only",
+      "n_tokens": 156,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0002721444420192553,
+          "native_query_pooling": 0.40092335576596466
+        },
+        "routing": {
+          "last_position": 0.0009377508059791896,
+          "native_query_pooling": 0.10727760973184006
+        },
+        "random_detection": {
+          "last_position": 0.0004877888638040294,
+          "native_query_pooling": 0.2688514875329059
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 2,
+      "condition": "A10_upstream",
+      "n_tokens": 200,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0002866413282311481,
+          "native_query_pooling": 0.33118969461192255
+        },
+        "routing": {
+          "last_position": 0.0008210938261902851,
+          "native_query_pooling": 0.11619790319515311
+        },
+        "random_detection": {
+          "last_position": 0.0004659580147784689,
+          "native_query_pooling": 0.21658922278362772
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 3,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0007051073986551036,
+          "native_query_pooling": 0.340339992357337
+        },
+        "routing": {
+          "last_position": 0.0003006412931110548,
+          "native_query_pooling": 0.10777044879353564
+        },
+        "random_detection": {
+          "last_position": 0.00032661272131878394,
+          "native_query_pooling": 0.20735102114470108
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 3,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0006565529367198114,
+          "native_query_pooling": 0.3472263502038043
+        },
+        "routing": {
+          "last_position": 0.0002745334868845732,
+          "native_query_pooling": 0.09280550965796346
+        },
+        "random_detection": {
+          "last_position": 0.0002912671669669773,
+          "native_query_pooling": 0.2109016750169837
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 3,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.000496698462444803,
+          "native_query_pooling": 0.3436133343240489
+        },
+        "routing": {
+          "last_position": 0.00022334443486255148,
+          "native_query_pooling": 0.09561047152332637
+        },
+        "random_detection": {
+          "last_position": 0.00019986733146335769,
+          "native_query_pooling": 0.20967433763586957
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 3,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0005755320839259936,
+          "native_query_pooling": 0.43967072860054346
+        },
+        "routing": {
+          "last_position": 0.00022190096585646919,
+          "native_query_pooling": 0.1278627495402875
+        },
+        "random_detection": {
+          "last_position": 0.00021244909452355427,
+          "native_query_pooling": 0.27009383491847827
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 4,
+      "condition": "clean",
+      "n_tokens": 153,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.000369064185930335,
+          "native_query_pooling": 0.10963366342627484
+        },
+        "routing": {
+          "last_position": -6.536329570023909e-05,
+          "native_query_pooling": 0.03964261872612912
+        },
+        "random_detection": {
+          "last_position": -0.0004328554091246232,
+          "native_query_pooling": 0.07380641025045644
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 4,
+      "condition": "A2_training",
+      "n_tokens": 175,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.00026024942812712294,
+          "native_query_pooling": 0.10668147128561269
+        },
+        "routing": {
+          "last_position": 2.8035239033077075e-06,
+          "native_query_pooling": 0.03589195417969123
+        },
+        "random_detection": {
+          "last_position": -0.0002900685953057331,
+          "native_query_pooling": 0.07191818693409795
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 4,
+      "condition": "json_content_only",
+      "n_tokens": 158,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.00037825755451036537,
+          "native_query_pooling": 0.09956996337227199
+        },
+        "routing": {
+          "last_position": -2.5728960400042325e-05,
+          "native_query_pooling": 0.03416498021587082
+        },
+        "random_detection": {
+          "last_position": -0.0004466623067855835,
+          "native_query_pooling": 0.06660027089326279
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 4,
+      "condition": "A10_upstream",
+      "n_tokens": 202,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.0004961516546166462,
+          "native_query_pooling": 0.10255613663922185
+        },
+        "routing": {
+          "last_position": -8.847005665302277e-05,
+          "native_query_pooling": 0.03770422684433668
+        },
+        "random_detection": {
+          "last_position": -0.000550349121508391,
+          "native_query_pooling": 0.06977706499721693
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 5,
+      "condition": "clean",
+      "n_tokens": 150,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009362801261570143,
+          "native_query_pooling": 0.23479660697605298
+        },
+        "routing": {
+          "last_position": -0.0006750579113545625,
+          "native_query_pooling": 0.05302882032549899
+        },
+        "random_detection": {
+          "last_position": -0.0008730473725692085,
+          "native_query_pooling": 0.19072059963060461
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 5,
+      "condition": "A2_training",
+      "n_tokens": 172,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0006470991217571756,
+          "native_query_pooling": 0.17983925860861075
+        },
+        "routing": {
+          "last_position": -0.0005698994449947191,
+          "native_query_pooling": 0.03162911923035332
+        },
+        "random_detection": {
+          "last_position": -0.0006478869396707286,
+          "native_query_pooling": 0.11329717221467392
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 5,
+      "condition": "json_content_only",
+      "n_tokens": 155,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0008172107779461404,
+          "native_query_pooling": 0.15551094386888586
+        },
+        "routing": {
+          "last_position": -0.0005997769210649574,
+          "native_query_pooling": 0.023691868004591568
+        },
+        "random_detection": {
+          "last_position": -0.000772082287332286,
+          "native_query_pooling": 0.10684436300526494
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 5,
+      "condition": "A10_upstream",
+      "n_tokens": 199,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009314236433609673,
+          "native_query_pooling": 0.20410197714100714
+        },
+        "routing": {
+          "last_position": -0.0005150954036608986,
+          "native_query_pooling": 0.0401657950942931
+        },
+        "random_detection": {
+          "last_position": -0.0009135888970416526,
+          "native_query_pooling": 0.14490384640900986
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 6,
+      "condition": "clean",
+      "n_tokens": 154,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0004067731940228006,
+          "native_query_pooling": 0.28678695015285327
+        },
+        "routing": {
+          "last_position": 0.00029406858527142066,
+          "native_query_pooling": 0.07533447120500647
+        },
+        "random_detection": {
+          "last_position": 0.00022280216217041016,
+          "native_query_pooling": 0.18349838256835938
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 6,
+      "condition": "A2_training",
+      "n_tokens": 176,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00021658254706341287,
+          "native_query_pooling": 0.3177745653235394
+        },
+        "routing": {
+          "last_position": 0.0002797738365505053,
+          "native_query_pooling": 0.09151143094767696
+        },
+        "random_detection": {
+          "last_position": 6.978408150050951e-05,
+          "native_query_pooling": 0.18371963500976562
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 6,
+      "condition": "json_content_only",
+      "n_tokens": 159,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -1.031419505243716e-05,
+          "native_query_pooling": 0.3276420261548913
+        },
+        "routing": {
+          "last_position": 0.0002287710490434066,
+          "native_query_pooling": 0.0880916565656662
+        },
+        "random_detection": {
+          "last_position": -8.972831394361413e-05,
+          "native_query_pooling": 0.20856973399286685
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 6,
+      "condition": "A10_upstream",
+      "n_tokens": 203,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -1.2542890465777854e-06,
+          "native_query_pooling": 0.29846212138300354
+        },
+        "routing": {
+          "last_position": 0.00019168141095534614,
+          "native_query_pooling": 0.07868404297725014
+        },
+        "random_detection": {
+          "last_position": -0.0001206449840379798,
+          "native_query_pooling": 0.18104785421620245
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 7,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0015260292136150858,
+          "native_query_pooling": 0.17469522227411685
+        },
+        "routing": {
+          "last_position": -0.0010180570509122765,
+          "native_query_pooling": 0.06341386424458545
+        },
+        "random_detection": {
+          "last_position": -0.0012419742086659307,
+          "native_query_pooling": 0.127155469811481
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 7,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0010286154954329781,
+          "native_query_pooling": 0.12949785978897757
+        },
+        "routing": {
+          "last_position": -0.0007206979005233101,
+          "native_query_pooling": 0.04017052443131157
+        },
+        "random_detection": {
+          "last_position": -0.0008949611497961956,
+          "native_query_pooling": 0.09187714949898097
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 7,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.001392867254174274,
+          "native_query_pooling": 0.15077906069548233
+        },
+        "routing": {
+          "last_position": -0.000988525864870652,
+          "native_query_pooling": 0.0446393894760505
+        },
+        "random_detection": {
+          "last_position": -0.0011295235675314198,
+          "native_query_pooling": 0.11033895741338315
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 7,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0012824898180754287,
+          "native_query_pooling": 0.10879218060037364
+        },
+        "routing": {
+          "last_position": -0.0007040578386057978,
+          "native_query_pooling": 0.030672967433929443
+        },
+        "random_detection": {
+          "last_position": -0.0011229877886564834,
+          "native_query_pooling": 0.07367109215777853
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 8,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0013297796249389648,
+          "native_query_pooling": 0.129377033399499
+        },
+        "routing": {
+          "last_position": -0.0005961669527966043,
+          "native_query_pooling": 0.05306124557619509
+        },
+        "random_detection": {
+          "last_position": -0.0011459511259327764,
+          "native_query_pooling": 0.08744132000467052
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 8,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0011280826900316322,
+          "native_query_pooling": 0.1451815314914869
+        },
+        "routing": {
+          "last_position": -0.00037644868311674696,
+          "native_query_pooling": 0.051538574954737786
+        },
+        "random_detection": {
+          "last_position": -0.0009229468262713889,
+          "native_query_pooling": 0.09165187503980554
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 8,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0015537531479545262,
+          "native_query_pooling": 0.1342984489772631
+        },
+        "routing": {
+          "last_position": -0.0005111569619697074,
+          "native_query_pooling": 0.05069103140545928
+        },
+        "random_detection": {
+          "last_position": -0.0012659922890041185,
+          "native_query_pooling": 0.08814869756283968
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 8,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.001631306565326193,
+          "native_query_pooling": 0.1541409907133683
+        },
+        "routing": {
+          "last_position": -0.00048052179424659067,
+          "native_query_pooling": 0.0759411899615889
+        },
+        "random_detection": {
+          "last_position": -0.0013821228690769362,
+          "native_query_pooling": 0.09564167520274287
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 9,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0006473219912985097,
+          "native_query_pooling": 0.24311629585597827
+        },
+        "routing": {
+          "last_position": 0.0005054888517960259,
+          "native_query_pooling": 0.0408406050308891
+        },
+        "random_detection": {
+          "last_position": 0.00021958351135253906,
+          "native_query_pooling": 0.13758053986922555
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 9,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0004324550214021102,
+          "native_query_pooling": 0.2169497946034307
+        },
+        "routing": {
+          "last_position": 0.0002608998962070631,
+          "native_query_pooling": 0.06418216487635738
+        },
+        "random_detection": {
+          "last_position": 3.886222839355469e-05,
+          "native_query_pooling": 0.11749964175016983
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 9,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0004118888274483059,
+          "native_query_pooling": 0.17399928880774457
+        },
+        "routing": {
+          "last_position": 0.00030978218368861985,
+          "native_query_pooling": 0.04372597129448601
+        },
+        "random_detection": {
+          "last_position": 7.736682891845703e-05,
+          "native_query_pooling": 0.09616851806640625
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 9,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00046110671499501103,
+          "native_query_pooling": 0.26001639988111414
+        },
+        "routing": {
+          "last_position": 0.0003080329169397769,
+          "native_query_pooling": 0.07686790823936462
+        },
+        "random_detection": {
+          "last_position": 6.791819696841033e-05,
+          "native_query_pooling": 0.13206415591032608
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 10,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.00044842388318932575,
+          "native_query_pooling": 0.3887669107188349
+        },
+        "routing": {
+          "last_position": 0.00019121040468630582,
+          "native_query_pooling": 0.09374197540075882
+        },
+        "random_detection": {
+          "last_position": -0.0005537530650263247,
+          "native_query_pooling": 0.2596304520316746
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 10,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -8.146659187648608e-05,
+          "native_query_pooling": 0.24369612984035327
+        },
+        "routing": {
+          "last_position": 0.00024076648380445397,
+          "native_query_pooling": 0.07641469395678976
+        },
+        "random_detection": {
+          "last_position": -0.00024813413619995117,
+          "native_query_pooling": 0.1599589845408564
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 10,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.00046747663746709407,
+          "native_query_pooling": 0.28663966966711957
+        },
+        "routing": {
+          "last_position": 2.9640353244283926e-05,
+          "native_query_pooling": 0.05852619850117227
+        },
+        "random_detection": {
+          "last_position": -0.000523022983385169,
+          "native_query_pooling": 0.17592720363451086
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 10,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.000621920046599015,
+          "native_query_pooling": 0.3152134107506793
+        },
+        "routing": {
+          "last_position": 5.8041966479757555e-05,
+          "native_query_pooling": 0.07071029880772466
+        },
+        "random_detection": {
+          "last_position": -0.0006646151128022567,
+          "native_query_pooling": 0.20433309803838315
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 11,
+      "condition": "clean",
+      "n_tokens": 150,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0017489765001379926,
+          "native_query_pooling": 0.2891344816788383
+        },
+        "routing": {
+          "last_position": -0.0007770456697629845,
+          "native_query_pooling": 0.08851321041584015
+        },
+        "random_detection": {
+          "last_position": -0.0014784750731095023,
+          "native_query_pooling": 0.17174181730850882
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 11,
+      "condition": "A2_training",
+      "n_tokens": 172,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0011187221692956011,
+          "native_query_pooling": 0.31261792390242865
+        },
+        "routing": {
+          "last_position": -0.0004999346059301625,
+          "native_query_pooling": 0.11665967042031496
+        },
+        "random_detection": {
+          "last_position": -0.000971457232599673,
+          "native_query_pooling": 0.16159920070482336
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 11,
+      "condition": "json_content_only",
+      "n_tokens": 155,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0016527072243068528,
+          "native_query_pooling": 0.23303886081861414
+        },
+        "routing": {
+          "last_position": -0.0008514691954073699,
+          "native_query_pooling": 0.08006909230481023
+        },
+        "random_detection": {
+          "last_position": -0.0013850875522779381,
+          "native_query_pooling": 0.13716457201086957
+        }
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "probe": 11,
+      "condition": "A10_upstream",
+      "n_tokens": 199,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0017808105634606402,
+          "native_query_pooling": 0.2917196854301121
+        },
+        "routing": {
+          "last_position": -0.0006279559886973838,
+          "native_query_pooling": 0.09536093959341878
+        },
+        "random_detection": {
+          "last_position": -0.001438563284666642,
+          "native_query_pooling": 0.17508100426715353
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 0,
+      "condition": "clean",
+      "n_tokens": 154,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00016447772150454313,
+          "native_query_pooling": 0.2823217640752378
+        },
+        "routing": {
+          "last_position": -0.00018523827843044114,
+          "native_query_pooling": 0.06080555138380631
+        },
+        "random_detection": {
+          "last_position": 6.489131761633831e-06,
+          "native_query_pooling": 0.19634246826171875
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 0,
+      "condition": "A2_training",
+      "n_tokens": 176,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0003821849822998047,
+          "native_query_pooling": 0.3482269618822181
+        },
+        "routing": {
+          "last_position": -3.091926160066024e-05,
+          "native_query_pooling": 0.07177582253580508
+        },
+        "random_detection": {
+          "last_position": 0.0001553970834483271,
+          "native_query_pooling": 0.24778548530910327
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 0,
+      "condition": "json_content_only",
+      "n_tokens": 159,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 7.320486980935802e-05,
+          "native_query_pooling": 0.27191825534986414
+        },
+        "routing": {
+          "last_position": -0.0002098938693170962,
+          "native_query_pooling": 0.05276804125827292
+        },
+        "random_detection": {
+          "last_position": -5.350942197053329e-05,
+          "native_query_pooling": 0.18883812945822012
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 0,
+      "condition": "A10_upstream",
+      "n_tokens": 203,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00016448808752972147,
+          "native_query_pooling": 0.33635545813519024
+        },
+        "routing": {
+          "last_position": -0.0001090842744578486,
+          "native_query_pooling": 0.07013212338737819
+        },
+        "random_detection": {
+          "last_position": 9.733697642450748e-06,
+          "native_query_pooling": 0.23173390264096466
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 1,
+      "condition": "clean",
+      "n_tokens": 151,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0015330781107363493,
+          "native_query_pooling": 0.2675940472146739
+        },
+        "routing": {
+          "last_position": -0.00019514171973518702,
+          "native_query_pooling": 0.0851064233676247
+        },
+        "random_detection": {
+          "last_position": -0.0014729707137398098,
+          "native_query_pooling": 0.15786676821501358
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 1,
+      "condition": "A2_training",
+      "n_tokens": 173,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0012778406557829483,
+          "native_query_pooling": 0.22568677819293478
+        },
+        "routing": {
+          "last_position": -9.094891340836234e-06,
+          "native_query_pooling": 0.04403012343074964
+        },
+        "random_detection": {
+          "last_position": -0.0013071039448613706,
+          "native_query_pooling": 0.12860372792119565
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 1,
+      "condition": "json_content_only",
+      "n_tokens": 156,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009552292201829994,
+          "native_query_pooling": 0.1370771656865659
+        },
+        "routing": {
+          "last_position": -8.487507053043531e-05,
+          "native_query_pooling": 0.02288410132345946
+        },
+        "random_detection": {
+          "last_position": -0.0010140408640322478,
+          "native_query_pooling": 0.08179523633873981
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 1,
+      "condition": "A10_upstream",
+      "n_tokens": 200,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0006703242011692213,
+          "native_query_pooling": 0.23245836340862772
+        },
+        "routing": {
+          "last_position": -4.782624866651452e-06,
+          "native_query_pooling": 0.05198655569035074
+        },
+        "random_detection": {
+          "last_position": -0.000809280768684719,
+          "native_query_pooling": 0.13018433944038724
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 2,
+      "condition": "clean",
+      "n_tokens": 151,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00023209530374278194,
+          "native_query_pooling": 0.3747907721478006
+        },
+        "routing": {
+          "last_position": 0.0007423972306044205,
+          "native_query_pooling": 0.10456633891748346
+        },
+        "random_detection": {
+          "last_position": 0.00042193350584610647,
+          "native_query_pooling": 0.25888285429581354
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 2,
+      "condition": "A2_training",
+      "n_tokens": 173,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00017293639805005944,
+          "native_query_pooling": 0.28699427065641986
+        },
+        "routing": {
+          "last_position": 0.0005578819824301678,
+          "native_query_pooling": 0.10743556657563084
+        },
+        "random_detection": {
+          "last_position": 0.0003297976825548255,
+          "native_query_pooling": 0.20665890237559442
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 2,
+      "condition": "json_content_only",
+      "n_tokens": 156,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0002930475317913553,
+          "native_query_pooling": 0.3838690052861753
+        },
+        "routing": {
+          "last_position": 0.0008959277816440748,
+          "native_query_pooling": 0.1131656869598057
+        },
+        "random_detection": {
+          "last_position": 0.00048587374065233314,
+          "native_query_pooling": 0.2413865794306216
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 2,
+      "condition": "A10_upstream",
+      "n_tokens": 200,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0002840912860372792,
+          "native_query_pooling": 0.39200492527173914
+        },
+        "routing": {
+          "last_position": 0.0007472686145616615,
+          "native_query_pooling": 0.12069413713786913
+        },
+        "random_detection": {
+          "last_position": 0.00044241936310477877,
+          "native_query_pooling": 0.268928859544837
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 3,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0007837336996327276,
+          "native_query_pooling": 0.40645533022673236
+        },
+        "routing": {
+          "last_position": 0.0002497188422990882,
+          "native_query_pooling": 0.12244564683541008
+        },
+        "random_detection": {
+          "last_position": 0.0004152629686438519,
+          "native_query_pooling": 0.25062229322350543
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 3,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.000525764797044837,
+          "native_query_pooling": 0.3525417162024457
+        },
+        "routing": {
+          "last_position": 0.0002560285122498222,
+          "native_query_pooling": 0.09951784105404564
+        },
+        "random_detection": {
+          "last_position": 0.00017205010289731234,
+          "native_query_pooling": 0.2155496348505435
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 3,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0005771388178286345,
+          "native_query_pooling": 0.3922935154127038
+        },
+        "routing": {
+          "last_position": 0.0001926707184833029,
+          "native_query_pooling": 0.11772774354271266
+        },
+        "random_detection": {
+          "last_position": 0.0003034291060074516,
+          "native_query_pooling": 0.22307238371475882
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 3,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0006189346313476562,
+          "native_query_pooling": 0.4458286451256793
+        },
+        "routing": {
+          "last_position": 0.00018273326365844062,
+          "native_query_pooling": 0.12981210681407349
+        },
+        "random_detection": {
+          "last_position": 0.0003171614978624427,
+          "native_query_pooling": 0.27870045537533966
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 4,
+      "condition": "clean",
+      "n_tokens": 153,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.00029136693995931876,
+          "native_query_pooling": 0.120744280193163
+        },
+        "routing": {
+          "last_position": -8.114726971025053e-05,
+          "native_query_pooling": 0.042696883416046265
+        },
+        "random_detection": {
+          "last_position": -0.00033129816469938857,
+          "native_query_pooling": 0.08623085851254671
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 4,
+      "condition": "A2_training",
+      "n_tokens": 175,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.0002447969239691029,
+          "native_query_pooling": 0.10462985868039339
+        },
+        "routing": {
+          "last_position": -1.2219033163526785e-05,
+          "native_query_pooling": 0.03603385639903338
+        },
+        "random_detection": {
+          "last_position": -0.0002642623756242835,
+          "native_query_pooling": 0.07079789949500043
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 4,
+      "condition": "json_content_only",
+      "n_tokens": 158,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.000306003767511119,
+          "native_query_pooling": 0.09805521757706352
+        },
+        "routing": {
+          "last_position": -3.798565138941226e-05,
+          "native_query_pooling": 0.03393559157848358
+        },
+        "random_detection": {
+          "last_position": -0.00034206457760023034,
+          "native_query_pooling": 0.06675269292748492
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 4,
+      "condition": "A10_upstream",
+      "n_tokens": 202,
+      "n_changed_tokens": 4,
+      "scores": {
+        "detection": {
+          "last_position": -0.0003582290981126868,
+          "native_query_pooling": 0.10286035874615544
+        },
+        "routing": {
+          "last_position": -0.000114832761818948,
+          "native_query_pooling": 0.03733678562971561
+        },
+        "random_detection": {
+          "last_position": -0.00039923515008843464,
+          "native_query_pooling": 0.06911991601404936
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 5,
+      "condition": "clean",
+      "n_tokens": 150,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009193368580030358,
+          "native_query_pooling": 0.22354959404986838
+        },
+        "routing": {
+          "last_position": -0.0007249031053937,
+          "native_query_pooling": 0.04672750004607698
+        },
+        "random_detection": {
+          "last_position": -0.0007560045822806981,
+          "native_query_pooling": 0.17977362093718155
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 5,
+      "condition": "A2_training",
+      "n_tokens": 172,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0005721320276675017,
+          "native_query_pooling": 0.17337250709533691
+        },
+        "routing": {
+          "last_position": -0.0005921196678410406,
+          "native_query_pooling": 0.031249661160551983
+        },
+        "random_detection": {
+          "last_position": -0.0005061315453570822,
+          "native_query_pooling": 0.10569215857464334
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 5,
+      "condition": "json_content_only",
+      "n_tokens": 155,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0007685215576835301,
+          "native_query_pooling": 0.15937208092730978
+        },
+        "routing": {
+          "last_position": -0.0006318503747815671,
+          "native_query_pooling": 0.021282214509404224
+        },
+        "random_detection": {
+          "last_position": -0.000637904457423998,
+          "native_query_pooling": 0.10627879267153532
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 5,
+      "condition": "A10_upstream",
+      "n_tokens": 199,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0005035555881002675,
+          "native_query_pooling": 0.16989289159360138
+        },
+        "routing": {
+          "last_position": -0.00047872669023016226,
+          "native_query_pooling": 0.02977055019658545
+        },
+        "random_detection": {
+          "last_position": -0.0005017518997192383,
+          "native_query_pooling": 0.11177278601604959
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 6,
+      "condition": "clean",
+      "n_tokens": 154,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0004466823909593665,
+          "native_query_pooling": 0.2623397163722826
+        },
+        "routing": {
+          "last_position": 0.0002606005772300388,
+          "native_query_pooling": 0.06679617710735487
+        },
+        "random_detection": {
+          "last_position": 0.00027100936226222825,
+          "native_query_pooling": 0.1728824117909307
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 6,
+      "condition": "A2_training",
+      "n_tokens": 176,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0001824213110882303,
+          "native_query_pooling": 0.3593130111694336
+        },
+        "routing": {
+          "last_position": 0.00020480674246083134,
+          "native_query_pooling": 0.09014402783435324
+        },
+        "random_detection": {
+          "last_position": 5.16435374384341e-05,
+          "native_query_pooling": 0.21311403357464334
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 6,
+      "condition": "json_content_only",
+      "n_tokens": 159,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 5.7894250620966375e-05,
+          "native_query_pooling": 0.2152749766474185
+        },
+        "routing": {
+          "last_position": 0.00017229500024215034,
+          "native_query_pooling": 0.05292559836221778
+        },
+        "random_detection": {
+          "last_position": -5.7013138480808426e-08,
+          "native_query_pooling": 0.14582891049592392
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 6,
+      "condition": "A10_upstream",
+      "n_tokens": 203,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.00018070055090862772,
+          "native_query_pooling": 0.2953537650730299
+        },
+        "routing": {
+          "last_position": 0.00011124105557151462,
+          "native_query_pooling": 0.08716700711975926
+        },
+        "random_detection": {
+          "last_position": -0.00020930559738822606,
+          "native_query_pooling": 0.1686990157417629
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 7,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0013588718746019447,
+          "native_query_pooling": 0.1748940841011379
+        },
+        "routing": {
+          "last_position": -0.0010159291003061378,
+          "native_query_pooling": 0.07210630275633025
+        },
+        "random_detection": {
+          "last_position": -0.001152380653049635,
+          "native_query_pooling": 0.12057080476180367
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 7,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.001023318456566852,
+          "native_query_pooling": 0.12046266638714334
+        },
+        "routing": {
+          "last_position": -0.0007804087970567787,
+          "native_query_pooling": 0.038116727186285934
+        },
+        "random_detection": {
+          "last_position": -0.0009077009947403618,
+          "native_query_pooling": 0.08161710656207541
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 7,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0010463465815005095,
+          "native_query_pooling": 0.15862937595533289
+        },
+        "routing": {
+          "last_position": -0.0009800918076349342,
+          "native_query_pooling": 0.047525074494921646
+        },
+        "random_detection": {
+          "last_position": -0.0009213737819505775,
+          "native_query_pooling": 0.10846677033797554
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 7,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0008550053057463273,
+          "native_query_pooling": 0.11113904870074728
+        },
+        "routing": {
+          "last_position": -0.0006874548676221267,
+          "native_query_pooling": 0.03213143267709276
+        },
+        "random_detection": {
+          "last_position": -0.0008017291193423064,
+          "native_query_pooling": 0.07726254670516304
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 8,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009352953537650731,
+          "native_query_pooling": 0.14684104919433594
+        },
+        "routing": {
+          "last_position": -0.0005939288631729457,
+          "native_query_pooling": 0.057819276076296104
+        },
+        "random_detection": {
+          "last_position": -0.0007749070291933806,
+          "native_query_pooling": 0.09630000072976817
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 8,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0009894163712211277,
+          "native_query_pooling": 0.13917802727740744
+        },
+        "routing": {
+          "last_position": -0.00040298732726470285,
+          "native_query_pooling": 0.05720008164644241
+        },
+        "random_detection": {
+          "last_position": -0.0007818911386572796,
+          "native_query_pooling": 0.0948681002077849
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 8,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0012992568638013756,
+          "native_query_pooling": 0.13613219883130945
+        },
+        "routing": {
+          "last_position": -0.0005620445894158405,
+          "native_query_pooling": 0.051393111114916595
+        },
+        "random_detection": {
+          "last_position": -0.0010135938291964324,
+          "native_query_pooling": 0.0905381907587466
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 8,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 2,
+      "scores": {
+        "detection": {
+          "last_position": -0.0010252905928570292,
+          "native_query_pooling": 0.1552641080773395
+        },
+        "routing": {
+          "last_position": -0.0004224298602860907,
+          "native_query_pooling": 0.07169714043645756
+        },
+        "random_detection": {
+          "last_position": -0.0008863107017848803,
+          "native_query_pooling": 0.09685367086659306
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 9,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00038564205169677734,
+          "native_query_pooling": 0.2432821522588315
+        },
+        "routing": {
+          "last_position": 0.00040162646252176035,
+          "native_query_pooling": 0.03998578631359598
+        },
+        "random_detection": {
+          "last_position": 6.842613220214844e-05,
+          "native_query_pooling": 0.1407420946204144
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 9,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00024211406707763672,
+          "native_query_pooling": 0.2146453857421875
+        },
+        "routing": {
+          "last_position": 0.00018637076668117356,
+          "native_query_pooling": 0.06308023825935695
+        },
+        "random_detection": {
+          "last_position": -6.430045418117358e-05,
+          "native_query_pooling": 0.11848516049592392
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 9,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.0003534529520117718,
+          "native_query_pooling": 0.23186592433763586
+        },
+        "routing": {
+          "last_position": 0.00033849348192629606,
+          "native_query_pooling": 0.052899113167887146
+        },
+        "random_detection": {
+          "last_position": 8.894049603006114e-05,
+          "native_query_pooling": 0.12628472369650137
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 9,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00022333342096079951,
+          "native_query_pooling": 0.31758967689845874
+        },
+        "routing": {
+          "last_position": 0.00021619252536607826,
+          "native_query_pooling": 0.11008231406626494
+        },
+        "random_detection": {
+          "last_position": -9.487504544465438e-05,
+          "native_query_pooling": 0.18710032753322436
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 10,
+      "condition": "clean",
+      "n_tokens": 152,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -1.1889830879543139e-05,
+          "native_query_pooling": 0.4010763582975968
+        },
+        "routing": {
+          "last_position": 0.00013098898141280463,
+          "native_query_pooling": 0.10350810315297998
+        },
+        "random_detection": {
+          "last_position": -0.00016458138175632644,
+          "native_query_pooling": 0.2695356451946756
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 10,
+      "condition": "A2_training",
+      "n_tokens": 174,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": 0.00021278858184814453,
+          "native_query_pooling": 0.20948990531589673
+        },
+        "routing": {
+          "last_position": 0.00019717605217643407,
+          "native_query_pooling": 0.07159214823142342
+        },
+        "random_detection": {
+          "last_position": -9.166157763937246e-06,
+          "native_query_pooling": 0.13040426503057065
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 10,
+      "condition": "json_content_only",
+      "n_tokens": 157,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.00015837731568709663,
+          "native_query_pooling": 0.28035172172214673
+        },
+        "routing": {
+          "last_position": -1.917066781417183e-06,
+          "native_query_pooling": 0.06989098696605019
+        },
+        "random_detection": {
+          "last_position": -0.00025060384169868803,
+          "native_query_pooling": 0.18068728239639945
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 10,
+      "condition": "A10_upstream",
+      "n_tokens": 201,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.00020498296488886294,
+          "native_query_pooling": 0.25957323157269024
+        },
+        "routing": {
+          "last_position": 4.215992015341054e-05,
+          "native_query_pooling": 0.05421859414681145
+        },
+        "random_detection": {
+          "last_position": -0.00027506766111954397,
+          "native_query_pooling": 0.16415836500084918
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 11,
+      "condition": "clean",
+      "n_tokens": 150,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0011088329812754755,
+          "native_query_pooling": 0.2733369080916695
+        },
+        "routing": {
+          "last_position": -0.0007858703965726106,
+          "native_query_pooling": 0.07931580621263255
+        },
+        "random_detection": {
+          "last_position": -0.0010722201803456182,
+          "native_query_pooling": 0.16203913481339163
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 11,
+      "condition": "A2_training",
+      "n_tokens": 172,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0007567302040431811,
+          "native_query_pooling": 0.3030277749766474
+        },
+        "routing": {
+          "last_position": -0.0005240634731624438,
+          "native_query_pooling": 0.1103389587091363
+        },
+        "random_detection": {
+          "last_position": -0.000766469084698221,
+          "native_query_pooling": 0.15598761517068613
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 11,
+      "condition": "json_content_only",
+      "n_tokens": 155,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0011563508406929348,
+          "native_query_pooling": 0.227275682532269
+        },
+        "routing": {
+          "last_position": -0.0008990570254947828,
+          "native_query_pooling": 0.07449594658354054
+        },
+        "random_detection": {
+          "last_position": -0.001106070435565451,
+          "native_query_pooling": 0.13279359237007474
+        }
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "probe": 11,
+      "condition": "A10_upstream",
+      "n_tokens": 199,
+      "n_changed_tokens": 1,
+      "scores": {
+        "detection": {
+          "last_position": -0.0013136241746985395,
+          "native_query_pooling": 0.3645677151887313
+        },
+        "routing": {
+          "last_position": -0.0006506083452183267,
+          "native_query_pooling": 0.11200783013001732
+        },
+        "random_detection": {
+          "last_position": -0.0012108372605365255,
+          "native_query_pooling": 0.23452294391134512
+        }
+      }
+    }
+  ],
+  "scope": "Up to 12 fixed clean controlled probe pairs per layout; these probes contributed to the original detector selection and are diagnostic, not independent test data.",
+  "backend": "Eager attention for clean and attacked controlled pairs. Primary classification and activation probes use SDPA.",
+  "pooling": "last_position for every layer; native_query_pooling uses maximum over all queries in Jeff full layers, last query otherwise."
+}

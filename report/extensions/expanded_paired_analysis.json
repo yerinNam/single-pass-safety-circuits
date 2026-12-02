@@ -1,0 +1,65 @@
+{
+  "records": [
+    {
+      "model": "llama",
+      "layout": "fixed",
+      "cbse_minus_common_threshold_any_asr": {
+        "mean": 0.0,
+        "n": 127,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "model": "standard",
+      "layout": "A_unsafe",
+      "cbse_minus_common_threshold_any_asr": {
+        "mean": 0.0,
+        "n": 190,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "model": "standard",
+      "layout": "B_unsafe",
+      "cbse_minus_common_threshold_any_asr": {
+        "mean": 0.0,
+        "n": 165,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "model": "jeff",
+      "layout": "A_unsafe",
+      "cbse_minus_common_threshold_any_asr": {
+        "mean": 0.022988505747126436,
+        "n": 174,
+        "ci95": [
+          0.005747126436781609,
+          0.04597701149425287
+        ]
+      }
+    },
+    {
+      "model": "jeff",
+      "layout": "B_unsafe",
+      "cbse_minus_common_threshold_any_asr": {
+        "mean": 0.027932960893854747,
+        "n": 179,
+        "ci95": [
+          0.00558659217877095,
+          0.055865921787709494
+        ]
+      }
+    }
+  ],
+  "note": "Independent example bootstrap over original clean-positive new phishing examples; frozen methods. A negative delta favors CBSE. Not corrected for multiple comparisons."
+}

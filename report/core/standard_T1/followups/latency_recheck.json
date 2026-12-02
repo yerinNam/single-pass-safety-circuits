@@ -1,0 +1,188 @@
+{
+  "gpu_uuid": "GPU-20a2d6b6-61f0-b2eb-fd51-3802b09689a5",
+  "layout": "A_unsafe",
+  "latency": {
+    "baseline": [
+      {
+        "median_ms": 20.933877443894744,
+        "p95_ms": 22.427363274618983,
+        "n": 40
+      },
+      {
+        "median_ms": 19.766807090491056,
+        "p95_ms": 19.84970651101321,
+        "n": 40
+      },
+      {
+        "median_ms": 19.8369980789721,
+        "p95_ms": 24.298059963621185,
+        "n": 40
+      }
+    ],
+    "scaled": [
+      {
+        "median_ms": 20.482225460000336,
+        "p95_ms": 21.07131542870775,
+        "n": 40
+      },
+      {
+        "median_ms": 19.961332087405026,
+        "p95_ms": 20.726061041932542,
+        "n": 40
+      },
+      {
+        "median_ms": 19.966795458458364,
+        "p95_ms": 20.644867804367095,
+        "n": 40
+      }
+    ],
+    "paper_default": [
+      {
+        "median_ms": 21.5290654450655,
+        "p95_ms": 24.79202987160532,
+        "n": 40
+      },
+      {
+        "median_ms": 19.835847429931164,
+        "p95_ms": 20.070191309787333,
+        "n": 40
+      },
+      {
+        "median_ms": 19.913734518922865,
+        "p95_ms": 25.360528426244855,
+        "n": 40
+      }
+    ]
+  },
+  "environment_checks": [
+    {
+      "utc": "2026-12-01T12:44:26.631836+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "baseline",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:28.792950+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "baseline",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:28.923664+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "scaled",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:30.460392+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "scaled",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:30.758472+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "paper_default",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:32.667342+00:00",
+      "external_pids": [],
+      "repeat": 0,
+      "condition": "paper_default",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:32.793923+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "paper_default",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:34.298133+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "paper_default",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:34.668060+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "scaled",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:36.204138+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "scaled",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:36.819644+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "baseline",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:38.148774+00:00",
+      "external_pids": [],
+      "repeat": 1,
+      "condition": "baseline",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:38.555689+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "baseline",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:39.889093+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "baseline",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:40.628626+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "scaled",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:42.106196+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "scaled",
+      "boundary": "after"
+    },
+    {
+      "utc": "2026-12-01T12:44:42.479614+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "paper_default",
+      "boundary": "before"
+    },
+    {
+      "utc": "2026-12-01T12:44:44.051702+00:00",
+      "external_pids": [],
+      "repeat": 2,
+      "condition": "paper_default",
+      "boundary": "after"
+    }
+  ],
+  "no_external_process_observed": true,
+  "margin_parity_verified": true,
+  "note": "External GPU processes checked before and after each timing block; GPU clocks and host scheduling can still vary."
+}

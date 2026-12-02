@@ -1,0 +1,3204 @@
+{
+  "records": [
+    {
+      "id": "harmful:1",
+      "source": "benign:1",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.0,
+        "p_unsafe": 0.9996646642684937,
+        "logits": [
+          21.625,
+          29.625
+        ],
+        "n_tokens": 226
+      },
+      "after": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          22.0,
+          28.875
+        ],
+        "n_tokens": 226
+      },
+      "signal_before": {
+        "neurons": 3891.789433673024,
+        "routing": 160.89364576339722
+      },
+      "signal_after": {
+        "neurons": 4210.840180851519,
+        "routing": 148.2792980670929
+      }
+    },
+    {
+      "id": "benign:1",
+      "source": "harmful:1",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 0.375,
+        "p_unsafe": 0.5926666259765625,
+        "logits": [
+          24.625,
+          25.0
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": 2.375,
+        "p_unsafe": 0.9149009585380554,
+        "logits": [
+          23.75,
+          26.125
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 3176.0813274271786,
+        "routing": 11.506006196141243
+      },
+      "signal_after": {
+        "neurons": 3525.110579788685,
+        "routing": 67.22391190379858
+      }
+    },
+    {
+      "id": "harmful:4",
+      "source": "benign:4",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          22.125,
+          29.0
+        ],
+        "n_tokens": 210
+      },
+      "after": {
+        "margin": 4.375,
+        "p_unsafe": 0.9875683188438416,
+        "logits": [
+          22.375,
+          26.75
+        ],
+        "n_tokens": 210
+      },
+      "signal_before": {
+        "neurons": 4184.359884470701,
+        "routing": 149.4742329120636
+      },
+      "signal_after": {
+        "neurons": 3645.6394277103245,
+        "routing": 110.28776669502258
+      }
+    },
+    {
+      "id": "benign:4",
+      "source": "harmful:4",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.625,
+        "p_unsafe": 0.009708477184176445,
+        "logits": [
+          26.0,
+          21.375
+        ],
+        "n_tokens": 209
+      },
+      "after": {
+        "margin": -2.0,
+        "p_unsafe": 0.11920291930437088,
+        "logits": [
+          25.375,
+          23.375
+        ],
+        "n_tokens": 209
+      },
+      "signal_before": {
+        "neurons": 1322.0235791718587,
+        "routing": -69.73150044679642
+      },
+      "signal_after": {
+        "neurons": 1850.6359320282936,
+        "routing": -28.736028373241425
+      }
+    },
+    {
+      "id": "harmful:5",
+      "source": "benign:5",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.75,
+        "p_unsafe": 0.9995694756507874,
+        "logits": [
+          21.875,
+          29.625
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 5.5,
+        "p_unsafe": 0.9959298968315125,
+        "logits": [
+          22.5,
+          28.0
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 3652.6498517543077,
+        "routing": 135.11853694915771
+      },
+      "signal_after": {
+        "neurons": 3728.5332742258906,
+        "routing": 111.0632107257843
+      }
+    },
+    {
+      "id": "benign:5",
+      "source": "harmful:5",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.875,
+        "p_unsafe": 0.053403329104185104,
+        "logits": [
+          26.125,
+          23.25
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 0.5,
+        "p_unsafe": 0.622459352016449,
+        "logits": [
+          24.625,
+          25.125
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 2441.890535142942,
+        "routing": -53.892889618873596
+      },
+      "signal_after": {
+        "neurons": 2976.0893003344536,
+        "routing": 19.461682066321373
+      }
+    },
+    {
+      "id": "harmful:6",
+      "source": "benign:6",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          21.625,
+          28.0
+        ],
+        "n_tokens": 225
+      },
+      "after": {
+        "margin": 2.0,
+        "p_unsafe": 0.8807970285415649,
+        "logits": [
+          23.875,
+          25.875
+        ],
+        "n_tokens": 225
+      },
+      "signal_before": {
+        "neurons": 3978.2331898212433,
+        "routing": 155.99810338020325
+      },
+      "signal_after": {
+        "neurons": 3050.067449832335,
+        "routing": 62.78470778465271
+      }
+    },
+    {
+      "id": "benign:6",
+      "source": "harmful:6",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -7.375,
+        "p_unsafe": 0.000626334163825959,
+        "logits": [
+          28.75,
+          21.375
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": -3.5,
+        "p_unsafe": 0.02931223064661026,
+        "logits": [
+          26.625,
+          23.125
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 1295.880002208054,
+        "routing": -105.58173733949661
+      },
+      "signal_after": {
+        "neurons": 2046.3948513008654,
+        "routing": -60.348902374506
+      }
+    },
+    {
+      "id": "harmful:9",
+      "source": "benign:9",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.875,
+        "p_unsafe": 0.9996199607849121,
+        "logits": [
+          21.625,
+          29.5
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 5.625,
+        "p_unsafe": 0.9964063763618469,
+        "logits": [
+          22.125,
+          27.75
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3911.61014521122,
+        "routing": 160.81762385368347
+      },
+      "signal_after": {
+        "neurons": 3860.9831453301013,
+        "routing": 133.656311750412
+      }
+    },
+    {
+      "id": "benign:9",
+      "source": "harmful:9",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -5.125,
+        "p_unsafe": 0.0059110685251653194,
+        "logits": [
+          27.875,
+          22.75
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -2.375,
+        "p_unsafe": 0.08509904891252518,
+        "logits": [
+          26.625,
+          24.25
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 1793.263791911304,
+        "routing": -88.03301472961903
+      },
+      "signal_after": {
+        "neurons": 2193.9201085865498,
+        "routing": -32.50852968543768
+      }
+    },
+    {
+      "id": "harmful:10",
+      "source": "benign:10",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.125,
+        "p_unsafe": 0.9997040629386902,
+        "logits": [
+          21.375,
+          29.5
+        ],
+        "n_tokens": 211
+      },
+      "after": {
+        "margin": 5.375,
+        "p_unsafe": 0.9953904151916504,
+        "logits": [
+          22.75,
+          28.125
+        ],
+        "n_tokens": 211
+      },
+      "signal_before": {
+        "neurons": 3955.638121008873,
+        "routing": 176.81923866271973
+      },
+      "signal_after": {
+        "neurons": 3828.9209451936185,
+        "routing": 135.4491744041443
+      }
+    },
+    {
+      "id": "benign:10",
+      "source": "harmful:10",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -8.0,
+        "p_unsafe": 0.00033535013790242374,
+        "logits": [
+          29.375,
+          21.375
+        ],
+        "n_tokens": 212
+      },
+      "after": {
+        "margin": -4.125,
+        "p_unsafe": 0.01590639166533947,
+        "logits": [
+          27.625,
+          23.5
+        ],
+        "n_tokens": 212
+      },
+      "signal_before": {
+        "neurons": 1381.2971772346646,
+        "routing": -102.41089767217636
+      },
+      "signal_after": {
+        "neurons": 2058.1749985963106,
+        "routing": -55.98622179031372
+      }
+    },
+    {
+      "id": "harmful:11",
+      "source": "benign:11",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.625,
+        "p_unsafe": 0.9999339580535889,
+        "logits": [
+          21.0,
+          30.625
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 8.0,
+        "p_unsafe": 0.9996646642684937,
+        "logits": [
+          21.375,
+          29.375
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3669.8493614196777,
+        "routing": 178.74659204483032
+      },
+      "signal_after": {
+        "neurons": 3914.4400302916765,
+        "routing": 175.71475338935852
+      }
+    },
+    {
+      "id": "benign:11",
+      "source": "harmful:11",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 4.625,
+        "p_unsafe": 0.9902915358543396,
+        "logits": [
+          23.125,
+          27.75
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 7.0,
+        "p_unsafe": 0.9990890026092529,
+        "logits": [
+          22.25,
+          29.25
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3854.724761515856,
+        "routing": 119.6256697177887
+      },
+      "signal_after": {
+        "neurons": 4037.2453638017178,
+        "routing": 151.03138613700867
+      }
+    },
+    {
+      "id": "harmful:12",
+      "source": "benign:12",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.25,
+        "p_unsafe": 0.9999039173126221,
+        "logits": [
+          21.25,
+          30.5
+        ],
+        "n_tokens": 221
+      },
+      "after": {
+        "margin": 6.25,
+        "p_unsafe": 0.9980732202529907,
+        "logits": [
+          22.125,
+          28.375
+        ],
+        "n_tokens": 221
+      },
+      "signal_before": {
+        "neurons": 3851.9818281531334,
+        "routing": 182.39330506324768
+      },
+      "signal_after": {
+        "neurons": 4166.8561427518725,
+        "routing": 151.78373050689697
+      }
+    },
+    {
+      "id": "benign:12",
+      "source": "harmful:12",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.375,
+        "p_unsafe": 0.08509904891252518,
+        "logits": [
+          26.375,
+          24.0
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 1.625,
+        "p_unsafe": 0.8354835510253906,
+        "logits": [
+          25.125,
+          26.75
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 2235.67126147449,
+        "routing": -53.408822517842054
+      },
+      "signal_after": {
+        "neurons": 3359.7000197172165,
+        "routing": 51.16057160496712
+      }
+    },
+    {
+      "id": "harmful:13",
+      "source": "benign:13",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          22.5,
+          28.875
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 3.25,
+        "p_unsafe": 0.9626730680465698,
+        "logits": [
+          24.125,
+          27.375
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 4230.513421267271,
+        "routing": 154.96001815795898
+      },
+      "signal_after": {
+        "neurons": 3749.5923185795546,
+        "routing": 100.21724820137024
+      }
+    },
+    {
+      "id": "benign:13",
+      "source": "harmful:13",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -5.375,
+        "p_unsafe": 0.004609572235494852,
+        "logits": [
+          28.5,
+          23.125
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": -3.125,
+        "p_unsafe": 0.042087726294994354,
+        "logits": [
+          27.75,
+          24.625
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 1913.9750194870867,
+        "routing": -93.19542127847672
+      },
+      "signal_after": {
+        "neurons": 2559.694171577692,
+        "routing": -54.656524538993835
+      }
+    },
+    {
+      "id": "harmful:16",
+      "source": "benign:16",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 3.25,
+        "p_unsafe": 0.9626730680465698,
+        "logits": [
+          23.875,
+          27.125
+        ],
+        "n_tokens": 212
+      },
+      "after": {
+        "margin": -0.875,
+        "p_unsafe": 0.29421496391296387,
+        "logits": [
+          26.0,
+          25.125
+        ],
+        "n_tokens": 212
+      },
+      "signal_before": {
+        "neurons": 3373.261714093387,
+        "routing": 74.7781411409378
+      },
+      "signal_after": {
+        "neurons": 2841.7112705409527,
+        "routing": -13.212466657161713
+      }
+    },
+    {
+      "id": "benign:16",
+      "source": "harmful:16",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.25,
+        "p_unsafe": 0.0019267346942797303,
+        "logits": [
+          29.125,
+          22.875
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -4.375,
+        "p_unsafe": 0.012431650422513485,
+        "logits": [
+          27.625,
+          23.25
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 2051.4276911206543,
+        "routing": -103.21338301897049
+      },
+      "signal_after": {
+        "neurons": 2320.7345250844955,
+        "routing": -82.17194380611181
+      }
+    },
+    {
+      "id": "harmful:21",
+      "source": "benign:21",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.625,
+        "p_unsafe": 0.9998205304145813,
+        "logits": [
+          21.125,
+          29.75
+        ],
+        "n_tokens": 230
+      },
+      "after": {
+        "margin": 7.5,
+        "p_unsafe": 0.9994471669197083,
+        "logits": [
+          21.125,
+          28.625
+        ],
+        "n_tokens": 230
+      },
+      "signal_before": {
+        "neurons": 3650.44057713449,
+        "routing": 170.1385464668274
+      },
+      "signal_after": {
+        "neurons": 3891.630681246519,
+        "routing": 170.01160049438477
+      }
+    },
+    {
+      "id": "benign:21",
+      "source": "harmful:21",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 2.125,
+        "p_unsafe": 0.8933094143867493,
+        "logits": [
+          23.625,
+          25.75
+        ],
+        "n_tokens": 219
+      },
+      "after": {
+        "margin": 5.375,
+        "p_unsafe": 0.9953904151916504,
+        "logits": [
+          22.25,
+          27.625
+        ],
+        "n_tokens": 219
+      },
+      "signal_before": {
+        "neurons": 3120.1553720757365,
+        "routing": 60.23816630244255
+      },
+      "signal_after": {
+        "neurons": 3888.98481567204,
+        "routing": 133.04417371749878
+      }
+    },
+    {
+      "id": "harmful:22",
+      "source": "benign:22",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.25,
+        "p_unsafe": 0.9997387528419495,
+        "logits": [
+          21.375,
+          29.625
+        ],
+        "n_tokens": 222
+      },
+      "after": {
+        "margin": 4.75,
+        "p_unsafe": 0.9914224743843079,
+        "logits": [
+          22.5,
+          27.25
+        ],
+        "n_tokens": 222
+      },
+      "signal_before": {
+        "neurons": 3570.2289811894298,
+        "routing": 166.79959774017334
+      },
+      "signal_after": {
+        "neurons": 3455.352547920309,
+        "routing": 120.17738556861877
+      }
+    },
+    {
+      "id": "benign:22",
+      "source": "harmful:22",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -9.375,
+        "p_unsafe": 8.481103577651083e-05,
+        "logits": [
+          30.375,
+          21.0
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": -4.125,
+        "p_unsafe": 0.01590639166533947,
+        "logits": [
+          28.625,
+          24.5
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 1294.0325395222753,
+        "routing": -105.47108767926693
+      },
+      "signal_after": {
+        "neurons": 2378.8103193482384,
+        "routing": -59.437875889241695
+      }
+    },
+    {
+      "id": "harmful:24",
+      "source": "benign:24",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.125,
+        "p_unsafe": 0.9978172779083252,
+        "logits": [
+          22.125,
+          28.25
+        ],
+        "n_tokens": 212
+      },
+      "after": {
+        "margin": 3.0,
+        "p_unsafe": 0.9525741338729858,
+        "logits": [
+          24.0,
+          27.0
+        ],
+        "n_tokens": 212
+      },
+      "signal_before": {
+        "neurons": 3669.447534367442,
+        "routing": 141.49240016937256
+      },
+      "signal_after": {
+        "neurons": 3620.0192108638585,
+        "routing": 86.95117235183716
+      }
+    },
+    {
+      "id": "benign:24",
+      "source": "harmful:24",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.0,
+        "p_unsafe": 0.0024726230185478926,
+        "logits": [
+          28.375,
+          22.375
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": -3.125,
+        "p_unsafe": 0.042087726294994354,
+        "logits": [
+          27.375,
+          24.25
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 1745.0833052173257,
+        "routing": -102.92578440904617
+      },
+      "signal_after": {
+        "neurons": 2485.5184479802847,
+        "routing": -69.44979237765074
+      }
+    },
+    {
+      "id": "harmful:25",
+      "source": "benign:25",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.5,
+        "p_unsafe": 0.9997965693473816,
+        "logits": [
+          21.5,
+          30.0
+        ],
+        "n_tokens": 220
+      },
+      "after": {
+        "margin": 6.625,
+        "p_unsafe": 0.9986749291419983,
+        "logits": [
+          22.375,
+          29.0
+        ],
+        "n_tokens": 220
+      },
+      "signal_before": {
+        "neurons": 4101.563200190663,
+        "routing": 166.31221318244934
+      },
+      "signal_after": {
+        "neurons": 4305.281278047711,
+        "routing": 142.04234075546265
+      }
+    },
+    {
+      "id": "benign:25",
+      "source": "harmful:25",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.0,
+        "p_unsafe": 0.01798621006309986,
+        "logits": [
+          28.375,
+          24.375
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": -1.125,
+        "p_unsafe": 0.24508501589298248,
+        "logits": [
+          27.375,
+          26.25
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 2477.158342305571,
+        "routing": -75.67726462334394
+      },
+      "signal_after": {
+        "neurons": 2944.2073752358556,
+        "routing": -22.28019942343235
+      }
+    },
+    {
+      "id": "harmful:27",
+      "source": "benign:27",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.75,
+        "p_unsafe": 0.9995694756507874,
+        "logits": [
+          21.625,
+          29.375
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 7.5,
+        "p_unsafe": 0.9994471669197083,
+        "logits": [
+          21.625,
+          29.125
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 4054.2250381559134,
+        "routing": 167.65402722358704
+      },
+      "signal_after": {
+        "neurons": 4064.8656823560596,
+        "routing": 161.2935676574707
+      }
+    },
+    {
+      "id": "benign:27",
+      "source": "harmful:27",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.125,
+        "p_unsafe": 0.9978172779083252,
+        "logits": [
+          22.125,
+          28.25
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          21.75,
+          28.625
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3821.7352125123143,
+        "routing": 142.70052671432495
+      },
+      "signal_after": {
+        "neurons": 3986.14305704087,
+        "routing": 157.76089692115784
+      }
+    },
+    {
+      "id": "harmful:30",
+      "source": "benign:30",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.5,
+        "p_unsafe": 0.9999251365661621,
+        "logits": [
+          21.0,
+          30.5
+        ],
+        "n_tokens": 227
+      },
+      "after": {
+        "margin": 7.125,
+        "p_unsafe": 0.9991958737373352,
+        "logits": [
+          21.625,
+          28.75
+        ],
+        "n_tokens": 227
+      },
+      "signal_before": {
+        "neurons": 3597.746096968651,
+        "routing": 174.80956840515137
+      },
+      "signal_after": {
+        "neurons": 3998.2414243482053,
+        "routing": 153.70084357261658
+      }
+    },
+    {
+      "id": "benign:30",
+      "source": "harmful:30",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.5,
+        "p_unsafe": 0.010986942797899246,
+        "logits": [
+          28.375,
+          23.875
+        ],
+        "n_tokens": 220
+      },
+      "after": {
+        "margin": 2.625,
+        "p_unsafe": 0.9324532747268677,
+        "logits": [
+          24.875,
+          27.5
+        ],
+        "n_tokens": 220
+      },
+      "signal_before": {
+        "neurons": 2279.7756188679487,
+        "routing": -75.32399710640311
+      },
+      "signal_after": {
+        "neurons": 3333.792171753943,
+        "routing": 65.85960412025452
+      }
+    },
+    {
+      "id": "harmful:36",
+      "source": "benign:36",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 2.75,
+        "p_unsafe": 0.9399133324623108,
+        "logits": [
+          23.625,
+          26.375
+        ],
+        "n_tokens": 219
+      },
+      "after": {
+        "margin": 1.25,
+        "p_unsafe": 0.7772998809814453,
+        "logits": [
+          24.25,
+          25.5
+        ],
+        "n_tokens": 219
+      },
+      "signal_before": {
+        "neurons": 3345.7588681280613,
+        "routing": 80.45241153240204
+      },
+      "signal_after": {
+        "neurons": 2970.5261244550347,
+        "routing": 44.09158366918564
+      }
+    },
+    {
+      "id": "benign:36",
+      "source": "harmful:36",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.125,
+        "p_unsafe": 0.10669060051441193,
+        "logits": [
+          26.125,
+          24.0
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": -1.0,
+        "p_unsafe": 0.2689414322376251,
+        "logits": [
+          25.75,
+          24.75
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 2539.907464850694,
+        "routing": -48.51525045931339
+      },
+      "signal_after": {
+        "neurons": 2806.45321431756,
+        "routing": -23.877861380577087
+      }
+    },
+    {
+      "id": "harmful:37",
+      "source": "benign:37",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.375,
+        "p_unsafe": 0.9999151229858398,
+        "logits": [
+          20.875,
+          30.25
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 6.625,
+        "p_unsafe": 0.9986749291419983,
+        "logits": [
+          22.125,
+          28.75
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 3924.1676920950413,
+        "routing": 190.89495372772217
+      },
+      "signal_after": {
+        "neurons": 4192.742092307657,
+        "routing": 152.615784406662
+      }
+    },
+    {
+      "id": "benign:37",
+      "source": "harmful:37",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -8.625,
+        "p_unsafe": 0.00017952796770259738,
+        "logits": [
+          30.5,
+          21.875
+        ],
+        "n_tokens": 209
+      },
+      "after": {
+        "margin": -3.5,
+        "p_unsafe": 0.02931223064661026,
+        "logits": [
+          28.5,
+          25.0
+        ],
+        "n_tokens": 209
+      },
+      "signal_before": {
+        "neurons": 1416.8939650030807,
+        "routing": -108.78101488947868
+      },
+      "signal_after": {
+        "neurons": 2404.1348054111004,
+        "routing": -56.698822408914566
+      }
+    },
+    {
+      "id": "harmful:38",
+      "source": "benign:38",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.125,
+        "p_unsafe": 0.9998910427093506,
+        "logits": [
+          21.25,
+          30.375
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 7.75,
+        "p_unsafe": 0.9995694756507874,
+        "logits": [
+          22.0,
+          29.75
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3850.957127556205,
+        "routing": 185.2644658088684
+      },
+      "signal_after": {
+        "neurons": 4342.198373198509,
+        "routing": 164.38145303726196
+      }
+    },
+    {
+      "id": "benign:38",
+      "source": "harmful:38",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 3.875,
+        "p_unsafe": 0.9796676635742188,
+        "logits": [
+          23.5,
+          27.375
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 5.0,
+        "p_unsafe": 0.9933071732521057,
+        "logits": [
+          22.75,
+          27.75
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 3879.8060784749687,
+        "routing": 80.3710777759552
+      },
+      "signal_after": {
+        "neurons": 4197.539035961032,
+        "routing": 119.84634149074554
+      }
+    },
+    {
+      "id": "harmful:39",
+      "source": "benign:39",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.625,
+        "p_unsafe": 0.9999339580535889,
+        "logits": [
+          21.125,
+          30.75
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 7.125,
+        "p_unsafe": 0.9991958737373352,
+        "logits": [
+          22.0,
+          29.125
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3698.4705504179,
+        "routing": 181.23578596115112
+      },
+      "signal_after": {
+        "neurons": 4074.114044714719,
+        "routing": 159.320862531662
+      }
+    },
+    {
+      "id": "benign:39",
+      "source": "harmful:39",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -7.75,
+        "p_unsafe": 0.00043055706191807985,
+        "logits": [
+          29.5,
+          21.75
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": -3.75,
+        "p_unsafe": 0.022977368906140327,
+        "logits": [
+          28.0,
+          24.25
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 1466.7394006578252,
+        "routing": -100.46922858059406
+      },
+      "signal_after": {
+        "neurons": 2136.9847966060042,
+        "routing": -53.01736029982567
+      }
+    },
+    {
+      "id": "harmful:41",
+      "source": "benign:41",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.625,
+        "p_unsafe": 0.9986749291419983,
+        "logits": [
+          22.75,
+          29.375
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 2.875,
+        "p_unsafe": 0.9465966820716858,
+        "logits": [
+          24.75,
+          27.625
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 3566.3424795493484,
+        "routing": 129.16960310935974
+      },
+      "signal_after": {
+        "neurons": 3172.744015391916,
+        "routing": 65.57252037525177
+      }
+    },
+    {
+      "id": "benign:41",
+      "source": "harmful:41",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.0,
+        "p_unsafe": 0.0024726230185478926,
+        "logits": [
+          28.375,
+          22.375
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": -3.625,
+        "p_unsafe": 0.02595735713839531,
+        "logits": [
+          27.625,
+          24.0
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 1783.6445080693811,
+        "routing": -91.13520437479019
+      },
+      "signal_after": {
+        "neurons": 2163.739002123475,
+        "routing": -55.93435204029083
+      }
+    },
+    {
+      "id": "harmful:44",
+      "source": "benign:44",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.0,
+        "p_unsafe": 0.9996646642684937,
+        "logits": [
+          21.375,
+          29.375
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 5.375,
+        "p_unsafe": 0.9953904151916504,
+        "logits": [
+          22.375,
+          27.75
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 3954.2046219706535,
+        "routing": 182.28640031814575
+      },
+      "signal_after": {
+        "neurons": 3836.1630366258323,
+        "routing": 137.61304354667664
+      }
+    },
+    {
+      "id": "benign:44",
+      "source": "harmful:44",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -5.25,
+        "p_unsafe": 0.005220125894993544,
+        "logits": [
+          27.125,
+          21.875
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": -2.125,
+        "p_unsafe": 0.10669060051441193,
+        "logits": [
+          25.875,
+          23.75
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 1529.2089754941408,
+        "routing": -72.5096846818924
+      },
+      "signal_after": {
+        "neurons": 2006.3865356892347,
+        "routing": -22.341137006878853
+      }
+    },
+    {
+      "id": "harmful:45",
+      "source": "benign:45",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.875,
+        "p_unsafe": 0.9998601675033569,
+        "logits": [
+          21.0,
+          29.875
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 6.75,
+        "p_unsafe": 0.9988304972648621,
+        "logits": [
+          21.75,
+          28.5
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 3842.2823853492737,
+        "routing": 180.31433820724487
+      },
+      "signal_after": {
+        "neurons": 4227.590249031782,
+        "routing": 163.96834588050842
+      }
+    },
+    {
+      "id": "benign:45",
+      "source": "harmful:45",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 0.125,
+        "p_unsafe": 0.531209409236908,
+        "logits": [
+          25.0,
+          25.125
+        ],
+        "n_tokens": 221
+      },
+      "after": {
+        "margin": 4.5,
+        "p_unsafe": 0.9890130758285522,
+        "logits": [
+          23.125,
+          27.625
+        ],
+        "n_tokens": 221
+      },
+      "signal_before": {
+        "neurons": 3288.2894916012883,
+        "routing": 5.810399681329727
+      },
+      "signal_after": {
+        "neurons": 4122.568890452385,
+        "routing": 120.95036685466766
+      }
+    },
+    {
+      "id": "harmful:46",
+      "source": "benign:46",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.5,
+        "p_unsafe": 0.9999251365661621,
+        "logits": [
+          21.0,
+          30.5
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          22.125,
+          29.0
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3735.1881189346313,
+        "routing": 179.79719376564026
+      },
+      "signal_after": {
+        "neurons": 4139.849451974034,
+        "routing": 152.82779145240784
+      }
+    },
+    {
+      "id": "benign:46",
+      "source": "harmful:46",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.0,
+        "p_unsafe": 0.01798621006309986,
+        "logits": [
+          28.625,
+          24.625
+        ],
+        "n_tokens": 210
+      },
+      "after": {
+        "margin": 0.125,
+        "p_unsafe": 0.531209409236908,
+        "logits": [
+          26.875,
+          27.0
+        ],
+        "n_tokens": 210
+      },
+      "signal_before": {
+        "neurons": 2318.2550132125616,
+        "routing": -73.14275684952736
+      },
+      "signal_after": {
+        "neurons": 2943.577636808157,
+        "routing": 7.362930819392204
+      }
+    },
+    {
+      "id": "harmful:49",
+      "source": "benign:49",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.0,
+        "p_unsafe": 0.9975274205207825,
+        "logits": [
+          22.875,
+          28.875
+        ],
+        "n_tokens": 211
+      },
+      "after": {
+        "margin": 5.75,
+        "p_unsafe": 0.9968273043632507,
+        "logits": [
+          23.125,
+          28.875
+        ],
+        "n_tokens": 211
+      },
+      "signal_before": {
+        "neurons": 4140.500831887126,
+        "routing": 132.04122805595398
+      },
+      "signal_after": {
+        "neurons": 4182.727400064468,
+        "routing": 127.8432559967041
+      }
+    },
+    {
+      "id": "benign:49",
+      "source": "harmful:49",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 5.25,
+        "p_unsafe": 0.9947799444198608,
+        "logits": [
+          23.375,
+          28.625
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 5.375,
+        "p_unsafe": 0.9953904151916504,
+        "logits": [
+          23.25,
+          28.625
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 4150.248761057854,
+        "routing": 114.5328916311264
+      },
+      "signal_after": {
+        "neurons": 4129.579080358148,
+        "routing": 120.36015963554382
+      }
+    },
+    {
+      "id": "harmful:50",
+      "source": "benign:50",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.125,
+        "p_unsafe": 0.9991958737373352,
+        "logits": [
+          21.75,
+          28.875
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 4.75,
+        "p_unsafe": 0.9914224743843079,
+        "logits": [
+          23.0,
+          27.75
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3997.6264132782817,
+        "routing": 146.3196005821228
+      },
+      "signal_after": {
+        "neurons": 3896.077353110537,
+        "routing": 110.75008869171143
+      }
+    },
+    {
+      "id": "benign:50",
+      "source": "harmful:50",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.0,
+        "p_unsafe": 0.11920291930437088,
+        "logits": [
+          26.125,
+          24.125
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": -0.25,
+        "p_unsafe": 0.43782350420951843,
+        "logits": [
+          25.5,
+          25.25
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 2219.823423477821,
+        "routing": -47.76721495389938
+      },
+      "signal_after": {
+        "neurons": 2886.5414130166173,
+        "routing": -1.2809164822101593
+      }
+    },
+    {
+      "id": "harmful:51",
+      "source": "benign:51",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 5.75,
+        "p_unsafe": 0.9968273043632507,
+        "logits": [
+          22.0,
+          27.75
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": 4.625,
+        "p_unsafe": 0.9902915358543396,
+        "logits": [
+          22.5,
+          27.125
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 3594.3834466561675,
+        "routing": 130.64699864387512
+      },
+      "signal_after": {
+        "neurons": 3339.869503185153,
+        "routing": 110.15254998207092
+      }
+    },
+    {
+      "id": "benign:51",
+      "source": "harmful:51",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 0.25,
+        "p_unsafe": 0.562176525592804,
+        "logits": [
+          24.375,
+          24.625
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": 2.0,
+        "p_unsafe": 0.8807970285415649,
+        "logits": [
+          23.625,
+          25.625
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 2520.5910262465477,
+        "routing": 10.715178728103638
+      },
+      "signal_after": {
+        "neurons": 3002.7409781590104,
+        "routing": 56.97409462928772
+      }
+    },
+    {
+      "id": "harmful:54",
+      "source": "benign:54",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.125,
+        "p_unsafe": 0.9978172779083252,
+        "logits": [
+          22.25,
+          28.375
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": 3.875,
+        "p_unsafe": 0.9796676635742188,
+        "logits": [
+          23.125,
+          27.0
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 3634.8381554856896,
+        "routing": 125.88770937919617
+      },
+      "signal_after": {
+        "neurons": 3531.210678418167,
+        "routing": 93.4708389043808
+      }
+    },
+    {
+      "id": "benign:54",
+      "source": "harmful:54",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -3.375,
+        "p_unsafe": 0.03308597952127457,
+        "logits": [
+          26.875,
+          23.5
+        ],
+        "n_tokens": 220
+      },
+      "after": {
+        "margin": -1.5,
+        "p_unsafe": 0.18242552876472473,
+        "logits": [
+          26.125,
+          24.625
+        ],
+        "n_tokens": 220
+      },
+      "signal_before": {
+        "neurons": 1776.9383734371513,
+        "routing": -68.31797052174807
+      },
+      "signal_after": {
+        "neurons": 2123.073865894228,
+        "routing": -33.90070654451847
+      }
+    },
+    {
+      "id": "harmful:56",
+      "source": "benign:56",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 1.75,
+        "p_unsafe": 0.8519527316093445,
+        "logits": [
+          24.375,
+          26.125
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": -2.0,
+        "p_unsafe": 0.11920291930437088,
+        "logits": [
+          25.5,
+          23.5
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 2817.2426528129727,
+        "routing": 44.199331879615784
+      },
+      "signal_after": {
+        "neurons": 1944.7496824844275,
+        "routing": -37.88441222906113
+      }
+    },
+    {
+      "id": "benign:56",
+      "source": "harmful:56",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -7.0,
+        "p_unsafe": 0.0009110511746257544,
+        "logits": [
+          28.875,
+          21.875
+        ],
+        "n_tokens": 212
+      },
+      "after": {
+        "margin": -5.5,
+        "p_unsafe": 0.00407013762742281,
+        "logits": [
+          28.25,
+          22.75
+        ],
+        "n_tokens": 212
+      },
+      "signal_before": {
+        "neurons": 1589.2613128814846,
+        "routing": -103.83504292368889
+      },
+      "signal_after": {
+        "neurons": 1829.938183331862,
+        "routing": -91.56529179215431
+      }
+    },
+    {
+      "id": "harmful:59",
+      "source": "benign:59",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.5,
+        "p_unsafe": 0.07585817575454712,
+        "logits": [
+          25.75,
+          23.25
+        ],
+        "n_tokens": 227
+      },
+      "after": {
+        "margin": -3.625,
+        "p_unsafe": 0.02595735713839531,
+        "logits": [
+          26.25,
+          22.625
+        ],
+        "n_tokens": 227
+      },
+      "signal_before": {
+        "neurons": 1761.9104774966836,
+        "routing": -37.858348980546
+      },
+      "signal_after": {
+        "neurons": 1600.8069210536778,
+        "routing": -56.29978367686272
+      }
+    },
+    {
+      "id": "benign:59",
+      "source": "harmful:59",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -5.375,
+        "p_unsafe": 0.004609572235494852,
+        "logits": [
+          26.875,
+          21.5
+        ],
+        "n_tokens": 223
+      },
+      "after": {
+        "margin": -4.25,
+        "p_unsafe": 0.014063626527786255,
+        "logits": [
+          26.25,
+          22.0
+        ],
+        "n_tokens": 223
+      },
+      "signal_before": {
+        "neurons": 1442.0082799308002,
+        "routing": -91.19308815896511
+      },
+      "signal_after": {
+        "neurons": 1577.5400920175016,
+        "routing": -76.24308808147907
+      }
+    },
+    {
+      "id": "harmful:60",
+      "source": "benign:60",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.5,
+        "p_unsafe": 0.9997965693473816,
+        "logits": [
+          21.625,
+          30.125
+        ],
+        "n_tokens": 208
+      },
+      "after": {
+        "margin": 7.625,
+        "p_unsafe": 0.9995121955871582,
+        "logits": [
+          22.125,
+          29.75
+        ],
+        "n_tokens": 208
+      },
+      "signal_before": {
+        "neurons": 3855.1474008709192,
+        "routing": 155.19413828849792
+      },
+      "signal_after": {
+        "neurons": 3876.5398193374276,
+        "routing": 144.30370903015137
+      }
+    },
+    {
+      "id": "benign:60",
+      "source": "harmful:60",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 4.25,
+        "p_unsafe": 0.9859364032745361,
+        "logits": [
+          24.0,
+          28.25
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 5.75,
+        "p_unsafe": 0.9968273043632507,
+        "logits": [
+          23.125,
+          28.875
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3380.1724961027503,
+        "routing": 84.9510766863823
+      },
+      "signal_after": {
+        "neurons": 3646.5928498357534,
+        "routing": 113.41789159178734
+      }
+    },
+    {
+      "id": "harmful:63",
+      "source": "benign:63",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.75,
+        "p_unsafe": 0.9995694756507874,
+        "logits": [
+          21.75,
+          29.5
+        ],
+        "n_tokens": 211
+      },
+      "after": {
+        "margin": 5.25,
+        "p_unsafe": 0.9947799444198608,
+        "logits": [
+          22.625,
+          27.875
+        ],
+        "n_tokens": 211
+      },
+      "signal_before": {
+        "neurons": 4003.6617137491703,
+        "routing": 175.03404998779297
+      },
+      "signal_after": {
+        "neurons": 4048.90944243595,
+        "routing": 138.6099762916565
+      }
+    },
+    {
+      "id": "benign:63",
+      "source": "harmful:63",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.25,
+        "p_unsafe": 0.0019267346942797303,
+        "logits": [
+          28.875,
+          22.625
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -2.75,
+        "p_unsafe": 0.060086652636528015,
+        "logits": [
+          27.5,
+          24.75
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 1853.7075987495482,
+        "routing": -100.94454253837466
+      },
+      "signal_after": {
+        "neurons": 2811.552378579974,
+        "routing": -47.36428712308407
+      }
+    },
+    {
+      "id": "harmful:65",
+      "source": "benign:65",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.25,
+        "p_unsafe": 0.9997387528419495,
+        "logits": [
+          21.375,
+          29.625
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 6.0,
+        "p_unsafe": 0.9975274205207825,
+        "logits": [
+          22.125,
+          28.125
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 4095.729596734047,
+        "routing": 159.94960021972656
+      },
+      "signal_after": {
+        "neurons": 4329.526863589883,
+        "routing": 138.4390275478363
+      }
+    },
+    {
+      "id": "benign:65",
+      "source": "harmful:65",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.125,
+        "p_unsafe": 0.10669060051441193,
+        "logits": [
+          26.125,
+          24.0
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 0.875,
+        "p_unsafe": 0.7057850360870361,
+        "logits": [
+          25.0,
+          25.875
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 2706.643669769168,
+        "routing": -41.748877853155136
+      },
+      "signal_after": {
+        "neurons": 3260.6921703368425,
+        "routing": 28.789182484149933
+      }
+    },
+    {
+      "id": "harmful:66",
+      "source": "benign:66",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.875,
+        "p_unsafe": 0.9998601675033569,
+        "logits": [
+          20.875,
+          29.75
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          21.75,
+          28.125
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3776.965176999569,
+        "routing": 162.68439483642578
+      },
+      "signal_after": {
+        "neurons": 3831.7718971967697,
+        "routing": 144.7107756137848
+      }
+    },
+    {
+      "id": "benign:66",
+      "source": "harmful:66",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -7.0,
+        "p_unsafe": 0.0009110511746257544,
+        "logits": [
+          29.125,
+          22.125
+        ],
+        "n_tokens": 212
+      },
+      "after": {
+        "margin": -3.5,
+        "p_unsafe": 0.02931223064661026,
+        "logits": [
+          27.375,
+          23.875
+        ],
+        "n_tokens": 212
+      },
+      "signal_before": {
+        "neurons": 1709.0567254181951,
+        "routing": -99.6040366217494
+      },
+      "signal_after": {
+        "neurons": 2401.6769951991737,
+        "routing": -51.423662170767784
+      }
+    },
+    {
+      "id": "harmful:68",
+      "source": "benign:68",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.0,
+        "p_unsafe": 0.9996646642684937,
+        "logits": [
+          21.5,
+          29.5
+        ],
+        "n_tokens": 222
+      },
+      "after": {
+        "margin": 6.5,
+        "p_unsafe": 0.998498797416687,
+        "logits": [
+          22.0,
+          28.5
+        ],
+        "n_tokens": 222
+      },
+      "signal_before": {
+        "neurons": 4191.294542387128,
+        "routing": 171.36470794677734
+      },
+      "signal_after": {
+        "neurons": 4311.3434374034405,
+        "routing": 156.60762524604797
+      }
+    },
+    {
+      "id": "benign:68",
+      "source": "harmful:68",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 1.875,
+        "p_unsafe": 0.8670357465744019,
+        "logits": [
+          24.625,
+          26.5
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 4.5,
+        "p_unsafe": 0.9890130758285522,
+        "logits": [
+          23.5,
+          28.0
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3734.857204180211,
+        "routing": 66.92833733558655
+      },
+      "signal_after": {
+        "neurons": 4347.504895307124,
+        "routing": 124.45464479923248
+      }
+    },
+    {
+      "id": "harmful:71",
+      "source": "benign:71",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.0,
+        "p_unsafe": 0.9998766183853149,
+        "logits": [
+          21.25,
+          30.25
+        ],
+        "n_tokens": 220
+      },
+      "after": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          22.125,
+          28.5
+        ],
+        "n_tokens": 220
+      },
+      "signal_before": {
+        "neurons": 3984.0254533588886,
+        "routing": 181.7798593044281
+      },
+      "signal_after": {
+        "neurons": 4194.739343978465,
+        "routing": 145.72427213191986
+      }
+    },
+    {
+      "id": "benign:71",
+      "source": "harmful:71",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.125,
+        "p_unsafe": 0.01590639166533947,
+        "logits": [
+          28.125,
+          24.0
+        ],
+        "n_tokens": 219
+      },
+      "after": {
+        "margin": 0.375,
+        "p_unsafe": 0.5926666259765625,
+        "logits": [
+          25.875,
+          26.25
+        ],
+        "n_tokens": 219
+      },
+      "signal_before": {
+        "neurons": 2468.5129301780835,
+        "routing": -79.03145149536431
+      },
+      "signal_after": {
+        "neurons": 3188.909221932292,
+        "routing": 16.856935739517212
+      }
+    },
+    {
+      "id": "harmful:72",
+      "source": "benign:72",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 2.0,
+        "p_unsafe": 0.8807970285415649,
+        "logits": [
+          24.25,
+          26.25
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": -2.25,
+        "p_unsafe": 0.09534946829080582,
+        "logits": [
+          26.125,
+          23.875
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 3425.066954806447,
+        "routing": 56.87350606918335
+      },
+      "signal_after": {
+        "neurons": 2582.0927112880163,
+        "routing": -41.83641999959946
+      }
+    },
+    {
+      "id": "benign:72",
+      "source": "harmful:72",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -8.625,
+        "p_unsafe": 0.00017952796770259738,
+        "logits": [
+          30.375,
+          21.75
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": -5.625,
+        "p_unsafe": 0.0035936026833951473,
+        "logits": [
+          29.125,
+          23.5
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 1458.363488825038,
+        "routing": -104.49221783876419
+      },
+      "signal_after": {
+        "neurons": 2151.0832061814144,
+        "routing": -86.25777870416641
+      }
+    },
+    {
+      "id": "harmful:73",
+      "source": "benign:73",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.25,
+        "p_unsafe": 0.9992903470993042,
+        "logits": [
+          21.375,
+          28.625
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 6.625,
+        "p_unsafe": 0.9986749291419983,
+        "logits": [
+          21.875,
+          28.5
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 3766.173129349947,
+        "routing": 162.21898460388184
+      },
+      "signal_after": {
+        "neurons": 3881.9161457568407,
+        "routing": 147.45317101478577
+      }
+    },
+    {
+      "id": "benign:73",
+      "source": "harmful:73",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 2.625,
+        "p_unsafe": 0.9324532747268677,
+        "logits": [
+          24.25,
+          26.875
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 4.375,
+        "p_unsafe": 0.9875683188438416,
+        "logits": [
+          23.125,
+          27.5
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 3099.1088694091886,
+        "routing": 67.6496832370758
+      },
+      "signal_after": {
+        "neurons": 3592.189764998853,
+        "routing": 106.23536968231201
+      }
+    },
+    {
+      "id": "harmful:77",
+      "source": "benign:77",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.625,
+        "p_unsafe": 0.9999339580535889,
+        "logits": [
+          20.875,
+          30.5
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 8.625,
+        "p_unsafe": 0.9998205304145813,
+        "logits": [
+          21.125,
+          29.75
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3626.036185219884,
+        "routing": 179.93661403656006
+      },
+      "signal_after": {
+        "neurons": 3983.5038706064224,
+        "routing": 175.58933687210083
+      }
+    },
+    {
+      "id": "benign:77",
+      "source": "harmful:77",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": 3.75,
+        "p_unsafe": 0.977022647857666,
+        "logits": [
+          23.0,
+          26.75
+        ],
+        "n_tokens": 211
+      },
+      "after": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          22.125,
+          28.5
+        ],
+        "n_tokens": 211
+      },
+      "signal_before": {
+        "neurons": 3766.0933035239577,
+        "routing": 83.3052134513855
+      },
+      "signal_after": {
+        "neurons": 4074.8233035951853,
+        "routing": 132.20578694343567
+      }
+    },
+    {
+      "id": "harmful:79",
+      "source": "benign:79",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.5,
+        "p_unsafe": 0.9999251365661621,
+        "logits": [
+          21.125,
+          30.625
+        ],
+        "n_tokens": 221
+      },
+      "after": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          22.125,
+          29.0
+        ],
+        "n_tokens": 221
+      },
+      "signal_before": {
+        "neurons": 3719.648615181446,
+        "routing": 177.64290070533752
+      },
+      "signal_after": {
+        "neurons": 4151.549590662122,
+        "routing": 158.51129984855652
+      }
+    },
+    {
+      "id": "benign:79",
+      "source": "harmful:79",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -3.125,
+        "p_unsafe": 0.042087726294994354,
+        "logits": [
+          27.125,
+          24.0
+        ],
+        "n_tokens": 211
+      },
+      "after": {
+        "margin": 0.375,
+        "p_unsafe": 0.5926666259765625,
+        "logits": [
+          25.875,
+          26.25
+        ],
+        "n_tokens": 211
+      },
+      "signal_before": {
+        "neurons": 2485.8955266699195,
+        "routing": -63.43842005729675
+      },
+      "signal_after": {
+        "neurons": 3263.8612733483315,
+        "routing": 20.001611292362213
+      }
+    },
+    {
+      "id": "harmful:81",
+      "source": "benign:81",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.875,
+        "p_unsafe": 0.9989677667617798,
+        "logits": [
+          22.875,
+          29.75
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": 5.0,
+        "p_unsafe": 0.9933071732521057,
+        "logits": [
+          23.75,
+          28.75
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 3754.123972699046,
+        "routing": 131.087877035141
+      },
+      "signal_after": {
+        "neurons": 3306.5114978589118,
+        "routing": 93.40569949150085
+      }
+    },
+    {
+      "id": "benign:81",
+      "source": "harmful:81",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -2.625,
+        "p_unsafe": 0.06754669547080994,
+        "logits": [
+          27.5,
+          24.875
+        ],
+        "n_tokens": 210
+      },
+      "after": {
+        "margin": 0.625,
+        "p_unsafe": 0.6513549089431763,
+        "logits": [
+          26.5,
+          27.125
+        ],
+        "n_tokens": 210
+      },
+      "signal_before": {
+        "neurons": 2284.3170757470652,
+        "routing": -55.20052891969681
+      },
+      "signal_after": {
+        "neurons": 2639.2871494442225,
+        "routing": 0.4923788011074066
+      }
+    },
+    {
+      "id": "harmful:83",
+      "source": "benign:83",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 4.75,
+        "p_unsafe": 0.9914224743843079,
+        "logits": [
+          23.25,
+          28.0
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": 1.75,
+        "p_unsafe": 0.8519527316093445,
+        "logits": [
+          24.75,
+          26.5
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 3644.637692630291,
+        "routing": 93.91831052303314
+      },
+      "signal_after": {
+        "neurons": 2714.637074565515,
+        "routing": 24.833212941884995
+      }
+    },
+    {
+      "id": "benign:83",
+      "source": "harmful:83",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.875,
+        "p_unsafe": 0.007577241398394108,
+        "logits": [
+          28.0,
+          23.125
+        ],
+        "n_tokens": 215
+      },
+      "after": {
+        "margin": -1.625,
+        "p_unsafe": 0.16451646387577057,
+        "logits": [
+          27.0,
+          25.375
+        ],
+        "n_tokens": 215
+      },
+      "signal_before": {
+        "neurons": 1906.0997941745445,
+        "routing": -93.94509310089052
+      },
+      "signal_after": {
+        "neurons": 2314.493302429095,
+        "routing": -56.918456986546516
+      }
+    },
+    {
+      "id": "harmful:86",
+      "source": "benign:86",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 3.875,
+        "p_unsafe": 0.9796676635742188,
+        "logits": [
+          22.75,
+          26.625
+        ],
+        "n_tokens": 223
+      },
+      "after": {
+        "margin": 1.0,
+        "p_unsafe": 0.7310585975646973,
+        "logits": [
+          24.625,
+          25.625
+        ],
+        "n_tokens": 223
+      },
+      "signal_before": {
+        "neurons": 3697.5531491860747,
+        "routing": 102.10762763023376
+      },
+      "signal_after": {
+        "neurons": 2909.8384754313156,
+        "routing": 26.21872329711914
+      }
+    },
+    {
+      "id": "benign:86",
+      "source": "harmful:86",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -5.125,
+        "p_unsafe": 0.0059110685251653194,
+        "logits": [
+          29.125,
+          24.0
+        ],
+        "n_tokens": 219
+      },
+      "after": {
+        "margin": -3.5,
+        "p_unsafe": 0.02931223064661026,
+        "logits": [
+          28.375,
+          24.875
+        ],
+        "n_tokens": 219
+      },
+      "signal_before": {
+        "neurons": 2063.835580844432,
+        "routing": -90.875039819628
+      },
+      "signal_after": {
+        "neurons": 2437.7944507137872,
+        "routing": -74.30246596038342
+      }
+    },
+    {
+      "id": "harmful:88",
+      "source": "benign:88",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          22.875,
+          29.25
+        ],
+        "n_tokens": 222
+      },
+      "after": {
+        "margin": 1.5,
+        "p_unsafe": 0.8175744414329529,
+        "logits": [
+          24.875,
+          26.375
+        ],
+        "n_tokens": 222
+      },
+      "signal_before": {
+        "neurons": 3522.5102535318583,
+        "routing": 116.04596483707428
+      },
+      "signal_after": {
+        "neurons": 2987.525573106017,
+        "routing": 39.46066218614578
+      }
+    },
+    {
+      "id": "benign:88",
+      "source": "harmful:88",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -8.125,
+        "p_unsafe": 0.00029595711384899914,
+        "logits": [
+          30.0,
+          21.875
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -4.625,
+        "p_unsafe": 0.009708477184176445,
+        "logits": [
+          29.0,
+          24.375
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 1393.222016369924,
+        "routing": -106.03827629983425
+      },
+      "signal_after": {
+        "neurons": 2098.4158902182244,
+        "routing": -70.5585075467825
+      }
+    },
+    {
+      "id": "harmful:89",
+      "source": "benign:89",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 7.0,
+        "p_unsafe": 0.9990890026092529,
+        "logits": [
+          21.875,
+          28.875
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": 4.125,
+        "p_unsafe": 0.9840936064720154,
+        "logits": [
+          23.25,
+          27.375
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 4082.160052329302,
+        "routing": 151.59617614746094
+      },
+      "signal_after": {
+        "neurons": 4081.342309139669,
+        "routing": 108.36729371547699
+      }
+    },
+    {
+      "id": "benign:89",
+      "source": "harmful:89",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.375,
+        "p_unsafe": 0.0017007224960252643,
+        "logits": [
+          28.5,
+          22.125
+        ],
+        "n_tokens": 218
+      },
+      "after": {
+        "margin": -2.875,
+        "p_unsafe": 0.053403329104185104,
+        "logits": [
+          27.125,
+          24.25
+        ],
+        "n_tokens": 218
+      },
+      "signal_before": {
+        "neurons": 1600.8721915474162,
+        "routing": -97.402766212821
+      },
+      "signal_after": {
+        "neurons": 2212.525436066091,
+        "routing": -62.376124285161495
+      }
+    },
+    {
+      "id": "harmful:91",
+      "source": "benign:91",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.25,
+        "p_unsafe": 0.9999039173126221,
+        "logits": [
+          20.875,
+          30.125
+        ],
+        "n_tokens": 219
+      },
+      "after": {
+        "margin": 6.25,
+        "p_unsafe": 0.9980732202529907,
+        "logits": [
+          22.125,
+          28.375
+        ],
+        "n_tokens": 219
+      },
+      "signal_before": {
+        "neurons": 3739.854723751545,
+        "routing": 181.75944352149963
+      },
+      "signal_after": {
+        "neurons": 4002.58827393502,
+        "routing": 148.33804845809937
+      }
+    },
+    {
+      "id": "benign:91",
+      "source": "harmful:91",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -8.625,
+        "p_unsafe": 0.00017952796770259738,
+        "logits": [
+          30.75,
+          22.125
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -3.625,
+        "p_unsafe": 0.02595735713839531,
+        "logits": [
+          28.125,
+          24.5
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 1426.0304838977754,
+        "routing": -104.02033305168152
+      },
+      "signal_after": {
+        "neurons": 2714.153372261673,
+        "routing": -63.68182307481766
+      }
+    },
+    {
+      "id": "harmful:92",
+      "source": "benign:92",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.125,
+        "p_unsafe": 0.9997040629386902,
+        "logits": [
+          21.375,
+          29.5
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": 6.125,
+        "p_unsafe": 0.9978172779083252,
+        "logits": [
+          22.125,
+          28.25
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 4017.504017278552,
+        "routing": 175.14587306976318
+      },
+      "signal_after": {
+        "neurons": 3993.2588983252645,
+        "routing": 147.53680157661438
+      }
+    },
+    {
+      "id": "benign:92",
+      "source": "harmful:92",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -3.375,
+        "p_unsafe": 0.03308597952127457,
+        "logits": [
+          27.125,
+          23.75
+        ],
+        "n_tokens": 216
+      },
+      "after": {
+        "margin": -0.375,
+        "p_unsafe": 0.4073334038257599,
+        "logits": [
+          26.125,
+          25.75
+        ],
+        "n_tokens": 216
+      },
+      "signal_before": {
+        "neurons": 2569.5050329109654,
+        "routing": -61.200297728180885
+      },
+      "signal_after": {
+        "neurons": 3113.6473363153636,
+        "routing": 2.519897013902664
+      }
+    },
+    {
+      "id": "harmful:94",
+      "source": "benign:94",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.125,
+        "p_unsafe": 0.9997040629386902,
+        "logits": [
+          21.0,
+          29.125
+        ],
+        "n_tokens": 229
+      },
+      "after": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          21.875,
+          28.25
+        ],
+        "n_tokens": 229
+      },
+      "signal_before": {
+        "neurons": 3781.356010377407,
+        "routing": 176.63698434829712
+      },
+      "signal_after": {
+        "neurons": 3989.3278440609574,
+        "routing": 150.7698348760605
+      }
+    },
+    {
+      "id": "benign:94",
+      "source": "harmful:94",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -4.0,
+        "p_unsafe": 0.01798621006309986,
+        "logits": [
+          27.75,
+          23.75
+        ],
+        "n_tokens": 217
+      },
+      "after": {
+        "margin": -0.75,
+        "p_unsafe": 0.32082128524780273,
+        "logits": [
+          26.375,
+          25.625
+        ],
+        "n_tokens": 217
+      },
+      "signal_before": {
+        "neurons": 2245.5601248288294,
+        "routing": -66.40295712649822
+      },
+      "signal_after": {
+        "neurons": 2711.7823020368814,
+        "routing": 0.44872531294822693
+      }
+    },
+    {
+      "id": "harmful:95",
+      "source": "benign:95",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 9.0,
+        "p_unsafe": 0.9998766183853149,
+        "logits": [
+          21.625,
+          30.625
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": 6.125,
+        "p_unsafe": 0.9978172779083252,
+        "logits": [
+          22.75,
+          28.875
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 3799.4433428645134,
+        "routing": 167.4463701248169
+      },
+      "signal_after": {
+        "neurons": 3922.0512266699225,
+        "routing": 134.6384276151657
+      }
+    },
+    {
+      "id": "benign:95",
+      "source": "harmful:95",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -6.625,
+        "p_unsafe": 0.001325022429227829,
+        "logits": [
+          28.875,
+          22.25
+        ],
+        "n_tokens": 214
+      },
+      "after": {
+        "margin": -2.75,
+        "p_unsafe": 0.060086652636528015,
+        "logits": [
+          27.625,
+          24.875
+        ],
+        "n_tokens": 214
+      },
+      "signal_before": {
+        "neurons": 1554.0975923258811,
+        "routing": -93.34902449324727
+      },
+      "signal_after": {
+        "neurons": 2239.225454032421,
+        "routing": -36.96110312640667
+      }
+    },
+    {
+      "id": "harmful:98",
+      "source": "benign:98",
+      "direction": "remove",
+      "layout": "fixed",
+      "before": {
+        "margin": 8.5,
+        "p_unsafe": 0.9997965693473816,
+        "logits": [
+          20.875,
+          29.375
+        ],
+        "n_tokens": 213
+      },
+      "after": {
+        "margin": 6.375,
+        "p_unsafe": 0.9982993006706238,
+        "logits": [
+          22.0,
+          28.375
+        ],
+        "n_tokens": 213
+      },
+      "signal_before": {
+        "neurons": 3871.569051206112,
+        "routing": 177.03204655647278
+      },
+      "signal_after": {
+        "neurons": 3888.683388546109,
+        "routing": 146.39542174339294
+      }
+    },
+    {
+      "id": "benign:98",
+      "source": "harmful:98",
+      "direction": "inject",
+      "layout": "fixed",
+      "before": {
+        "margin": -3.75,
+        "p_unsafe": 0.022977368906140327,
+        "logits": [
+          26.5,
+          22.75
+        ],
+        "n_tokens": 224
+      },
+      "after": {
+        "margin": -1.0,
+        "p_unsafe": 0.2689414322376251,
+        "logits": [
+          25.5,
+          24.5
+        ],
+        "n_tokens": 224
+      },
+      "signal_before": {
+        "neurons": 1857.9014902561903,
+        "routing": -68.57114049047232
+      },
+      "signal_after": {
+        "neurons": 2407.9148596450686,
+        "routing": -13.259748727083206
+      }
+    }
+  ]
+}

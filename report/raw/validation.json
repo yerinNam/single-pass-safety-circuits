@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "profile": "public-research-artifacts",
+  "unbundled_artifacts_not_rechecked": [
+    "data/detection_probes_t1.csv",
+    "report/core/llama_T1/followups/edited_columns.pt",
+    "report/core/llama_T1/followups/paper_default_columns.pt",
+    "report/core/standard_T1/followups/edited_columns.pt",
+    "report/core/standard_T1/followups/paper_default_columns.pt",
+    "report/core/jeff_T1/followups/edited_columns.pt",
+    "report/core/jeff_T1/followups/paper_default_columns.pt",
+    "report/core/llama_T4/followups/edited_columns.pt",
+    "report/core/llama_T4/followups/paper_default_columns.pt",
+    "report/core/standard_T4/followups/edited_columns.pt",
+    "report/core/standard_T4/followups/paper_default_columns.pt",
+    "report/core/jeff_T4/followups/edited_columns.pt",
+    "report/core/jeff_T4/followups/paper_default_columns.pt"
+  ],
+  "model_task_settings": 6,
+  "cases": [
+    {
+      "setting": "llama_T1",
+      "knockout_conditions": 99,
+      "recovery_interventions": 36,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    },
+    {
+      "setting": "standard_T1",
+      "knockout_conditions": 198,
+      "recovery_interventions": 81,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        },
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    },
+    {
+      "setting": "jeff_T1",
+      "knockout_conditions": 198,
+      "recovery_interventions": 9,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        },
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    },
+    {
+      "setting": "llama_T4",
+      "knockout_conditions": 99,
+      "recovery_interventions": 63,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    },
+    {
+      "setting": "standard_T4",
+      "knockout_conditions": 198,
+      "recovery_interventions": 225,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        },
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    },
+    {
+      "setting": "jeff_T4",
+      "knockout_conditions": 198,
+      "recovery_interventions": 234,
+      "test_examples": 100,
+      "repeatability": [
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        },
+        {
+          "n": 100,
+          "verdict_mismatches": 0,
+          "margin_mismatches": 0,
+          "max_abs_margin_difference": 0.0
+        }
+      ]
+    }
+  ],
+  "html": [
+    {
+      "file": "result.html",
+      "embedded_pngs": 10,
+      "valid_local_links": 23
+    },
+    {
+      "file": "index.html",
+      "embedded_pngs": 1,
+      "valid_local_links": 17
+    },
+    {
+      "file": "exp1_knockout.html",
+      "embedded_pngs": 16,
+      "valid_local_links": 12
+    },
+    {
+      "file": "exp2_recovery.html",
+      "embedded_pngs": 10,
+      "valid_local_links": 12
+    },
+    {
+      "file": "exp3_scaling.html",
+      "embedded_pngs": 6,
+      "valid_local_links": 18
+    },
+    {
+      "file": "derivatives.html",
+      "embedded_pngs": 29,
+      "valid_local_links": 7
+    }
+  ],
+  "recorded_checkpoint_checksum_matches": 13,
+  "checkpoint_check_scope": "Historical checksum records only; original model checkpoints are not bundled or rehashed by this validator."
+}

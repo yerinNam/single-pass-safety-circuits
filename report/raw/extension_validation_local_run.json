@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "counts": {
+    "cross_conditions": 152,
+    "unpatched_conditions": 8000,
+    "patch_interventions": 5184,
+    "expanded_conditions": 14490
+  },
+  "html": [
+    {
+      "file": "derivatives.html",
+      "images": 29,
+      "links": 7
+    },
+    {
+      "file": "exp1_knockout.html",
+      "images": 16,
+      "links": 12
+    },
+    {
+      "file": "exp2_recovery.html",
+      "images": 10,
+      "links": 12
+    },
+    {
+      "file": "exp3_scaling.html",
+      "images": 6,
+      "links": 18
+    },
+    {
+      "file": "index.html",
+      "images": 1,
+      "links": 17
+    },
+    {
+      "file": "result.html",
+      "images": 10,
+      "links": 23
+    },
+    {
+      "file": "result_round1.html",
+      "images": 3,
+      "links": 13
+    }
+  ]
+}

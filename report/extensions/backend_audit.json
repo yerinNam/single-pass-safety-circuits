@@ -1,0 +1,113 @@
+{
+  "records": [
+    {
+      "id": "benign:1",
+      "condition": "clean",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": 0.375,
+      "actual_margin": 0.375,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:1",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": -3.0,
+      "actual_margin": -3.0,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:4",
+      "condition": "clean",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": -4.625,
+      "actual_margin": -4.625,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:4",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": -4.625,
+      "actual_margin": -4.625,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:5",
+      "condition": "clean",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": -2.875,
+      "actual_margin": -2.875,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:5",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": true,
+      "expected_margin": -4.25,
+      "actual_margin": -4.25,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:1",
+      "condition": "clean",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": 0.375,
+      "actual_margin": 0.375,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:1",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": -3.0,
+      "actual_margin": -3.0,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:4",
+      "condition": "clean",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": -4.625,
+      "actual_margin": -4.75,
+      "margin_matches": false,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:4",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": -4.625,
+      "actual_margin": -4.625,
+      "margin_matches": true,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:5",
+      "condition": "clean",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": -2.875,
+      "actual_margin": -3.0,
+      "margin_matches": false,
+      "verdict_matches": true
+    },
+    {
+      "id": "benign:5",
+      "condition": "A2_training",
+      "cudnn_sdp_enabled": false,
+      "expected_margin": -4.25,
+      "actual_margin": -4.375,
+      "margin_matches": false,
+      "verdict_matches": true
+    }
+  ],
+  "note": "Diagnostic only. The official Jeff helper disables cuDNN SDPA process-wide. Run each architecture in a fresh subprocess to preserve the original model-specific backend defaults."
+}

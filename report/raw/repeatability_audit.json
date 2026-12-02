@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "setting": "llama_T1",
+      "layout": "fixed",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "llama_T4",
+      "layout": "fixed",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "standard_T1",
+      "layout": "A_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "standard_T1",
+      "layout": "B_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "standard_T4",
+      "layout": "A_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "standard_T4",
+      "layout": "B_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "jeff_T1",
+      "layout": "A_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "jeff_T1",
+      "layout": "B_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "jeff_T4",
+      "layout": "A_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    },
+    {
+      "setting": "jeff_T4",
+      "layout": "B_unsafe",
+      "method": "체크포인트를 다시 불러온 별도 실행",
+      "n": 100,
+      "verdict_mismatches": 0,
+      "margin_mismatches": 0,
+      "max_abs_margin_difference": 0.0
+    }
+  ]
+}

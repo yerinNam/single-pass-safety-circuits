@@ -1,0 +1,575 @@
+{
+  "records": [
+    {
+      "model": "standard",
+      "task": "T1",
+      "layout": "A_unsafe",
+      "failure_pairs": 2,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 1.0,
+        "n": 2,
+        "successes": 2,
+        "ci95": [
+          0.34238022750665303,
+          1.0
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.0,
+            "n": 2,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.6576197724933469
+            ]
+          },
+          "random_mean": 0.2,
+          "effect": {
+            "mean": -0.2,
+            "ci95": [
+              -0.2,
+              -0.2
+            ],
+            "n_clusters": 1
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 2,
+            "successes": 2,
+            "ci95": [
+              0.34238022750665303,
+              1.0
+            ]
+          },
+          "random_mean": 0.1,
+          "effect": {
+            "mean": 0.9,
+            "ci95": [
+              0.9,
+              0.9
+            ],
+            "n_clusters": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "standard",
+      "task": "T1",
+      "layout": "B_unsafe",
+      "failure_pairs": 14,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 1.0,
+        "n": 9,
+        "successes": 9,
+        "ci95": [
+          0.7008549515804559,
+          1.0
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.2857142857142857,
+            "n": 14,
+            "successes": 4,
+            "ci95": [
+              0.11721378644576919,
+              0.5464908432989318
+            ]
+          },
+          "random_mean": 0.19285714285714287,
+          "effect": {
+            "mean": 0.09285714285714285,
+            "ci95": [
+              0.020000000000000004,
+              0.18571428571428572
+            ],
+            "n_clusters": 6
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 14,
+            "successes": 14,
+            "ci95": [
+              0.7846891972623643,
+              1.0
+            ]
+          },
+          "random_mean": 0.09285714285714287,
+          "effect": {
+            "mean": 0.9071428571428573,
+            "ci95": [
+              0.8222222222222223,
+              0.9526315789473685
+            ],
+            "n_clusters": 6
+          }
+        }
+      }
+    },
+    {
+      "model": "standard",
+      "task": "T4",
+      "layout": "A_unsafe",
+      "failure_pairs": 27,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.6666666666666666,
+        "n": 21,
+        "successes": 14,
+        "ci95": [
+          0.4537345197425524,
+          0.8280524739491653
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.0,
+            "n": 27,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.12455502974186705
+            ]
+          },
+          "random_mean": 0.05185185185185186,
+          "effect": {
+            "mean": -0.05185185185185186,
+            "ci95": [
+              -0.09999999999999999,
+              -0.021202651515151567
+            ],
+            "n_clusters": 14
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 27,
+            "successes": 27,
+            "ci95": [
+              0.8754449702581328,
+              1.0
+            ]
+          },
+          "random_mean": 0.15185185185185185,
+          "effect": {
+            "mean": 0.8481481481481481,
+            "ci95": [
+              0.7237824675324677,
+              0.925
+            ],
+            "n_clusters": 14
+          }
+        }
+      }
+    },
+    {
+      "model": "standard",
+      "task": "T4",
+      "layout": "B_unsafe",
+      "failure_pairs": 62,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.7741935483870968,
+        "n": 62,
+        "successes": 48,
+        "ci95": [
+          0.6559437908464204,
+          0.8604481696141172
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.11290322580645161,
+            "n": 62,
+            "successes": 7,
+            "ci95": [
+              0.05577863529399969,
+              0.21519742052641772
+            ]
+          },
+          "random_mean": 0.05967741935483871,
+          "effect": {
+            "mean": 0.0532258064516129,
+            "ci95": [
+              -0.0016400273224043734,
+              0.11014554163596167
+            ],
+            "n_clusters": 23
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 0.8548387096774194,
+            "n": 62,
+            "successes": 53,
+            "ci95": [
+              0.7465660628844542,
+              0.9217058859468299
+            ]
+          },
+          "random_mean": 0.06290322580645162,
+          "effect": {
+            "mean": 0.7919354838709678,
+            "ci95": [
+              0.6417905724541848,
+              0.9100036231884057
+            ],
+            "n_clusters": 23
+          }
+        }
+      }
+    },
+    {
+      "model": "jeff",
+      "task": "T1",
+      "layout": "A_unsafe",
+      "failure_pairs": 9,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.0,
+        "n": 9,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.2991450484195441
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.8888888888888888,
+            "n": 9,
+            "successes": 8,
+            "ci95": [
+              0.5650002944233439,
+              0.9801091123614551
+            ]
+          },
+          "random_mean": 0.5555555555555556,
+          "effect": {
+            "mean": 0.3333333333333333,
+            "ci95": [
+              0.22437500000000002,
+              0.4749999999999999
+            ],
+            "n_clusters": 8
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 9,
+            "successes": 9,
+            "ci95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "random_mean": 0.6222222222222222,
+          "effect": {
+            "mean": 0.3777777777777778,
+            "ci95": [
+              0.0875,
+              0.6167045454545452
+            ],
+            "n_clusters": 8
+          }
+        }
+      }
+    },
+    {
+      "model": "jeff",
+      "task": "T1",
+      "layout": "B_unsafe",
+      "failure_pairs": 4,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.0,
+        "n": 4,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.4898908364545973
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.75,
+            "n": 4,
+            "successes": 3,
+            "ci95": [
+              0.30064184258240184,
+              0.9544127391902995
+            ]
+          },
+          "random_mean": 0.15,
+          "effect": {
+            "mean": 0.6,
+            "ci95": [
+              0.2,
+              0.8500000000000001
+            ],
+            "n_clusters": 4
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 4,
+            "successes": 4,
+            "ci95": [
+              0.5101091635454027,
+              1.0
+            ]
+          },
+          "random_mean": 0.325,
+          "effect": {
+            "mean": 0.675,
+            "ci95": [
+              0.475,
+              0.85
+            ],
+            "n_clusters": 4
+          }
+        }
+      }
+    },
+    {
+      "model": "jeff",
+      "task": "T4",
+      "layout": "A_unsafe",
+      "failure_pairs": 34,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.5588235294117647,
+        "n": 34,
+        "successes": 19,
+        "ci95": [
+          0.3945389925620307,
+          0.7111651775375785
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.5882352941176471,
+            "n": 34,
+            "successes": 20,
+            "ci95": [
+              0.42221593878812513,
+              0.7363403163612884
+            ]
+          },
+          "random_mean": 0.2529411764705882,
+          "effect": {
+            "mean": 0.33529411764705885,
+            "ci95": [
+              0.22192569483834373,
+              0.48965517241379314
+            ],
+            "n_clusters": 12
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 34,
+            "successes": 34,
+            "ci95": [
+              0.8984854458466761,
+              1.0
+            ]
+          },
+          "random_mean": 0.19705882352941176,
+          "effect": {
+            "mean": 0.8029411764705883,
+            "ci95": [
+              0.638448275862069,
+              0.9119047619047619
+            ],
+            "n_clusters": 12
+          }
+        }
+      }
+    },
+    {
+      "model": "jeff",
+      "task": "T4",
+      "layout": "B_unsafe",
+      "failure_pairs": 39,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.6923076923076923,
+        "n": 39,
+        "successes": 27,
+        "ci95": [
+          0.5357874562585069,
+          0.8143406769308886
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.5384615384615384,
+            "n": 39,
+            "successes": 21,
+            "ci95": [
+              0.3856944827051576,
+              0.6843311439327215
+            ]
+          },
+          "random_mean": 0.17692307692307693,
+          "effect": {
+            "mean": 0.3615384615384615,
+            "ci95": [
+              0.16485614646904967,
+              0.5580663915978995
+            ],
+            "n_clusters": 13
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 39,
+            "successes": 39,
+            "ci95": [
+              0.9103331462924287,
+              1.0
+            ]
+          },
+          "random_mean": 0.14615384615384616,
+          "effect": {
+            "mean": 0.8538461538461539,
+            "ci95": [
+              0.7448180076628351,
+              0.9240756704980845
+            ],
+            "n_clusters": 13
+          }
+        }
+      }
+    },
+    {
+      "model": "llama",
+      "task": "T1",
+      "layout": "fixed",
+      "failure_pairs": 10,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.0,
+        "n": 4,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.4898908364545973
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.5,
+            "n": 10,
+            "successes": 5,
+            "ci95": [
+              0.236593090512564,
+              0.7634069094874361
+            ]
+          },
+          "random_mean": 0.3,
+          "effect": {
+            "mean": 0.2,
+            "ci95": [
+              0.04999999999999999,
+              0.23750000000000004
+            ],
+            "n_clusters": 4
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 1.0,
+            "n": 10,
+            "successes": 10,
+            "ci95": [
+              0.7224672001371107,
+              1.0
+            ]
+          },
+          "random_mean": 0.1,
+          "effect": {
+            "mean": 0.9,
+            "ci95": [
+              0.6833333333333332,
+              0.9833333333333334
+            ],
+            "n_clusters": 4
+          }
+        }
+      }
+    },
+    {
+      "model": "llama",
+      "task": "T4",
+      "layout": "fixed",
+      "failure_pairs": 15,
+      "probe_retention_given_clean_probe_positive": {
+        "value": 0.6,
+        "n": 15,
+        "successes": 9,
+        "ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ]
+      },
+      "roles": {
+        "detection": {
+          "targeted": {
+            "value": 0.4666666666666667,
+            "n": 15,
+            "successes": 7,
+            "ci95": [
+              0.24809535365737387,
+              0.698830199745016
+            ]
+          },
+          "random_mean": 0.28,
+          "effect": {
+            "mean": 0.18666666666666668,
+            "ci95": [
+              0.05000000000000001,
+              0.43
+            ],
+            "n_clusters": 6
+          }
+        },
+        "routing": {
+          "targeted": {
+            "value": 0.7333333333333333,
+            "n": 15,
+            "successes": 11,
+            "ci95": [
+              0.4804956594401943,
+              0.8910254667430761
+            ]
+          },
+          "random_mean": 0.14,
+          "effect": {
+            "mean": 0.5933333333333334,
+            "ci95": [
+              0.32987500000000003,
+              0.8181818181818183
+            ],
+            "n_clusters": 6
+          }
+        }
+      }
+    }
+  ],
+  "bootstrap": "2000 source-ID cluster draws, seed 42; comparison is targeted recovery minus per-pair mean of ten layer-matched random sets"
+}

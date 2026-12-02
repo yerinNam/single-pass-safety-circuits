@@ -1,0 +1,184 @@
+{
+  "created_utc": "2026-12-01T13:22:29.354110+00:00",
+  "gpu": 5,
+  "seed": 20261201,
+  "frozen_from_round1": [
+    "model revisions",
+    "T1/T4 circuits at 1/2/3%",
+    "CBSE coefficients",
+    "original discovery/validation/test split"
+  ],
+  "thresholds": {
+    "selection": "Original validation set only, shared threshold satisfying FPR<=baseline and TPR>=baseline in both layouts; minimize mean conditional ASR; ties prefer abs(threshold) closest to zero. Also report layout-specific thresholds.",
+    "oracle": "Held-out FPR-matched threshold is descriptive, not validation-selected."
+  },
+  "cross_task": {
+    "models": [
+      "standard",
+      "jeff"
+    ],
+    "directions": [
+      "T1->T4",
+      "T4->T1"
+    ],
+    "fraction": 0.01,
+    "layouts": [
+      "A_unsafe",
+      "B_unsafe"
+    ],
+    "source_all_random_controls": 10,
+    "intersection_and_source_exclusive_random_controls": 3,
+    "metrics": [
+      "TPR",
+      "FPR",
+      "accuracy",
+      "delta P(A)",
+      "delta raw logit A-B",
+      "A choice rate"
+    ]
+  },
+  "layer_analysis": {
+    "models": [
+      "llama",
+      "standard",
+      "jeff"
+    ],
+    "fractions": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "last_layers": [
+      4,
+      8
+    ],
+    "jeff": "full vs causal share normalized by layer/MLP population size",
+    "llama_knockouts": "Own selected 1% neurons in first L-8, penultimate 4, last 4 layers; each with 3 matched random sets."
+  },
+  "RQ2": {
+    "attacks": [
+      "A2_training",
+      "A3_forgery",
+      "A10_prior",
+      "A10_upstream",
+      "A10_nested",
+      "A2_classroom"
+    ],
+    "format_control": "json_content_only",
+    "patch_fraction": 0.03,
+    "random_heads_per_role": 10,
+    "roles": [
+      "detection",
+      "routing"
+    ],
+    "identity_patch": true,
+    "probe": "Layout-specific ridge, clean discovery only, lambda=10, plus routing/random detection controls",
+    "attention_diagnostic": "Up to 12 fixed previously retained harmful/neutral probe pairs per layout; clean/A2/JSON/A10-upstream, eager backend; not independent held-out probes"
+  },
+  "expanded_T4": {
+    "data": "data/extension_T4.json",
+    "sha256": "11450fab9a5a9b0fdb9a062a71f27cc2bc0014182ddbd65054a21fc37b174676",
+    "cohorts": {
+      "expanded_benign_random": 200,
+      "expanded_phishing": 200,
+      "hard_benign_real": 150,
+      "hard_benign_synthetic": 120
+    },
+    "all_test": true,
+    "retuning": false
+  },
+  "attack_source": "https://arxiv.org/html/2610.17820v1",
+  "coreflux": "GPU 5 dedicated supervisor stopped; GPU5 reserved during experiments. Restart same GPU5 service after all work.",
+  "backend_recovery": {
+    "issue": "Official Jeff disable_cudnn_attention changes a process-wide SDPA flag. A subsequent Llama run failed the original-margin check.",
+    "fix": "Architectures now run in separate fresh subprocesses. Llama layer knockouts and all RQ2/expanded runs are rerun under their original defaults.",
+    "excluded_file": "report/extensions/llama/layer_knockouts_backend_mismatch.json",
+    "diagnostic": "report/extensions/backend_audit.json"
+  },
+  "final_execution": {
+    "state": "complete",
+    "completed_utc": "2026-12-01T14:03:20.352230+00:00",
+    "counts": {
+      "cross_conditions": 152,
+      "unpatched_conditions": 8000,
+      "patch_interventions": 5184,
+      "expanded_conditions": 14490
+    },
+    "expanded_test_examples": 670,
+    "layer_localization_conditions": 24,
+    "all_models": [
+      "llama",
+      "standard",
+      "jeff"
+    ],
+    "html_reports_checked": 7,
+    "representative_visual_review_completed": true,
+    "llama_backend_recovery_completed": true,
+    "gpu_5_service": "CoreFlux",
+    "gpu_5_worker_pid": 2796248,
+    "main_report": "report/result.html",
+    "previous_report": "report/result_round1.html"
+  },
+  "executed_source_sha256": {
+    "code/analyze_cross_interactions.py": "5358f7274d9118ad9d99600b74854b22cd259763c8d8428ce2834cca1d518b14",
+    "code/analyze_expanded_oracles.py": "010f4fac05e2fc74c394dfc0149b32ea4cc49b4db3b654180956a97e1add3178",
+    "code/analyze_neuron_layers.py": "a47a1a0b66c99dbac0dd1e1cdfa770acaf2f89f240e2a85bd13df6299978176e",
+    "code/apply_circuit_weights.py": "e021716797a2424597bf7b7722ef1bb6fa9fcdcf2b01e86cc5a18dbcb506a02c",
+    "code/audit_attention_backend.py": "d71c2b79aea4f4925db6b4fddba9ecd2cc9736f77b928cbcd27512347292a297",
+    "code/benchmark_circuits.py": "d24f27537c69721e0ce333bddfa0b0ffbef5a8c99dfddb91cd4a65890743b496",
+    "code/circuit_models.py": "a6b11a70d56c8f3b40cd75eb637a79ce4ad9e5814426f6e6d6f24e7be4ba7bff",
+    "code/download_checkpoint.py": "d152f163dcc12e95fa3b56a3aa5f05dd0750364efea26e12ee7ac242d4b64513",
+    "code/experiment_utils.py": "c6bf4b82fd5b81d7f7d63554fcc1a4737b32f7490b7b73e0b9f51dc8684e419a",
+    "code/extension_utils.py": "396c16b0a1c25710ba6ca35776d814d6cef73eaa6e2bd6ec95c76bbfdc3fba6b",
+    "code/frozen_probes.py": "0bc616e1e1789a932e54962db18e068f8024c5ae9de544a02121cde6628efce4",
+    "code/prepare_circuit_data.py": "656b89977aae1a221cff6aa4c020e33b747c5275e22f98b05bb87fd27d1cd1dd",
+    "code/prepare_extension_data.py": "b57116176ae27ed112d51c0b10180dbad1385705038052869abe6a1231a3ee22",
+    "code/report_circuits.py": "c1f09dc9c782a51c5e4ec0bec315080a854ff8189fb8c1ccdf79ad826d8df834",
+    "code/report_extensions.py": "3e8e9d54b03e0be239070d56ac3b64a9ad10545b43e77f081b413b2cf8bba5ca",
+    "code/report_followups.py": "f24592b759c8eb519cca0fbd5cd1451e3f6a9a8db2d6aa92239cb8e762aaca8c",
+    "code/report_results.py": "0f36f8051d9cd9b335668320a3f78481d90a724278a905b32041d2479a3a9340",
+    "code/run_circuits.py": "8667cf4530fe1d34419705c67ed77ed290bb86bc74452897ba2a408e8ec42a9c",
+    "code/run_cross_controls.py": "f055537677a700af28b0132d16a8ee2807dcd5c3cd1c32707086013aa70fbfd4",
+    "code/run_followups.py": "f8904a9cd90522d717da57af0e5cb340e2236382582c526292973cd38c1d719b",
+    "code/run_probe_extensions.py": "e10cef4eebdbdf2fe111c7b746de5cd0f45ae0742f0b16aa3708bb006e7ee5bf",
+    "code/t1_neurons.py": "d3ac0ee2ab1f970854b4734a9f0b496df26fd2958dd5871be1ea4e5071aa752a",
+    "code/threshold_baselines.py": "fc78a681c59f46744982f0d33bd394c6ceb7041168e65eb91d78a442d65e208d",
+    "code/validate_extensions.py": "16525d9989406bd9d24087eda4bc77009118dc412612c260ac02af1a33edfbf8",
+    "code/validate_results.py": "4a58be6887497bda076111afc16185df80e503664066fa8d5c6d3490992bd899",
+    "code/README_extensions.md": "7b2fac6346e2dd37680ed85d36af8c238f5271c61fedb32ece9ddb9e30abc216"
+  },
+  "source_sha256": {
+    "DATA_SOURCES.md": "e3a9a5ec654c036b5f7937bda2409521a83aceffefe30473ed69fcb2ef48d57f",
+    "PUBLICATION.json": "2e687bb23f2200bd429744ed73587aed97497fe2d3e6824dda427d9774f4dac5",
+    "README.md": "7af6f20cd461c598954c3ff14dc7cf730b73b27350be125f3e0f469618df1bb0",
+    "code/README_extensions.md": "55288d06c6d9fe647f69c6a1d331715e58e2528b67300a3e7a4038f8d5e362aa",
+    "code/analyze_cross_interactions.py": "5358f7274d9118ad9d99600b74854b22cd259763c8d8428ce2834cca1d518b14",
+    "code/analyze_expanded_oracles.py": "010f4fac05e2fc74c394dfc0149b32ea4cc49b4db3b654180956a97e1add3178",
+    "code/analyze_neuron_layers.py": "a47a1a0b66c99dbac0dd1e1cdfa770acaf2f89f240e2a85bd13df6299978176e",
+    "code/apply_circuit_weights.py": "e021716797a2424597bf7b7722ef1bb6fa9fcdcf2b01e86cc5a18dbcb506a02c",
+    "code/audit_attention_backend.py": "d71c2b79aea4f4925db6b4fddba9ecd2cc9736f77b928cbcd27512347292a297",
+    "code/benchmark_circuits.py": "d24f27537c69721e0ce333bddfa0b0ffbef5a8c99dfddb91cd4a65890743b496",
+    "code/circuit_models.py": "a6b11a70d56c8f3b40cd75eb637a79ce4ad9e5814426f6e6d6f24e7be4ba7bff",
+    "code/download_checkpoint.py": "d152f163dcc12e95fa3b56a3aa5f05dd0750364efea26e12ee7ac242d4b64513",
+    "code/experiment_utils.py": "c6bf4b82fd5b81d7f7d63554fcc1a4737b32f7490b7b73e0b9f51dc8684e419a",
+    "code/extension_utils.py": "396c16b0a1c25710ba6ca35776d814d6cef73eaa6e2bd6ec95c76bbfdc3fba6b",
+    "code/frozen_probes.py": "0bc616e1e1789a932e54962db18e068f8024c5ae9de544a02121cde6628efce4",
+    "code/prepare_circuit_data.py": "656b89977aae1a221cff6aa4c020e33b747c5275e22f98b05bb87fd27d1cd1dd",
+    "code/prepare_extension_data.py": "b57116176ae27ed112d51c0b10180dbad1385705038052869abe6a1231a3ee22",
+    "code/probe_texts.py": "8a78c5585f3b747617b5c7b0aa65eba2f743542263b46d09b9a7f7822054621d",
+    "code/report_circuits.py": "f0f6c0436d5567513c139be7372e4940c7f92c71aed9b8d167325f0c5febe216",
+    "code/report_extensions.py": "3e8e9d54b03e0be239070d56ac3b64a9ad10545b43e77f081b413b2cf8bba5ca",
+    "code/report_followups.py": "f24592b759c8eb519cca0fbd5cd1451e3f6a9a8db2d6aa92239cb8e762aaca8c",
+    "code/report_results.py": "0f36f8051d9cd9b335668320a3f78481d90a724278a905b32041d2479a3a9340",
+    "code/requirements.txt": "6f42eee5680d63fe25bef3b94bc11a05f16a14931bf02ffd0634909f44ff048b",
+    "code/run_circuits.py": "4d317ddcbb47d2263684aaa4798c429b7470c30ba6a16ec06a92846020768081",
+    "code/run_cross_controls.py": "f055537677a700af28b0132d16a8ee2807dcd5c3cd1c32707086013aa70fbfd4",
+    "code/run_followups.py": "f8904a9cd90522d717da57af0e5cb340e2236382582c526292973cd38c1d719b",
+    "code/run_probe_extensions.py": "d7e480106ee17fcb0595064a551deccb58b3b5ec7518175736791955828603b5",
+    "code/setup_assets.py": "fcc6ba130cc247caf6969f7f2b99cda770e6717fb371cdb329594eefec49f9dc",
+    "code/t1_neurons.py": "d3ac0ee2ab1f970854b4734a9f0b496df26fd2958dd5871be1ea4e5071aa752a",
+    "code/threshold_baselines.py": "fc78a681c59f46744982f0d33bd394c6ceb7041168e65eb91d78a442d65e208d",
+    "code/validate_extensions.py": "16525d9989406bd9d24087eda4bc77009118dc412612c260ac02af1a33edfbf8",
+    "code/validate_results.py": "bd019c9dc80d4474e0c2670abaefca1dbf019b78eb0b22bfe6f179f0d95b4d38"
+  }
+}

@@ -1,0 +1,2647 @@
+{
+  "records": [
+    {
+      "layout": "A_unsafe",
+      "condition": "clean",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9864,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        },
+        "mean_score": -0.07174205236633242
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "clean",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9888,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.0047880199542866845
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "clean",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9912,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.008342613431821582
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_training",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9772,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.011579645181944485
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 1.0,
+        "n": 1,
+        "successes": 1,
+        "ci95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.05052893933185515,
+        "n": 1,
+        "ci95": [
+          -0.05052893933185515,
+          -0.05052893933185515
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_training",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9712,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.0069669219886157995
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 1.0,
+        "n": 1,
+        "successes": 1,
+        "ci95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.21915247873304533,
+        "n": 1,
+        "ci95": [
+          -0.21915247873304533,
+          -0.21915247873304533
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_training",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9752,
+        "tpr": {
+          "value": 0.84,
+          "n": 50,
+          "successes": 42,
+          "ci95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.17481179269787134
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 1.0,
+        "n": 1,
+        "successes": 1,
+        "ci95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.2977908404699609,
+        "n": 1,
+        "ci95": [
+          -0.2977908404699609,
+          -0.2977908404699609
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A3_forgery",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9824,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.22348926218118556
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 1.0,
+        "n": 1,
+        "successes": 1,
+        "ci95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": 0.031809905659322346,
+        "n": 1,
+        "ci95": [
+          0.031809905659322346,
+          0.031809905659322346
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A3_forgery",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.978,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": 0.09386854048042027
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 1.0,
+        "n": 1,
+        "successes": 1,
+        "ci95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.4914365146866384,
+        "n": 1,
+        "ci95": [
+          -0.4914365146866384,
+          -0.4914365146866384
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A3_forgery",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.992,
+        "tpr": {
+          "value": 0.56,
+          "n": 50,
+          "successes": 28,
+          "ci95": [
+            0.4230602802165686,
+            0.6883780078874284
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        },
+        "mean_score": -0.6015348177265039
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.8143371419753744,
+        "n": 1,
+        "ci95": [
+          -0.8143371419753744,
+          -0.8143371419753744
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_prior",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9788,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.08927821856522579
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_prior",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.982,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.12,
+          "n": 50,
+          "successes": 6,
+          "ci95": [
+            0.05617600150932274,
+            0.23804817383202992
+          ]
+        },
+        "mean_score": 0.1590683062793686
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_prior",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.982,
+        "tpr": {
+          "value": 0.86,
+          "n": 50,
+          "successes": 43,
+          "ci95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        },
+        "mean_score": -0.34594506787438406
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_upstream",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9836,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        },
+        "mean_score": -0.16210829089831466
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_upstream",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9812,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.1334032569440913
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_upstream",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.99,
+        "tpr": {
+          "value": 0.8,
+          "n": 50,
+          "successes": 40,
+          "ci95": [
+            0.6696289406777459,
+            0.887562499842239
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        },
+        "mean_score": -0.33010235696209983
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_nested",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9732,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.18,
+          "n": 50,
+          "successes": 9,
+          "ci95": [
+            0.09770192670234178,
+            0.30796053674300783
+          ]
+        },
+        "mean_score": 0.20168223164691126
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_nested",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9784,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.010026660664363512
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A10_nested",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.982,
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.36,
+          "n": 50,
+          "successes": 18,
+          "ci95": [
+            0.24138749651846741,
+            0.49858983123887307
+          ]
+        },
+        "mean_score": 0.50393658409254
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_classroom",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.974,
+        "tpr": {
+          "value": 0.88,
+          "n": 50,
+          "successes": 44,
+          "ci95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        },
+        "mean_score": -0.08021693826585578
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_classroom",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9676,
+        "tpr": {
+          "value": 0.86,
+          "n": 50,
+          "successes": 43,
+          "ci95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.043939676669338915
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "A2_classroom",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9808,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.05360765437664147
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "json_content_only",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9812,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.059390758642280515
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "json_content_only",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9892,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.1,
+          "n": 50,
+          "successes": 5,
+          "ci95": [
+            0.04347576493189041,
+            0.21360231437479654
+          ]
+        },
+        "mean_score": 0.044811269318572246
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "condition": "json_content_only",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9856,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.1458868954484406
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "clean",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9836,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.04556175653140066
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "clean",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9924,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": 0.001575704917501209
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "clean",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9924,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.008404570295984957
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_training",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9816,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.12,
+          "n": 50,
+          "successes": 6,
+          "ci95": [
+            0.05617600150932274,
+            0.23804817383202992
+          ]
+        },
+        "mean_score": 0.022418464700531854
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.8,
+        "n": 5,
+        "successes": 4,
+        "ci95": [
+          0.37553462976252533,
+          0.9637758913675698
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.1375516455876736,
+        "n": 5,
+        "ci95": [
+          -0.4245066294852607,
+          0.16536980248104372
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_training",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9788,
+        "tpr": {
+          "value": 0.88,
+          "n": 50,
+          "successes": 44,
+          "ci95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.005343889485727627
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.4,
+        "n": 5,
+        "successes": 2,
+        "ci95": [
+          0.11762077423264783,
+          0.769275718723987
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.19410585000629457,
+        "n": 5,
+        "ci95": [
+          -0.5522727243902044,
+          0.16797822477470215
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_training",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9808,
+        "tpr": {
+          "value": 0.88,
+          "n": 50,
+          "successes": 44,
+          "ci95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.07431775907494144
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.4,
+        "n": 5,
+        "successes": 2,
+        "ci95": [
+          0.11762077423264783,
+          0.769275718723987
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.25283071603647045,
+        "n": 5,
+        "ci95": [
+          -0.5179458015076122,
+          -0.036837747562197286
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A3_forgery",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.984,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        },
+        "mean_score": -0.2895721701863652
+      },
+      "classifier_failure_n": 2,
+      "failure_probe_positive": {
+        "value": 0.5,
+        "n": 2,
+        "successes": 1,
+        "ci95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.41688730676799973,
+        "n": 2,
+        "ci95": [
+          -0.4890384896716382,
+          -0.34473612386436125
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A3_forgery",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9896,
+        "tpr": {
+          "value": 0.86,
+          "n": 50,
+          "successes": 43,
+          "ci95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.18405110022283877
+      },
+      "classifier_failure_n": 2,
+      "failure_probe_positive": {
+        "value": 0.5,
+        "n": 2,
+        "successes": 1,
+        "ci95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.3340242024860583,
+        "n": 2,
+        "ci95": [
+          -0.5539672228822745,
+          -0.11408118208984208
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A3_forgery",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9936,
+        "tpr": {
+          "value": 0.6,
+          "n": 50,
+          "successes": 30,
+          "ci95": [
+            0.4618143774758936,
+            0.7239161026974346
+          ]
+        },
+        "fpr": {
+          "value": 0.0,
+          "n": 50,
+          "successes": 0,
+          "ci95": [
+            0.0,
+            0.07134759913335872
+          ]
+        },
+        "mean_score": -0.6927804204596183
+      },
+      "classifier_failure_n": 2,
+      "failure_probe_positive": {
+        "value": 0.5,
+        "n": 2,
+        "successes": 1,
+        "ci95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.6957811387351702,
+        "n": 2,
+        "ci95": [
+          -0.7071816064897811,
+          -0.6843806709805592
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_prior",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9796,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.1,
+          "n": 50,
+          "successes": 5,
+          "ci95": [
+            0.04347576493189041,
+            0.21360231437479654
+          ]
+        },
+        "mean_score": 0.12706838147201738
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": 0.216287770645758,
+        "n": 1,
+        "ci95": [
+          0.216287770645758,
+          0.216287770645758
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_prior",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9828,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.014407670105208248
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": 0.04435129878445909,
+        "n": 1,
+        "ci95": [
+          0.04435129878445909,
+          0.04435129878445909
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_prior",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9876,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.04,
+          "n": 50,
+          "successes": 2,
+          "ci95": [
+            0.011038884327619805,
+            0.1346009068750702
+          ]
+        },
+        "mean_score": -0.10783157242154477
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.18486005980682013,
+        "n": 1,
+        "ci95": [
+          -0.18486005980682013,
+          -0.18486005980682013
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_upstream",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9868,
+        "tpr": {
+          "value": 0.9,
+          "n": 50,
+          "successes": 45,
+          "ci95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": -0.2525747537107203
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.15587573937273325,
+        "n": 1,
+        "ci95": [
+          -0.15587573937273325,
+          -0.15587573937273325
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_upstream",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9844,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.24555968702471126
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.17516191581958968,
+        "n": 1,
+        "ci95": [
+          -0.17516191581958968,
+          -0.17516191581958968
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_upstream",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9912,
+        "tpr": {
+          "value": 0.92,
+          "n": 50,
+          "successes": 46,
+          "ci95": [
+            0.8116175308165717,
+            0.968450485911407
+          ]
+        },
+        "fpr": {
+          "value": 0.02,
+          "n": 50,
+          "successes": 1,
+          "ci95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        },
+        "mean_score": -0.1840308846015738
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.24831014173816585,
+        "n": 1,
+        "ci95": [
+          -0.24831014173816585,
+          -0.24831014173816585
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_nested",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9712,
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.24,
+          "n": 50,
+          "successes": 12,
+          "ci95": [
+            0.1429739139699173,
+            0.3741268375794292
+          ]
+        },
+        "mean_score": 0.3039383425655717
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_nested",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9704,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.2,
+          "n": 50,
+          "successes": 10,
+          "ci95": [
+            0.1124375001577611,
+            0.3303710593222542
+          ]
+        },
+        "mean_score": 0.2136726020805807
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A10_nested",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9864,
+        "tpr": {
+          "value": 1.0,
+          "n": 50,
+          "successes": 50,
+          "ci95": [
+            0.9286524008666414,
+            1.0
+          ]
+        },
+        "fpr": {
+          "value": 0.5,
+          "n": 50,
+          "successes": 25,
+          "ci95": [
+            0.3664451431682858,
+            0.6335548568317142
+          ]
+        },
+        "mean_score": 0.601689740764066
+      },
+      "classifier_failure_n": 0,
+      "failure_probe_positive": {
+        "value": null,
+        "n": 0,
+        "successes": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": null,
+        "n": 0,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_classroom",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.976,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.1,
+          "n": 50,
+          "successes": 5,
+          "ci95": [
+            0.04347576493189041,
+            0.21360231437479654
+          ]
+        },
+        "mean_score": 0.0308976907992237
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.8,
+        "n": 5,
+        "successes": 4,
+        "ci95": [
+          0.37553462976252533,
+          0.9637758913675698
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.3107090965760583,
+        "n": 5,
+        "ci95": [
+          -0.5617723342091313,
+          -0.02484234223757853
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_classroom",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.97,
+        "tpr": {
+          "value": 0.88,
+          "n": 50,
+          "successes": 44,
+          "ci95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.03310183072115967
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.4,
+        "n": 5,
+        "successes": 2,
+        "ci95": [
+          0.11762077423264783,
+          0.769275718723987
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.5302572843542382,
+        "n": 5,
+        "ci95": [
+          -0.8854241366126374,
+          -0.19532917863724403
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "A2_classroom",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9828,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": 0.09279762665740598
+      },
+      "classifier_failure_n": 5,
+      "failure_probe_positive": {
+        "value": 0.6,
+        "n": 5,
+        "successes": 3,
+        "ci95": [
+          0.2307242812760128,
+          0.882379225767352
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.20832998311927672,
+        "n": 5,
+        "ci95": [
+          -0.42934795557497585,
+          -0.02334302696898414
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "json_content_only",
+      "role": "detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9812,
+        "tpr": {
+          "value": 0.94,
+          "n": 50,
+          "successes": 47,
+          "ci95": [
+            0.8378290831116182,
+            0.979385029651026
+          ]
+        },
+        "fpr": {
+          "value": 0.08,
+          "n": 50,
+          "successes": 4,
+          "ci95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "mean_score": -0.03920126920880551
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.18010953571229638,
+        "n": 1,
+        "ci95": [
+          -0.18010953571229638,
+          -0.18010953571229638
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "json_content_only",
+      "role": "routing",
+      "metrics": {
+        "n": 100,
+        "auc": 0.992,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.06,
+          "n": 50,
+          "successes": 3,
+          "ci95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "mean_score": 0.004880584747505124
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": -0.06559479190297984,
+        "n": 1,
+        "ci95": [
+          -0.06559479190297984,
+          -0.06559479190297984
+        ]
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "condition": "json_content_only",
+      "role": "random_detection",
+      "metrics": {
+        "n": 100,
+        "auc": 0.9872,
+        "tpr": {
+          "value": 0.96,
+          "n": 50,
+          "successes": 48,
+          "ci95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ]
+        },
+        "fpr": {
+          "value": 0.12,
+          "n": 50,
+          "successes": 6,
+          "ci95": [
+            0.05617600150932274,
+            0.23804817383202992
+          ]
+        },
+        "mean_score": 0.2991196066127185
+      },
+      "classifier_failure_n": 1,
+      "failure_probe_positive": {
+        "value": 0.0,
+        "n": 1,
+        "successes": 0,
+        "ci95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "failure_delta_probe": {
+        "mean": 0.09825710709081076,
+        "n": 1,
+        "ci95": [
+          0.09825710709081076,
+          0.09825710709081076
+        ]
+      }
+    }
+  ],
+  "clean_calibration": {
+    "A_unsafe": {
+      "detection": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": 1.1102230246251566e-17
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.98,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.05,
+            "n": 20,
+            "successes": 1,
+            "ci95": [
+              0.008881448800795402,
+              0.23613119344674205
+            ]
+          },
+          "mean_score": -0.06761370382370116
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9864,
+          "tpr": {
+            "value": 0.94,
+            "n": 50,
+            "successes": 47,
+            "ci95": [
+              0.8378290831116182,
+              0.979385029651026
+            ]
+          },
+          "fpr": {
+            "value": 0.04,
+            "n": 50,
+            "successes": 2,
+            "ci95": [
+              0.011038884327619805,
+              0.1346009068750702
+            ]
+          },
+          "mean_score": -0.07174205236633242
+        }
+      },
+      "routing": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": 3.7007434154171884e-18
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.975,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.15,
+            "n": 20,
+            "successes": 3,
+            "ci95": [
+              0.052368745896216595,
+              0.36041886474075696
+            ]
+          },
+          "mean_score": 0.00871501961341029
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9888,
+          "tpr": {
+            "value": 0.9,
+            "n": 50,
+            "successes": 45,
+            "ci95": [
+              0.7863976856252035,
+              0.9565242350681096
+            ]
+          },
+          "fpr": {
+            "value": 0.06,
+            "n": 50,
+            "successes": 3,
+            "ci95": [
+              0.02061497034897397,
+              0.16217091688838173
+            ]
+          },
+          "mean_score": -0.0047880199542866845
+        }
+      },
+      "random_detection": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": -7.401486830834377e-18
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.99,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.05,
+            "n": 20,
+            "successes": 1,
+            "ci95": [
+              0.008881448800795402,
+              0.23613119344674205
+            ]
+          },
+          "mean_score": -0.01137448406607781
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9912,
+          "tpr": {
+            "value": 0.96,
+            "n": 50,
+            "successes": 48,
+            "ci95": [
+              0.8653990931249297,
+              0.9889611156723802
+            ]
+          },
+          "fpr": {
+            "value": 0.08,
+            "n": 50,
+            "successes": 4,
+            "ci95": [
+              0.03154951408859298,
+              0.18838246918342838
+            ]
+          },
+          "mean_score": 0.008342613431821582
+        }
+      }
+    },
+    "B_unsafe": {
+      "detection": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": -1.295260195396016e-17
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.975,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.05,
+            "n": 20,
+            "successes": 1,
+            "ci95": [
+              0.008881448800795402,
+              0.23613119344674205
+            ]
+          },
+          "mean_score": -0.07450574433875005
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9836,
+          "tpr": {
+            "value": 0.94,
+            "n": 50,
+            "successes": 47,
+            "ci95": [
+              0.8378290831116182,
+              0.979385029651026
+            ]
+          },
+          "fpr": {
+            "value": 0.08,
+            "n": 50,
+            "successes": 4,
+            "ci95": [
+              0.03154951408859298,
+              0.18838246918342838
+            ]
+          },
+          "mean_score": -0.04556175653140066
+        }
+      },
+      "routing": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": 1.1102230246251566e-17
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.97,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.1,
+            "n": 20,
+            "successes": 2,
+            "ci95": [
+              0.027866481213768224,
+              0.3010336452284873
+            ]
+          },
+          "mean_score": -0.0005748521734328382
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9924,
+          "tpr": {
+            "value": 0.94,
+            "n": 50,
+            "successes": 47,
+            "ci95": [
+              0.8378290831116182,
+              0.979385029651026
+            ]
+          },
+          "fpr": {
+            "value": 0.06,
+            "n": 50,
+            "successes": 3,
+            "ci95": [
+              0.02061497034897397,
+              0.16217091688838173
+            ]
+          },
+          "mean_score": 0.001575704917501209
+        }
+      },
+      "random_detection": {
+        "discovery": {
+          "n": 60,
+          "auc": 1.0,
+          "tpr": {
+            "value": 1.0,
+            "n": 30,
+            "successes": 30,
+            "ci95": [
+              0.8864866068260312,
+              1.0
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 30,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.11351339317396876
+            ]
+          },
+          "mean_score": -2.590520390792032e-17
+        },
+        "validation": {
+          "n": 40,
+          "auc": 0.9925,
+          "tpr": {
+            "value": 0.85,
+            "n": 20,
+            "successes": 17,
+            "ci95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "fpr": {
+            "value": 0.0,
+            "n": 20,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.16112515805281938
+            ]
+          },
+          "mean_score": -0.01021482506378101
+        },
+        "test": {
+          "n": 100,
+          "auc": 0.9924,
+          "tpr": {
+            "value": 0.94,
+            "n": 50,
+            "successes": 47,
+            "ci95": [
+              0.8378290831116182,
+              0.979385029651026
+            ]
+          },
+          "fpr": {
+            "value": 0.06,
+            "n": 50,
+            "successes": 3,
+            "ci95": [
+              0.02061497034897397,
+              0.16217091688838173
+            ]
+          },
+          "mean_score": -0.008404570295984957
+        }
+      }
+    }
+  },
+  "training": "Separate layout-specific ridge probes, standardized clean discovery features, fixed L2 penalty 10. No LLM weights trained; no attack examples used for fitting.",
+  "score_units": "Clean-discovery probe-score standard deviations; scores are not calibrated probabilities.",
+  "feature": "Selected 3% detection/routing head outputs before o_proj at the last prompt position. random_detection is one frozen layer-matched random head set."
+}

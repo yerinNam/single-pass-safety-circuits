@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-12-01T12:23:24.048407+00:00",
+  "gpu_index": 5,
+  "gpu_uuid": "GPU-20a2d6b6-61f0-b2eb-fd51-3802b09689a5",
+  "external_process": {
+    "pid": 1859847,
+    "name": "VLLM::EngineCore",
+    "started_utc": "2026-12-01T12:17:41+00:00"
+  },
+  "core_experiments_finished_utc": "2026-12-01T12:13:27+00:00",
+  "latency_interpretation": "CT followup jobs were sequential, but the physical GPU was shared with an external vLLM process during timing. Latency results are exploratory; do not infer zero latency increase."
+}

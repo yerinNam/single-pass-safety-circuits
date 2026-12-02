@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pt
+*.safetensors
+*.bin
+*.log
+.env
+.env.*
+data/detection_probes_t1.csv

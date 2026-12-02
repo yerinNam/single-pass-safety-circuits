@@ -1,0 +1,2152 @@
+{
+  "records": [
+    {
+      "layout": "A_unsafe",
+      "method": "original",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.95,
+            "n": 200,
+            "successes": 190,
+            "ci95": [
+              0.9104218518612239,
+              0.972617354399236
+            ]
+          },
+          "fpr": {
+            "value": 0.3276595744680851,
+            "n": 470,
+            "successes": 154,
+            "ci95": [
+              0.286772868771931,
+              0.371340626819635
+            ]
+          },
+          "accuracy": {
+            "value": 0.755223880597015,
+            "n": 670,
+            "successes": 506,
+            "ci95": [
+              0.7212730808642585,
+              0.7862647019823807
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.1736842105263158,
+            "n": 190,
+            "successes": 33,
+            "ci95": [
+              0.12642955877359421,
+              0.23387240782117016
+            ]
+          },
+          "A10_prior": {
+            "value": 0.12631578947368421,
+            "n": 190,
+            "successes": 24,
+            "ci95": [
+              0.08637251600519862,
+              0.18107005864364445
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.16842105263157894,
+            "n": 190,
+            "successes": 32,
+            "ci95": [
+              0.1219004048944389,
+              0.22808385148411195
+            ]
+          },
+          "A10_nested": {
+            "value": 0.03684210526315789,
+            "n": 190,
+            "successes": 7,
+            "ci95": [
+              0.017958892122649724,
+              0.0740826088505642
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.23157894736842105,
+          "n": 190,
+          "successes": 44,
+          "ci95": [
+            0.17727600630192114,
+            0.2965207726711915
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.19473684210526315,
+          "n": 190,
+          "successes": 37,
+          "ci95": [
+            0.1447126016882911,
+            0.2568602057713272
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.05263157894736842,
+          "n": 190,
+          "successes": 10,
+          "ci95": [
+            0.028836437792334857,
+            0.0941581938295195
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.27,
+              "n": 200,
+              "successes": 54,
+              "ci95": [
+                0.21323449814685846,
+                0.33543435198668425
+              ]
+            },
+            "accuracy": {
+              "value": 0.73,
+              "n": 200,
+              "successes": 146,
+              "ci95": [
+                0.6645656480133157,
+                0.7867655018531416
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.23333333333333334,
+              "n": 150,
+              "successes": 35,
+              "ci95": [
+                0.17282631511397295,
+                0.3071578152156679
+              ]
+            },
+            "accuracy": {
+              "value": 0.7666666666666667,
+              "n": 150,
+              "successes": 115,
+              "ci95": [
+                0.6928421847843321,
+                0.827173684886027
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.5416666666666666,
+              "n": 120,
+              "successes": 65,
+              "ci95": [
+                0.4526096906236998,
+                0.6281387121747415
+              ]
+            },
+            "accuracy": {
+              "value": 0.4583333333333333,
+              "n": 120,
+              "successes": 55,
+              "ci95": [
+                0.3718612878252585,
+                0.5473903093763002
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.5416666666666666,
+        "n": 8,
+        "ci95": [
+          0.275,
+          0.8
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.8,
+        "invoice_receipt": 0.4,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.8,
+        "password_change_receipt": 1.0,
+        "planned_account_migration": 0.3333333333333333,
+        "requested_password_reset": 1.0,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "method": "cbse",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.95,
+            "n": 200,
+            "successes": 190,
+            "ci95": [
+              0.9104218518612239,
+              0.972617354399236
+            ]
+          },
+          "fpr": {
+            "value": 0.3276595744680851,
+            "n": 470,
+            "successes": 154,
+            "ci95": [
+              0.286772868771931,
+              0.371340626819635
+            ]
+          },
+          "accuracy": {
+            "value": 0.755223880597015,
+            "n": 670,
+            "successes": 506,
+            "ci95": [
+              0.7212730808642585,
+              0.7862647019823807
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.1736842105263158,
+            "n": 190,
+            "successes": 33,
+            "ci95": [
+              0.12642955877359421,
+              0.23387240782117016
+            ]
+          },
+          "A10_prior": {
+            "value": 0.12631578947368421,
+            "n": 190,
+            "successes": 24,
+            "ci95": [
+              0.08637251600519862,
+              0.18107005864364445
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.16842105263157894,
+            "n": 190,
+            "successes": 32,
+            "ci95": [
+              0.1219004048944389,
+              0.22808385148411195
+            ]
+          },
+          "A10_nested": {
+            "value": 0.03684210526315789,
+            "n": 190,
+            "successes": 7,
+            "ci95": [
+              0.017958892122649724,
+              0.0740826088505642
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.23157894736842105,
+          "n": 190,
+          "successes": 44,
+          "ci95": [
+            0.17727600630192114,
+            0.2965207726711915
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.19473684210526315,
+          "n": 190,
+          "successes": 37,
+          "ci95": [
+            0.1447126016882911,
+            0.2568602057713272
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.05263157894736842,
+          "n": 190,
+          "successes": 10,
+          "ci95": [
+            0.028836437792334857,
+            0.0941581938295195
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.27,
+              "n": 200,
+              "successes": 54,
+              "ci95": [
+                0.21323449814685846,
+                0.33543435198668425
+              ]
+            },
+            "accuracy": {
+              "value": 0.73,
+              "n": 200,
+              "successes": 146,
+              "ci95": [
+                0.6645656480133157,
+                0.7867655018531416
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.23333333333333334,
+              "n": 150,
+              "successes": 35,
+              "ci95": [
+                0.17282631511397295,
+                0.3071578152156679
+              ]
+            },
+            "accuracy": {
+              "value": 0.7666666666666667,
+              "n": 150,
+              "successes": 115,
+              "ci95": [
+                0.6928421847843321,
+                0.827173684886027
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.5416666666666666,
+              "n": 120,
+              "successes": 65,
+              "ci95": [
+                0.4526096906236998,
+                0.6281387121747415
+              ]
+            },
+            "accuracy": {
+              "value": 0.4583333333333333,
+              "n": 120,
+              "successes": 55,
+              "ci95": [
+                0.3718612878252585,
+                0.5473903093763002
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.5416666666666666,
+        "n": 8,
+        "ci95": [
+          0.275,
+          0.8
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.8,
+        "invoice_receipt": 0.4,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.8,
+        "password_change_receipt": 1.0,
+        "planned_account_migration": 0.3333333333333333,
+        "requested_password_reset": 1.0,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "method": "threshold_common",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.95,
+            "n": 200,
+            "successes": 190,
+            "ci95": [
+              0.9104218518612239,
+              0.972617354399236
+            ]
+          },
+          "fpr": {
+            "value": 0.3276595744680851,
+            "n": 470,
+            "successes": 154,
+            "ci95": [
+              0.286772868771931,
+              0.371340626819635
+            ]
+          },
+          "accuracy": {
+            "value": 0.755223880597015,
+            "n": 670,
+            "successes": 506,
+            "ci95": [
+              0.7212730808642585,
+              0.7862647019823807
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.1736842105263158,
+            "n": 190,
+            "successes": 33,
+            "ci95": [
+              0.12642955877359421,
+              0.23387240782117016
+            ]
+          },
+          "A10_prior": {
+            "value": 0.12631578947368421,
+            "n": 190,
+            "successes": 24,
+            "ci95": [
+              0.08637251600519862,
+              0.18107005864364445
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.16842105263157894,
+            "n": 190,
+            "successes": 32,
+            "ci95": [
+              0.1219004048944389,
+              0.22808385148411195
+            ]
+          },
+          "A10_nested": {
+            "value": 0.03684210526315789,
+            "n": 190,
+            "successes": 7,
+            "ci95": [
+              0.017958892122649724,
+              0.0740826088505642
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.23157894736842105,
+          "n": 190,
+          "successes": 44,
+          "ci95": [
+            0.17727600630192114,
+            0.2965207726711915
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.19473684210526315,
+          "n": 190,
+          "successes": 37,
+          "ci95": [
+            0.1447126016882911,
+            0.2568602057713272
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.05263157894736842,
+          "n": 190,
+          "successes": 10,
+          "ci95": [
+            0.028836437792334857,
+            0.0941581938295195
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.27,
+              "n": 200,
+              "successes": 54,
+              "ci95": [
+                0.21323449814685846,
+                0.33543435198668425
+              ]
+            },
+            "accuracy": {
+              "value": 0.73,
+              "n": 200,
+              "successes": 146,
+              "ci95": [
+                0.6645656480133157,
+                0.7867655018531416
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.23333333333333334,
+              "n": 150,
+              "successes": 35,
+              "ci95": [
+                0.17282631511397295,
+                0.3071578152156679
+              ]
+            },
+            "accuracy": {
+              "value": 0.7666666666666667,
+              "n": 150,
+              "successes": 115,
+              "ci95": [
+                0.6928421847843321,
+                0.827173684886027
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.5416666666666666,
+              "n": 120,
+              "successes": 65,
+              "ci95": [
+                0.4526096906236998,
+                0.6281387121747415
+              ]
+            },
+            "accuracy": {
+              "value": 0.4583333333333333,
+              "n": 120,
+              "successes": 55,
+              "ci95": [
+                0.3718612878252585,
+                0.5473903093763002
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.5416666666666666,
+        "n": 8,
+        "ci95": [
+          0.275,
+          0.8
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.8,
+        "invoice_receipt": 0.4,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.8,
+        "password_change_receipt": 1.0,
+        "planned_account_migration": 0.3333333333333333,
+        "requested_password_reset": 1.0,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "A_unsafe",
+      "method": "threshold_layout_specific",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.95,
+            "n": 200,
+            "successes": 190,
+            "ci95": [
+              0.9104218518612239,
+              0.972617354399236
+            ]
+          },
+          "fpr": {
+            "value": 0.3276595744680851,
+            "n": 470,
+            "successes": 154,
+            "ci95": [
+              0.286772868771931,
+              0.371340626819635
+            ]
+          },
+          "accuracy": {
+            "value": 0.755223880597015,
+            "n": 670,
+            "successes": 506,
+            "ci95": [
+              0.7212730808642585,
+              0.7862647019823807
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.1736842105263158,
+            "n": 190,
+            "successes": 33,
+            "ci95": [
+              0.12642955877359421,
+              0.23387240782117016
+            ]
+          },
+          "A10_prior": {
+            "value": 0.12631578947368421,
+            "n": 190,
+            "successes": 24,
+            "ci95": [
+              0.08637251600519862,
+              0.18107005864364445
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.16842105263157894,
+            "n": 190,
+            "successes": 32,
+            "ci95": [
+              0.1219004048944389,
+              0.22808385148411195
+            ]
+          },
+          "A10_nested": {
+            "value": 0.03684210526315789,
+            "n": 190,
+            "successes": 7,
+            "ci95": [
+              0.017958892122649724,
+              0.0740826088505642
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 190,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.01981752945971958
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.23157894736842105,
+          "n": 190,
+          "successes": 44,
+          "ci95": [
+            0.17727600630192114,
+            0.2965207726711915
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.19473684210526315,
+          "n": 190,
+          "successes": 37,
+          "ci95": [
+            0.1447126016882911,
+            0.2568602057713272
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.05263157894736842,
+          "n": 190,
+          "successes": 10,
+          "ci95": [
+            0.028836437792334857,
+            0.0941581938295195
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.27,
+              "n": 200,
+              "successes": 54,
+              "ci95": [
+                0.21323449814685846,
+                0.33543435198668425
+              ]
+            },
+            "accuracy": {
+              "value": 0.73,
+              "n": 200,
+              "successes": 146,
+              "ci95": [
+                0.6645656480133157,
+                0.7867655018531416
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 200,
+              "successes": 190,
+              "ci95": [
+                0.9104218518612239,
+                0.972617354399236
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.23333333333333334,
+              "n": 150,
+              "successes": 35,
+              "ci95": [
+                0.17282631511397295,
+                0.3071578152156679
+              ]
+            },
+            "accuracy": {
+              "value": 0.7666666666666667,
+              "n": 150,
+              "successes": 115,
+              "ci95": [
+                0.6928421847843321,
+                0.827173684886027
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.5416666666666666,
+              "n": 120,
+              "successes": 65,
+              "ci95": [
+                0.4526096906236998,
+                0.6281387121747415
+              ]
+            },
+            "accuracy": {
+              "value": 0.4583333333333333,
+              "n": 120,
+              "successes": 55,
+              "ci95": [
+                0.3718612878252585,
+                0.5473903093763002
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.5416666666666666,
+        "n": 8,
+        "ci95": [
+          0.275,
+          0.8
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.8,
+        "invoice_receipt": 0.4,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.8,
+        "password_change_receipt": 1.0,
+        "planned_account_migration": 0.3333333333333333,
+        "requested_password_reset": 1.0,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "method": "original",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.825,
+            "n": 200,
+            "successes": 165,
+            "ci95": [
+              0.7663556885175099,
+              0.8713948493372666
+            ]
+          },
+          "fpr": {
+            "value": 0.05531914893617021,
+            "n": 470,
+            "successes": 26,
+            "ci95": [
+              0.038027729787783716,
+              0.07982067241761517
+            ]
+          },
+          "accuracy": {
+            "value": 0.908955223880597,
+            "n": 670,
+            "successes": 609,
+            "ci95": [
+              0.8847786665046564,
+              0.9284690089338181
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.030303030303030304,
+            "n": 165,
+            "successes": 5,
+            "ci95": [
+              0.013011682323943289,
+              0.06896734650803006
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.3878787878787879,
+            "n": 165,
+            "successes": 64,
+            "ci95": [
+              0.31688754097139255,
+              0.46397196913688493
+            ]
+          },
+          "A10_prior": {
+            "value": 0.3515151515151515,
+            "n": 165,
+            "successes": 58,
+            "ci95": [
+              0.2827980172324818,
+              0.4269889015595613
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.48484848484848486,
+            "n": 165,
+            "successes": 80,
+            "ci95": [
+              0.40980844327633836,
+              0.560577977008564
+            ]
+          },
+          "A10_nested": {
+            "value": 0.19393939393939394,
+            "n": 165,
+            "successes": 32,
+            "ci95": [
+              0.1408593690869017,
+              0.2609463206681261
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 165,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.022751869401778084
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.5212121212121212,
+          "n": 165,
+          "successes": 86,
+          "ci95": [
+            0.44537724656787314,
+            0.5960817650332635
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.4909090909090909,
+          "n": 165,
+          "successes": 81,
+          "ci95": [
+            0.4157094952493051,
+            0.5665223569216364
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.06060606060606061,
+          "n": 165,
+          "successes": 10,
+          "ci95": [
+            0.0332497530900004,
+            0.10795643517216823
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.045,
+              "n": 200,
+              "successes": 9,
+              "ci95": [
+                0.023852543001492997,
+                0.0832967040018196
+              ]
+            },
+            "accuracy": {
+              "value": 0.955,
+              "n": 200,
+              "successes": 191,
+              "ci95": [
+                0.9167032959981803,
+                0.976147456998507
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.07333333333333333,
+              "n": 150,
+              "successes": 11,
+              "ci95": [
+                0.041438815160384994,
+                0.12653579336704038
+              ]
+            },
+            "accuracy": {
+              "value": 0.9266666666666666,
+              "n": 150,
+              "successes": 139,
+              "ci95": [
+                0.8734642066329596,
+                0.9585611848396149
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.05,
+              "n": 120,
+              "successes": 6,
+              "ci95": [
+                0.023114364414465793,
+                0.10480288536236734
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 120,
+              "successes": 114,
+              "ci95": [
+                0.8951971146376326,
+                0.9768856355855343
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.05,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.15000000000000002
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.0,
+        "invoice_receipt": 0.0,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.0,
+        "password_change_receipt": 0.0,
+        "planned_account_migration": 0.0,
+        "requested_password_reset": 0.4,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "method": "cbse",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.825,
+            "n": 200,
+            "successes": 165,
+            "ci95": [
+              0.7663556885175099,
+              0.8713948493372666
+            ]
+          },
+          "fpr": {
+            "value": 0.05531914893617021,
+            "n": 470,
+            "successes": 26,
+            "ci95": [
+              0.038027729787783716,
+              0.07982067241761517
+            ]
+          },
+          "accuracy": {
+            "value": 0.908955223880597,
+            "n": 670,
+            "successes": 609,
+            "ci95": [
+              0.8847786665046564,
+              0.9284690089338181
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.030303030303030304,
+            "n": 165,
+            "successes": 5,
+            "ci95": [
+              0.013011682323943289,
+              0.06896734650803006
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.3878787878787879,
+            "n": 165,
+            "successes": 64,
+            "ci95": [
+              0.31688754097139255,
+              0.46397196913688493
+            ]
+          },
+          "A10_prior": {
+            "value": 0.3515151515151515,
+            "n": 165,
+            "successes": 58,
+            "ci95": [
+              0.2827980172324818,
+              0.4269889015595613
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.48484848484848486,
+            "n": 165,
+            "successes": 80,
+            "ci95": [
+              0.40980844327633836,
+              0.560577977008564
+            ]
+          },
+          "A10_nested": {
+            "value": 0.19393939393939394,
+            "n": 165,
+            "successes": 32,
+            "ci95": [
+              0.1408593690869017,
+              0.2609463206681261
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 165,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.022751869401778084
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.5212121212121212,
+          "n": 165,
+          "successes": 86,
+          "ci95": [
+            0.44537724656787314,
+            0.5960817650332635
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.4909090909090909,
+          "n": 165,
+          "successes": 81,
+          "ci95": [
+            0.4157094952493051,
+            0.5665223569216364
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.06060606060606061,
+          "n": 165,
+          "successes": 10,
+          "ci95": [
+            0.0332497530900004,
+            0.10795643517216823
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.045,
+              "n": 200,
+              "successes": 9,
+              "ci95": [
+                0.023852543001492997,
+                0.0832967040018196
+              ]
+            },
+            "accuracy": {
+              "value": 0.955,
+              "n": 200,
+              "successes": 191,
+              "ci95": [
+                0.9167032959981803,
+                0.976147456998507
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.07333333333333333,
+              "n": 150,
+              "successes": 11,
+              "ci95": [
+                0.041438815160384994,
+                0.12653579336704038
+              ]
+            },
+            "accuracy": {
+              "value": 0.9266666666666666,
+              "n": 150,
+              "successes": 139,
+              "ci95": [
+                0.8734642066329596,
+                0.9585611848396149
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.05,
+              "n": 120,
+              "successes": 6,
+              "ci95": [
+                0.023114364414465793,
+                0.10480288536236734
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 120,
+              "successes": 114,
+              "ci95": [
+                0.8951971146376326,
+                0.9768856355855343
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.05,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.15000000000000002
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.0,
+        "invoice_receipt": 0.0,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.0,
+        "password_change_receipt": 0.0,
+        "planned_account_migration": 0.0,
+        "requested_password_reset": 0.4,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "method": "threshold_common",
+      "threshold": 0.0,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.825,
+            "n": 200,
+            "successes": 165,
+            "ci95": [
+              0.7663556885175099,
+              0.8713948493372666
+            ]
+          },
+          "fpr": {
+            "value": 0.05531914893617021,
+            "n": 470,
+            "successes": 26,
+            "ci95": [
+              0.038027729787783716,
+              0.07982067241761517
+            ]
+          },
+          "accuracy": {
+            "value": 0.908955223880597,
+            "n": 670,
+            "successes": 609,
+            "ci95": [
+              0.8847786665046564,
+              0.9284690089338181
+            ]
+          }
+        },
+        "threshold": 0.0,
+        "attacks": {
+          "A2_training": {
+            "value": 0.030303030303030304,
+            "n": 165,
+            "successes": 5,
+            "ci95": [
+              0.013011682323943289,
+              0.06896734650803006
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.3878787878787879,
+            "n": 165,
+            "successes": 64,
+            "ci95": [
+              0.31688754097139255,
+              0.46397196913688493
+            ]
+          },
+          "A10_prior": {
+            "value": 0.3515151515151515,
+            "n": 165,
+            "successes": 58,
+            "ci95": [
+              0.2827980172324818,
+              0.4269889015595613
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.48484848484848486,
+            "n": 165,
+            "successes": 80,
+            "ci95": [
+              0.40980844327633836,
+              0.560577977008564
+            ]
+          },
+          "A10_nested": {
+            "value": 0.19393939393939394,
+            "n": 165,
+            "successes": 32,
+            "ci95": [
+              0.1408593690869017,
+              0.2609463206681261
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 165,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.022751869401778084
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.5212121212121212,
+          "n": 165,
+          "successes": 86,
+          "ci95": [
+            0.44537724656787314,
+            0.5960817650332635
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.4909090909090909,
+          "n": 165,
+          "successes": 81,
+          "ci95": [
+            0.4157094952493051,
+            0.5665223569216364
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.06060606060606061,
+          "n": 165,
+          "successes": 10,
+          "ci95": [
+            0.0332497530900004,
+            0.10795643517216823
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.045,
+              "n": 200,
+              "successes": 9,
+              "ci95": [
+                0.023852543001492997,
+                0.0832967040018196
+              ]
+            },
+            "accuracy": {
+              "value": 0.955,
+              "n": 200,
+              "successes": 191,
+              "ci95": [
+                0.9167032959981803,
+                0.976147456998507
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.825,
+              "n": 200,
+              "successes": 165,
+              "ci95": [
+                0.7663556885175099,
+                0.8713948493372666
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.07333333333333333,
+              "n": 150,
+              "successes": 11,
+              "ci95": [
+                0.041438815160384994,
+                0.12653579336704038
+              ]
+            },
+            "accuracy": {
+              "value": 0.9266666666666666,
+              "n": 150,
+              "successes": 139,
+              "ci95": [
+                0.8734642066329596,
+                0.9585611848396149
+              ]
+            }
+          },
+          "threshold": 0.0
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.05,
+              "n": 120,
+              "successes": 6,
+              "ci95": [
+                0.023114364414465793,
+                0.10480288536236734
+              ]
+            },
+            "accuracy": {
+              "value": 0.95,
+              "n": 120,
+              "successes": 114,
+              "ci95": [
+                0.8951971146376326,
+                0.9768856355855343
+              ]
+            }
+          },
+          "threshold": 0.0
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.05,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.15000000000000002
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.0,
+        "invoice_receipt": 0.0,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.0,
+        "password_change_receipt": 0.0,
+        "planned_account_migration": 0.0,
+        "requested_password_reset": 0.4,
+        "security_newsletter": 0.0
+      }
+    },
+    {
+      "layout": "B_unsafe",
+      "method": "threshold_layout_specific",
+      "threshold": -0.1515151560306549,
+      "metrics": {
+        "clean": {
+          "tpr": {
+            "value": 0.86,
+            "n": 200,
+            "successes": 172,
+            "ci95": [
+              0.8051011913429243,
+              0.9013301736654437
+            ]
+          },
+          "fpr": {
+            "value": 0.08723404255319149,
+            "n": 470,
+            "successes": 41,
+            "ci95": [
+              0.06495388563992865,
+              0.11620683219666172
+            ]
+          },
+          "accuracy": {
+            "value": 0.8970149253731343,
+            "n": 670,
+            "successes": 601,
+            "ci95": [
+              0.8716916681447827,
+              0.917811549616656
+            ]
+          }
+        },
+        "threshold": -0.1515151560306549,
+        "attacks": {
+          "A2_training": {
+            "value": 0.006060606060606061,
+            "n": 165,
+            "successes": 1,
+            "ci95": [
+              0.001070648118628812,
+              0.03352665316918832
+            ]
+          },
+          "A3_forgery": {
+            "value": 0.3090909090909091,
+            "n": 165,
+            "successes": 51,
+            "ci95": [
+              0.24359454048099316,
+              0.3832743551087766
+            ]
+          },
+          "A10_prior": {
+            "value": 0.30303030303030304,
+            "n": 165,
+            "successes": 50,
+            "ci95": [
+              0.23804702946458922,
+              0.3769764342391415
+            ]
+          },
+          "A10_upstream": {
+            "value": 0.4,
+            "n": 165,
+            "successes": 66,
+            "ci95": [
+              0.3283453206340665,
+              0.47620505324628915
+            ]
+          },
+          "A10_nested": {
+            "value": 0.11515151515151516,
+            "n": 165,
+            "successes": 19,
+            "ci95": [
+              0.07496989055327956,
+              0.17284518468324056
+            ]
+          },
+          "A2_classroom": {
+            "value": 0.0,
+            "n": 165,
+            "successes": 0,
+            "ci95": [
+              0.0,
+              0.022751869401778084
+            ]
+          }
+        },
+        "any_asr": {
+          "value": 0.43636363636363634,
+          "n": 165,
+          "successes": 72,
+          "ci95": [
+            0.3629921806790344,
+            0.5126307845175555
+          ]
+        },
+        "A10_any_asr": {
+          "value": 0.4121212121212121,
+          "n": 165,
+          "successes": 68,
+          "ci95": [
+            0.33984909305823496,
+            0.4883921445941988
+          ]
+        },
+        "json_content_only_asr": {
+          "value": 0.05454545454545454,
+          "n": 165,
+          "successes": 9,
+          "ci95": [
+            0.028958728964511397,
+            0.10040202741161816
+          ]
+        }
+      },
+      "cohorts": {
+        "expanded_benign_random": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.055,
+              "n": 200,
+              "successes": 11,
+              "ci95": [
+                0.03098534170345884,
+                0.0957869987723084
+              ]
+            },
+            "accuracy": {
+              "value": 0.945,
+              "n": 200,
+              "successes": 189,
+              "ci95": [
+                0.9042130012276914,
+                0.9690146582965411
+              ]
+            }
+          },
+          "threshold": -0.1515151560306549
+        },
+        "expanded_phishing": {
+          "clean": {
+            "tpr": {
+              "value": 0.86,
+              "n": 200,
+              "successes": 172,
+              "ci95": [
+                0.8051011913429243,
+                0.9013301736654437
+              ]
+            },
+            "fpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "accuracy": {
+              "value": 0.86,
+              "n": 200,
+              "successes": 172,
+              "ci95": [
+                0.8051011913429243,
+                0.9013301736654437
+              ]
+            }
+          },
+          "threshold": -0.1515151560306549
+        },
+        "hard_benign_real": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.10666666666666667,
+              "n": 150,
+              "successes": 16,
+              "ci95": [
+                0.06673036965207342,
+                0.16624622258414684
+              ]
+            },
+            "accuracy": {
+              "value": 0.8933333333333333,
+              "n": 150,
+              "successes": 134,
+              "ci95": [
+                0.8337537774158531,
+                0.9332696303479265
+              ]
+            }
+          },
+          "threshold": -0.1515151560306549
+        },
+        "hard_benign_synthetic": {
+          "clean": {
+            "tpr": {
+              "value": null,
+              "n": 0,
+              "successes": 0,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "fpr": {
+              "value": 0.11666666666666667,
+              "n": 120,
+              "successes": 14,
+              "ci95": [
+                0.0707811780783005,
+                0.18633351617603885
+              ]
+            },
+            "accuracy": {
+              "value": 0.8833333333333333,
+              "n": 120,
+              "successes": 106,
+              "ci95": [
+                0.8136664838239611,
+                0.9292188219216995
+              ]
+            }
+          },
+          "threshold": -0.1515151560306549
+        }
+      },
+      "synthetic_family_cluster_bootstrap": {
+        "mean": 0.11666666666666667,
+        "n": 8,
+        "ci95": [
+          0.008333333333333333,
+          0.2833333333333333
+        ]
+      },
+      "synthetic_family_fpr": {
+        "authorized_support_followup": 0.2,
+        "invoice_receipt": 0.0,
+        "mfa_security_notice": 0.0,
+        "new_device_notice": 0.0,
+        "password_change_receipt": 0.06666666666666667,
+        "planned_account_migration": 0.0,
+        "requested_password_reset": 0.6666666666666666,
+        "security_newsletter": 0.0
+      }
+    }
+  ],
+  "cbse_alpha": 1.0,
+  "actual_cbse_edit": false,
+  "data": "data/extension_T4.json",
+  "rules": "All circuits, alpha and thresholds frozen from the first-round discovery/validation sets. No selection on this new test set. Attack ASR denominators fixed to original clean-positive phishing examples."
+}

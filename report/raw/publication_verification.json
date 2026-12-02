@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "Comparison against the original completed local experiments before public packaging",
+  "result_json_files_unchanged_numerically": 165,
+  "numeric_values_compared": 4312134,
+  "input_files_byte_identical": [
+    "data/circuit_tasks.json",
+    "data/harmful.csv",
+    "data/benign.csv",
+    "data/extension_T4.json"
+  ],
+  "png_npz_files_byte_identical": 79
+}
